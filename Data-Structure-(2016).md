@@ -1,4 +1,5 @@
 # 강의 계획
+
 * Java Programming Basics
     - 왜 method와 class를 사용할까? 복소수 구현을 살펴보자
         + [Complex1.java](../../blob/master/ds2016/Complex1.java), [Complex2.java](../../blob/master/ds2016/Complex2.java), [Complex3.java](../../blob/master/ds2016/Complex3.java), [Complex4.java](../../blob/master/ds2016/Complex4.java)
@@ -9,7 +10,7 @@
         + 1 개의 java source 사용: [Scoreboard1.java](../../blob/master/ds2016/Scoreboard1.java)
         + Vector를 사용한 1 개의 java source: [Scoreboard2.java](../../blob/master/ds2016/Scoreboard2.java)
     - Singly linked list (head와 tail 사용)
-        + 아래는 단순한 구현부터 조금 더 복잡하지만 세련된 구현을 각각 보여주는 프로그램입니다. '''하나씩 보면서 차이를 이해한다면''' 공부에 도움이 될 것입니다.
+        + 아래는 단순한 구현부터 조금 더 복잡하지만 세련된 구현을 각각 보여주는 프로그램입니다. **하나씩 보면서 차이를 이해한다면** 공부에 도움이 될 것입니다.
         + 정수(integer)를 가지는 linked list의 단순한 구현
             * [OurIntSinglyLinkedList1.java](../../blob/master/ds2016/OurIntSinglyLinkedList1.java), [OurIntSinglyLinkedList1_Test.java](../../blob/master/ds2016/OurIntSinglyLinkedList1_Test.java)
         + 정수(integer)를 가지는 linked list의 구현: 생성자(constructor) 사용
@@ -30,3 +31,233 @@
 * Strings and Dynamic Programming
 * Sorting and Selections
 * Graphs
+
+
+# 참고
+
+* [Interactive Tutorial](https://www.google.co.kr/search?newwindow=1&espv=2&q=java+interactive+tutorial Java)
+* [Advent of Code](http://adventofcode.com)
+
+# Assignment
+
+* 제출 주소: [[http://bsclab.pusan.ac.kr]]
+* 참고: 회원가입 필요
+* 문의처: 510-1482
+* 모든 숙제는 특별한 언급이 없는 경우 __*.java 파일만 제출__
+
+## H/W 4: Object instantiation and referencing
+
+* 기한: 3월30일(수)
+* [Rogue.java](../../blob/master/ds2016/Rogue.java)에서 `myDungeon()` 함수의 내용을 바꿔 임의로 만들어지는 것과 똑같은 던전을 만드시오.
+    - 프로그램을 수정하여 다시 올렸습니다(3월25일 오전10시). 문제(버그 등)가 있으면 알려주세요.
+* 실행한 후, 자신의 학번을 입력하고, 1, 2, 3을 입력해보세요. 3을 입력하고 축하를 받으면 숙제를 제출하면 됩니다.
+    - 주의: `package ds;`
+    - `myDungeon()` 함수를 읽어보고 조금씩 바꾸어보면 어떻게 동작하는지 알 수 있습니다.
+* 제출: 자신이 작성한 `myDungeon()` 함수가 들어있는 Rogue.java 파일
+* 참고
+    - [Roguelike](https://en.wikipedia.org/wiki/Roguelike) games
+    - [Map generation](https://www.google.co.kr/search?q=roguelike+map+generation) for roguelike
+
+## H/W 3: User interaction and control flow
+
+* 기한: 3월23일(수)
+* 다음과 같이 **숫자 맞추기** 게임(1부터 100까지)을 하는 Guess.java를 작성해서 제출하시오.
+<pre>
+Guess? 50
+More than 50.
+Guess? 75
+More than 75.
+Guess? 88
+Less than 88.
+Guess? 81
+More than 81.
+Guess? 85
+Less than 85.
+Guess? 83
+That's right! It is 83.
+</pre>
+
+* 숙제를 통해 배울 수 있는 것
+    - 키보드 입력과 화면 출력을 통한 사용자와 상호작용
+    - 반복문과 조건문의 사용을 통한 효과적인 프로그래밍
+
+* **알고리즘**(차근차근)
+    1. 임의의 수를 만들기 위해 `java.util.Random` object를 하나 만들어 `r`이라 한다.
+    1. 사용자가 맞추어야 하는 정수를 1에서 100까지 중에서 하나 임의로 만들어(`r` 사용) `target`에 기억해둔다.
+    1. 숫자를 여러 번 입력 받기 위해 `java.util.Scanner` object를 하나 만들어 `s`라 한다(`System.in`을 사용해 만듦).
+    1. 다음을 계속 반복해서 수행한다: --- (1)
+        1. 화면에 "Guess?"를 출력한다.
+        1. 사용자로 부터 숫자를 입력받아(`s` 사용) `input`에 기억한다.
+        1. 사용자가 맞췄다면, 즉, `input`이 `target`과 같다면, 다음을 실행한다:
+            1. (1)로 계속 반복하는 것을 즉시 그만둔다.
+        1. 만일 `target`이 `input`보다 작다면 다음을 수행한다: --- (2)
+            1. "Less than (사용자가 입력한 수)."를 출력한다.
+        1. (2)가 아니라면 다음을 수행한다:
+            1. "More than (사용자가 입력한 수)."를 출력한다.
+    1. "That's right! It is (기억하고 있는 수)."를 출력한다.
+
+* 참고
+    - 1부터 10까지 숫자 중 하나를 ''맞추기만'' 하는 프로그램, XXX.java:
+```java
+public class XXX {
+
+	public static void main(String[] args) {
+		java.util.Random r = new java.util.Random();
+		int target = r.nextInt(10) + 1;
+
+		java.util.Scanner s = new java.util.Scanner(System.in);
+
+		while (true) {
+			System.out.print("Guess? ");
+			int input = s.nextInt();
+
+			if (input == target) {
+				break;
+			}
+			
+			System.out.println("No.");
+		}
+
+		System.out.println("That's right! It is " + target + ".");
+
+		s.close();
+	}
+}
+```
+* **알고리즘**(간략)
+    1. `r` &larr; 새로운 `java.util.Random`의 object.
+    1. `target` &larr; `r.nextInt(100) + 1`.
+    1. `s` &larr; `System.in`을 사용해 만든 새로운 `java.util.Scanner`의 object.
+    1. while True:
+        1. 화면에 "Guess?" 출력.
+        1. `input` &larr; `s.nextInt()`.
+        1. if `input` == `target`:
+            1. break.
+        1. if `target` < `input`:
+            1. 화면에 "Less than (사용자가 입력한 수)." 출력.
+        1. else:
+            1. 화면에 "More than (사용자가 입력한 수)." 출력.
+    1. 화면에 "That's right! It is (기억하고 있는 수)." 출력.
+
+* **(권장) 숙제하는 알고리즘**
+    1. `state` &larr; 0.
+    1. 다음을 반복한다:
+        1. 아래 "**알고리즘**(차근차근)"만 보고 숙제를 해본다.
+        1. if 마쳤다:
+            1. break.
+        1. 아래 "**알고리즘**(간략)"도 같이 보고 해본다.
+        1. if 마쳤다:
+            1. break.
+        1. if `state` == 0:
+            1. 아래 "참고" 프로그램을 공부한다.
+            1. `state++`.
+        1. else if `state` == 1:
+            1. "참고" 프로그램을 아래 "**알고리즘**(차근차근)"을 기반으로 안 보고 짜본다.
+            1. `state++`.
+        1. else:
+            1. 친구에게 답이 어떻게 되는지 물어봐서 설명을 잘 듣고 이해한다.
+            1. `state` &larr; 0.
+
+## H/W 2: Array 활용
+
+* 이번에는 [촬영을 하지 말아주세요](http://st.depositphotos.com/1054619/4338/v/950/depositphotos_43383903-Photography-prohibited.jpg).
+* 기한: 3월16일(수)
+* [Birthday problem ~~(paradox)~~](https://en.wikipedia.org/wiki/Birthday_problem)
+* 몇 명의 사람이 있는지 입력 받아, 몇 쌍이 같은 생일을 가지는지 출력해보자. 예를 들면,
+```
+몇 명? 30
+1 쌍이 같은 생일을 가집니다.
+```
+* 만일 세 사람이 있다고 한다면?
+```java
+import java.util.Random;
+
+public class XXX {
+
+    public static void main(String[] args) {
+        Random r = new Random();
+        int d1 = r.nextInt(365);
+        int d2 = r.nextInt(365);
+        int d3 = r.nextInt(365);
+        
+        int m = 0;
+        if (d1 == d2) {
+            m++;
+        }
+        if (d1 == d3) {
+            m++;
+        }
+        if (d2 == d3) {
+            m++;
+        }
+        System.out.println(m + " 쌍이 같은 생일을 가집니다.");
+    }
+}
+```
+* 만일 네 사람이라면? 다섯 사람이라면? ...
+    - 코드의 길이가 어떻게 증가하나?
+    - Array를 사용하면 쉬움!
+
+* **알고리즘**(어떻게 할지 차근차근 써보자)
+    1. 사람 명수를 입력 받아 `n`에 기억한다.
+    1. 각 사람의 생일을 기억할 수 있도록 크기가 `n`인 정수(integer) array를 만들어 `D`라 한다.
+    1. 난수를 만들기 위해 `Random` class의 instance를 하나 만들어 `r`이라 한다.
+    1. 정수 `i`를 0부터 `(n - 1)`까지 변화시키면서(for-loop) `i` 번째 사람의 생일을 임의로 생성하는 다음 코드를 실행한다:
+        1. 난수 생성 object `r`을 사용하여 0부터 364까지에서 임의의 수를 만들어 `D[i]`에 넣는다.
+    1. 생일이 같은 쌍이 몇 개 있을지 기억할 정수 변수 `m`을 선언하고 0으로 초기화한다.
+    1. 모든 가능한 쌍 `(i, j)`의 생일을 비교하여 같으면, 즉 `D[i] == D[j]`이면, `m`을 1만큼 증가시킨다.
+    1. 몇 쌍이 같은 생일을 가지는지 `m`을 출력한다.
+
+* 참고: 입력받은 개수만큼 0에서 364까지의 난수(random number)를 만들어 array에 저장한 후, 출력하는 프로그램, YYY.java
+```java
+import java.util.Scanner;
+import java.util.Random;
+
+public class YYY {
+
+    public static void main(String[] args) {
+        System.out.print("몇 개? ");
+        Scanner s = new Scanner(System.in);
+        int n = s.nextInt();
+
+        int[] D = new int[n];
+        Random r = new Random();
+        for (int i = 0; i < n; i++) {
+            D[i] = r.nextInt(365);
+        }
+        
+        for (int i = 0; i < n; i++) {
+            System.out.println((i + 1) + " 번째 난수: " + D[i]);
+        }
+    }
+}
+```
+
+* 구체적으로, 위 **알고리즘**의 6번은:
+    1. 정수 변수 i를 0에서부터 `(n - 2)`까지 변화시키면서 아래를 수행한다(for-loop):
+        1. 정수 변수 j를 `(i + 1)`에서부터 `(n - 1)`까지 변화시키면서 아래를 수행한다(for-loop):
+            1. 만일 `D[i] == D[j]`이면 아래를 수행한다(if-statement):
+                1. `m`을 1 증가시킨다.
+
+* **알고리즘**을 조금 더 간략하게 다시 써보면:
+    1. `n` &larr; 키보드로 입력.
+    1. `D` &larr; 크기가 `n`인 integer array.
+    1. `r` &larr; 새로운 `Random` class의 object.
+    1. for `i` &larr; 0, 1, ..., `(n - 1)`:
+        1. `D[i]` &larr; `r.nextInt(365)`.
+    1. `m` &larr; 0.
+    1. for `i` &larr; 0, 1, ..., `(n - 2)`:
+        1. for `j` &larr; `(i + 1)`, `(i + 2)`, ..., `(n - 1)`:
+            1. if `D[i] == D[j]`:
+                1. `m` &larr; `m` + 1.
+    1. `m` 출력.
+
+## H/W 1: Hello World
+
+* 기한: 3월9일(수)
+* [Eclipse](http://www.eclipse.org) 설치
+* 제출물
+    1. Hello world 프로그램 작성 후 제출
+        - 멋진 문구를 만들어 주세요~
+        - **주의: *.java 파일만 제출!!**
+    1. 위 프로그램이 실행된 화면을 캡처하여 제출

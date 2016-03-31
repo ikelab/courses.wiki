@@ -1,7 +1,7 @@
 # 강의계획(tentative)
-* 1. [생산기능](../blob/master/ppc2016/c01.ppt)
-* 4. [공정선택](../blob/master/ppc2016/c04.ppt)
-* 6. [공정흐름분석 및 설비배치](../blob/master/ppc2016/c06.ppt)
+* 1. [생산기능](../blob/master/ppc2016/c01.ppt?raw=true)
+* 4. [공정선택](../blob/master/ppc2016/c04.ppt?raw=true)
+* 6. [공정흐름분석 및 설비배치](../blob/master/ppc2016/c06.ppt?raw=true)
 * 7. 수요예측
 * 8. 설비계획
 * 9. 총괄계획

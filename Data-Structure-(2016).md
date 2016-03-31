@@ -45,9 +45,14 @@
 * 문의처: 510-1482
 * 모든 숙제는 특별한 언급이 없는 경우 __*.java 파일만 제출__
 
+## H/W 6: Linked list application -- polynomials
+
+### 기한: 4월11일(월)
+* 숙제 준비를 위해 linked list를 사용하는 프로그래밍을 연습하세요.
+
 ## H/W 5: Matrix class implementation
 
-* 기한: 4월6일(수)
+### 기한: 4월4일(월)
 * [Matrix.java](../blob/master/ds2016/Matrix.java)에서 `sub()`, `mul(double)`, `mul(Mat)`, `det()` 함수를 완성하여, 실행하면 아래와 같이 정확한 계산값을 출력하도록 만드시오.
 ```
 a =

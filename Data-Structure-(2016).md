@@ -47,12 +47,62 @@
 
 ## H/W 6: Linked list application -- polynomials
 
-### 기한: 4월11일(월)
-* 숙제 준비를 위해 linked list를 사용하는 프로그래밍을 연습하세요.
+* 기한: 4월11일(월)
+* 다음과 같은 하나의 변수 x를 가지는 polynomial(다항식)의 덧셈을 계산해서 출력하는 프로그램을 작성해보자.
+```
+f = x^4 + 2x^3 + 3x^2 + 4x + 5
+g = -2x^3 - 2x - 3
+h = f + g = x^4 + 3x^2 + 2x + 2
+h = g + f = x^4 + 3x^2 + 2x + 2
+h + g = x^4 - 2x^3 + 3x^2 - 1
+```
+* Polynomial은 circularly linked list로 표현한다.
+    * List의 node는 하나의 term을 표현한다.
+    * Term 각각의 coefficient와 exponent는 정수이며, coefficient는 0이 아니고 exponent는 음이 아니다.
+    * List에서 term은 exponent가 큰 것에서 작은 순으로 연결된다.
+    * List는 항상 -1을 exponent로 갖는 특별한 마지막 node를 가지며, 그 node를 `last`로 가리킨다.
+        * 아무런 term이 없는(즉, 0을 나타내는) polynomial은 그 특별 node만 가진다.
+* List로 표현한 polynomial 덧셈 방식
+    * 수업 시간에 논의
+* 할 일: 위의 덧셈 방식을 따라서 [Polynomial.java](../blob/master/ds2016/Polynomial.java)의 `accumulate()` method를 완성하자. 완성 후 실행하면 위와 동일한 결과를 얻을 수 있다.
+    * 제출: 자신이 완성한 Polynomial.java 파일
+    * 이 method는 `this` object에 `other` object를 더하는 역할을 한다.
+	* 예를 들어, `this`가 (x + 1)이고 `other`이 (x^2 - 1)이라면, 이 method를 수행하고 나면 `this`는 (x^2 + x)가 되고 `other`은 변하지 않는다.
+	* 두 polynomial을 더하는 `add()` method는 이 `accumulate()` method를 사용하여 구현된다.
+* 알고리즘: `accumulate()`
+
+1. `other`의 제일 첫 node를 `t`라 하고, `this`의 마지막 특수 node `last`를 `q0`라 하고, `q0`의 다음 node를 `q`라 한다.
+1. `t`와 `q`가 모두 특수 node를 가리키고 있지 않으면(즉, 모든 term을 더한 것이 아니면) 다음을 수행한다(`while`):
+    1. If `t`의 exponent가 `q`의 exponent보다 작으면 다음을 수행:
+        1. `q`와 `q0`를 각각 그 다음 node (`next`)를 가르키게 한다.
+    1. Else if `t`의 exponent가 `q`의 exponent보다 크면 다음을 수행:
+        1. `q0`와 `q` 사이에 `t`와 동일한  coefficient와 exponent를 가지는 새로운 node 삽입한다.
+        1. `q0`를 새로 삽입된 node를 가리키게 한다.
+        1. `t`를 그것의 다음 node를 가리키게 한다.
+    1. Else (`t`의 exponent가 `q`의 exponent와 같음) 다음을 수행:
+        1. `q`의 coeffient에 `t`의 coeffient를 더한다.
+        1. If `q`의 coeffient가 0이면 다음을 수행:
+            1. `q`가 가리키는 node를 삭제한다. (즉, `q`와 `q0.next`를 `q` 다음 node를 가리키게 한다.)
+        1. `t`를 그것의 다음 node를 가리키게 한다.
+
+* 보너스 과제: 위의 `accumulate()`를 조금만 수정하면 polynomial의 곱셈도 쉽게 할 수 있다. 곱셈까지 계산하는 [Polynomial2.java](../blob/master/ds2016/Polynomial2.java)의 `accumulate()` method를 완성하자.
+    * 제출: 자신이 완성한 Polynomial2.java 파일
+    * 곱셈 방식: 수업 시간에 논의
+        * 힌트: `t.expon`대신 `t.expon + mul_expon`을, `t.coeff`대신 `t.coeff * mul_coeff` 사용
+    * 완성 후 실행하면 아래와 같은 결과를 얻을 수 있다:
+```
+f = x^4 + 2x^3 + 3x^2 + 4x + 5
+g = -2x^3 - 2x - 3
+h = f + g = x^4 + 3x^2 + 2x + 2
+h = g + f = x^4 + 3x^2 + 2x + 2
+h + g = x^4 - 2x^3 + 3x^2 - 1
+q = x^2 - 2x + 1
+q = fq = x^6 - 6x + 5
+```
 
 ## H/W 5: Matrix class implementation
 
-### 기한: 4월4일(월)
+* 기한: 4월4일(월)
 * [Matrix.java](../blob/master/ds2016/Matrix.java)에서 `sub()`, `mul(double)`, `mul(Mat)`, `det()` 함수를 완성하여, 실행하면 아래와 같이 정확한 계산값을 출력하도록 만드시오.
 ```
 a =

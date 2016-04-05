@@ -2,24 +2,24 @@
 
 * Java Programming Basics
     - 왜 method와 class를 사용할까? 복소수 구현을 살펴보자
-        + [Complex1.java](../blob/master/ds2016/Complex1.java), [Complex2.java](../blob/master/ds2016/Complex2.java), [Complex3.java](../blob/master/ds2016/Complex3.java), [Complex4.java](../blob/master/ds2016/Complex4.java)
+        + [Complex1.java](../blob/master/ds2016/Complex1.java?ts=4), [Complex2.java](../blob/master/ds2016/Complex2.java?ts=4), [Complex3.java](../blob/master/ds2016/Complex3.java?ts=4), [Complex4.java](../blob/master/ds2016/Complex4.java?ts=4)
 * Arrays and Linked Lists
     - 참고: java.util.Vector [API Doc](https://docs.oracle.com/javase/7/docs/api/java/util/Vector.html), [tutorial](https://www.google.co.kr/search?q=java+vector+tutorial)
     - Scoreboard 프로그램
-        + 2 개의 java source 사용: [Scoreboard.java](../blob/master/ds2016/Scoreboard.java), [GameEntry.java](../blob/master/ds2016/GameEntry.java)
-        + 1 개의 java source 사용: [Scoreboard1.java](../blob/master/ds2016/Scoreboard1.java)
-        + Vector를 사용한 1 개의 java source: [Scoreboard2.java](../blob/master/ds2016/Scoreboard2.java)
+        + 2 개의 java source 사용: [Scoreboard.java](../blob/master/ds2016/Scoreboard.java?ts=4), [GameEntry.java](../blob/master/ds2016/GameEntry.java?ts=4)
+        + 1 개의 java source 사용: [Scoreboard1.java](../blob/master/ds2016/Scoreboard1.java?ts=4)
+        + Vector를 사용한 1 개의 java source: [Scoreboard2.java](../blob/master/ds2016/Scoreboard2.java?ts=4)
     - Singly linked list (head와 tail 사용)
         + 아래는 단순한 구현부터 조금 더 복잡하지만 세련된 구현을 각각 보여주는 프로그램입니다. **하나씩 보면서 차이를 이해한다면** 공부에 도움이 될 것입니다.
         + 정수(integer)를 가지는 linked list의 단순한 구현
-            * [OurIntSinglyLinkedList1.java](../blob/master/ds2016/OurIntSinglyLinkedList1.java), [OurIntSinglyLinkedList1_Test.java](../blob/master/ds2016/OurIntSinglyLinkedList1_Test.java)
+            * [OurIntSinglyLinkedList1.java](../blob/master/ds2016/OurIntSinglyLinkedList1.java?ts=4), [OurIntSinglyLinkedList1_Test.java](../blob/master/ds2016/OurIntSinglyLinkedList1_Test.java?ts=4)
         + 정수(integer)를 가지는 linked list의 구현: 생성자(constructor) 사용
-            * [OurIntSinglyLinkedList2.java](../blob/master/ds2016/OurIntSinglyLinkedList2.java), [OurIntSinglyLinkedList2_Test.java](../blob/master/ds2016/OurIntSinglyLinkedList2_Test.java)
+            * [OurIntSinglyLinkedList2.java](../blob/master/ds2016/OurIntSinglyLinkedList2.java?ts=4), [OurIntSinglyLinkedList2_Test.java](../blob/master/ds2016/OurIntSinglyLinkedList2_Test.java?ts=4)
         + 일반적인 타입(generic)을 위한 linked list의 구현
             * Generic은 `<E>`와 같이 쓰는 방법에 대한 것입니다. Generic에 대해서 더 알고 싶다면 교재의 2.5.2절을 (또는 기타 다른 자료를) 참고하세요.
-            * [OurSinglyLinkedList.java](../blob/master/ds2016/OurSinglyLinkedList.java), [OurSinglyLinkedList_Test.java](../blob/master/ds2016/OurSinglyLinkedList_Test.java)
+            * [OurSinglyLinkedList.java](../blob/master/ds2016/OurSinglyLinkedList.java?ts=4), [OurSinglyLinkedList_Test.java](../blob/master/ds2016/OurSinglyLinkedList_Test.java?ts=4)
         + 교재에 나와있는 구현: size를 추가로 가지고 있음
-            * [SinglyLinkedList.java](../blob/master/ds2016/SinglyLinkedList.java), [SinglyLinkedList_Test.java](../blob/master/ds2016/SinglyLinkedList_Test.java)
+            * [SinglyLinkedList.java](../blob/master/ds2016/SinglyLinkedList.java?ts=4), [SinglyLinkedList_Test.java](../blob/master/ds2016/SinglyLinkedList_Test.java?ts=4)
 * Analysis Tools
 * Recursion
 * Stacks and Queues
@@ -64,7 +64,7 @@ h + g = x^4 - 2x^3 + 3x^2 - 1
         * 아무런 term이 없는(즉, 0을 나타내는) polynomial은 그 특별 node만 가진다.
 * List로 표현한 polynomial 덧셈 방식
     * 수업 시간에 논의
-* 할 일: 위의 덧셈 방식을 따라서 [Polynomial.java](../blob/master/ds2016/Polynomial.java)의 `accumulate()` method를 완성하자. 완성 후 실행하면 위와 동일한 결과를 얻을 수 있다.
+* 할 일: 위의 덧셈 방식을 따라서 [Polynomial.java](../blob/master/ds2016/Polynomial.java?ts=4)의 `accumulate()` method를 완성하자. 완성 후 실행하면 위와 동일한 결과를 얻을 수 있다.
     * 제출: 자신이 완성한 Polynomial.java 파일
     * 이 method는 `this` object에 `other` object를 더하는 역할을 한다.
 	* 예를 들어, `this`가 (x + 1)이고 `other`이 (x^2 - 1)이라면, 이 method를 수행하고 나면 `this`는 (x^2 + x)가 되고 `other`은 변하지 않는다.
@@ -85,7 +85,7 @@ h + g = x^4 - 2x^3 + 3x^2 - 1
             1. `q`가 가리키는 node를 삭제한다. (즉, `q`와 `q0.next`를 `q` 다음 node를 가리키게 한다.)
         1. `t`를 그것의 다음 node를 가리키게 한다.
 
-* 보너스 과제: 위의 `accumulate()`를 조금만 수정하면 polynomial의 곱셈도 쉽게 할 수 있다. 곱셈까지 계산하는 [Polynomial2.java](../blob/master/ds2016/Polynomial2.java)의 `accumulate()` method를 완성하자.
+* 보너스 과제: 위의 `accumulate()`를 조금만 수정하면 polynomial의 곱셈도 쉽게 할 수 있다. 곱셈까지 계산하는 [Polynomial2.java](../blob/master/ds2016/Polynomial2.java?ts=4)의 `accumulate()` method를 완성하자.
     * 제출: 자신이 완성한 Polynomial2.java 파일
     * 곱셈 방식: 수업 시간에 논의
         * 힌트: `t.expon`대신 `t.expon + mul_expon`을, `t.coeff`대신 `t.coeff * mul_coeff` 사용
@@ -103,7 +103,7 @@ q = fq = x^6 - 6x + 5
 ## H/W 5: Matrix class implementation
 
 * 기한: 4월4일(월)
-* [Matrix.java](../blob/master/ds2016/Matrix.java)에서 `sub()`, `mul(double)`, `mul(Mat)`, `det()` 함수를 완성하여, 실행하면 아래와 같이 정확한 계산값을 출력하도록 만드시오.
+* [Matrix.java](../blob/master/ds2016/Matrix.java?ts=4)에서 `sub()`, `mul(double)`, `mul(Mat)`, `det()` 함수를 완성하여, 실행하면 아래와 같이 정확한 계산값을 출력하도록 만드시오.
 ```
 a =
   [1.0  1.0]
@@ -130,7 +130,7 @@ x = |f| = |c * e| = |(a + b) * ((a - b) * -1)| = -3.0
 ## H/W 4: Object instantiation and referencing
 
 * 기한: 3월30일(수)
-* [Rogue.java](../blob/master/ds2016/Rogue.java)에서 `myDungeon()` 함수의 내용을 바꿔 임의로 만들어지는 것과 똑같은 던전을 만드시오.
+* [Rogue.java](../blob/master/ds2016/Rogue.java?ts=4)에서 `myDungeon()` 함수의 내용을 바꿔 임의로 만들어지는 것과 똑같은 던전을 만드시오.
     - 프로그램을 수정하여 다시 올렸습니다(3월25일 오전10시). 문제(버그 등)가 있으면 알려주세요.
 * 실행한 후, 자신의 학번을 입력하고, 1, 2, 3을 입력해보세요. 3을 입력하고 축하를 받으면 숙제를 제출하면 됩니다.
     - 주의: `package ds;`

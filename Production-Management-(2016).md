@@ -1,0 +1,29 @@
+# 강의계획(tentative)
+1. [Introduction](../blob/master/pm2016/c01.ppt?raw=True)
+1. [The Process View of the Organization](../blob/master/pm2016/c02.ppt?raw=True)
+1. [Understanding the Supply Process: Evaluating Process Capacity](../blob/master/pm2016/c03.ppt?raw=True)
+1. [Estimating and Reducing Labor Costs](../blob/master/pm2016/c04.ppt?raw=True)
+    * [자동차 시장 strategic positioning](https://www.google.co.kr/search?q=bmw+toyota+strategic+positioning&tbm=isch)
+1. [Project Management](../blob/master/pm2016/c05.ppt?raw=True)
+1. The Link between Operations and Finance
+1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](../blob/master/pm2016/c07.ppt?raw=True)
+1. [Variability and Its Impact on Process Performance: Waiting Time Problems](../blob/master/pm2016/c08.ppt?raw=True)
+1. The Impact of Variability on Process Performance: Throughput Losses
+1. <strike>Quality Management, Statistical Process Control, and Six-Sigma Capability</strike>
+1. Lean Operations and the Toyota Production System
+1. Betting on Uncertain Demand: the Newsvendor Model
+1. Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity
+1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
+1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
+1. Revenue Management with Capacity Controls
+1. Supply Chain Coordination
+1. Sustainable Operations
+1. Business Model Innovation
+
+== Assignment ==
+
+1. Exhibit 2.1
+1. Exhibit 3.1 or 3.2
+1. Exhibit 4.2
+1. Exhibit 5.1
+1. Exhibit 7.1 or 7.2

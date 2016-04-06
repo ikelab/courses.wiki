@@ -1,3 +1,7 @@
+# 중간 고사
+## 4월20일(수)
+## Cheating paper A4 한 면 준비해오십시오(양면 아님, 시험 후 제출).
+
 # 강의계획(tentative)
 1. [Introduction](../blob/master/pm2016/c01.ppt?raw=True)
 1. [The Process View of the Organization](../blob/master/pm2016/c02.ppt?raw=True)

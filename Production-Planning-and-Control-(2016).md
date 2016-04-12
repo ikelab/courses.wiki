@@ -3,7 +3,7 @@
 * 4. [공정선택](../blob/master/ppc2016/c04.ppt?raw=true)
 * 6. [공정흐름분석 및 설비배치](../blob/master/ppc2016/c06.ppt?raw=true)
 * 7. [수요예측](../blob/master/ppc2016/c07.ppt?raw=true)
-* 8. 설비계획
+* 8. [설비계획](../blob/master/ppc2016/c08.ppt?raw=true)
 * 9. 총괄계획
 * 10. 일정계획
 * 11. 프로젝트 일정계획

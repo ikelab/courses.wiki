@@ -28,7 +28,7 @@
 * Analysis Tools
 * Recursion
 * Stacks and Queues
-* List Abstractions
+* ~~List Abstractions~~
 * Tree Structures
 * Heaps and Priority Queues
 * Hash Tables, Maps, and Skip Lists

@@ -4,7 +4,7 @@
 * 6. [공정흐름분석 및 설비배치](../blob/master/ppc2016/c06.ppt?raw=true)
 * 7. [수요예측](../blob/master/ppc2016/c07.ppt?raw=true)
 * 8. [설비계획](../blob/master/ppc2016/c08.ppt?raw=true)
-* 9. 총괄계획
+* 9. [총괄계획](../blob/master/ppc2016/c09.ppt?raw=true)
 * 10. 일정계획
 * 11. 프로젝트 일정계획
 * 12. 독립수요품목의 재고관리

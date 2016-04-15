@@ -1,3 +1,6 @@
+# 중간고사: 4월19일(화) 15:00
+* 10301호 & 8408 (분반은 추후 공지)
+
 # 강의계획(tentative)
 * 1. [생산기능](../blob/master/ppc2016/c01.ppt?raw=true)
 * 4. [공정선택](../blob/master/ppc2016/c04.ppt?raw=true)

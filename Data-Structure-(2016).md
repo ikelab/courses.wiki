@@ -46,6 +46,8 @@
 * 문의처: 510-1482
 * 모든 숙제는 특별한 언급이 없는 경우 __*.java 파일만 제출__
 
+### [[Data Structure (2016) HW1~6 점수]]
+
 ## H/W 7: Using stacks -- postfix evaluation
 
 * 기한: 5월2일(월)

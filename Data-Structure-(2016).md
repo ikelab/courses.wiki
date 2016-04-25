@@ -1,8 +1,3 @@
-# 중간고사
-## 8407: 강민주~송현호, 10301: 양마오치~후치팡
-## Closed book, No cheating paper, 책상에 적어 것은 깨끗이 지워주세요~
-## 참고: H/W 1~6는 4월24일까지만 제출 가능합니다. 그 이후에 제출하면 점수를 받을 수 없습니다.
-
 # 강의 계획
 
 * Java Programming Basics
@@ -50,6 +45,16 @@
 * 참고: 회원가입 필요
 * 문의처: 510-1482
 * 모든 숙제는 특별한 언급이 없는 경우 __*.java 파일만 제출__
+
+## H/W 7: Using stacks -- postfix evaluation
+
+* 기한: 5월2일(월)
+* 중간고사 문제 8번, postfix notation으로 된 수식을 계산하는 method를 구현하시오.
+    * [ExprEval.java](../blob/master/ds2016/ExprEval.java?ts=4)의 `calcPostFix()` method 완성
+    * `Double` element를 가지는 stack을 사용
+    * Queue는 [java.util.Queue](https://docs.oracle.com/javase/7/docs/api/java/util/Queue.html)임: push, pop, top operation을 수행하는 method의 이름을 확인할 것
+	* 참고: [google: infix to postfix](https://www.google.co.kr/search?q=infix+to+postfix)
+	* Debugging technique
 
 ### H/W 1~6는 4월24일까지만 제출 가능합니다. 그 이후에 제출하면 점수를 받을 수 없습니다.
 

@@ -12,7 +12,7 @@
 1. The Link between Operations and Finance
 1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](../blob/master/pm2016/c07.ppt?raw=True)
 1. [Variability and Its Impact on Process Performance: Waiting Time Problems](../blob/master/pm2016/c08.ppt?raw=True)
-1. The Impact of Variability on Process Performance: Throughput Losses
+1. [The Impact of Variability on Process Performance: Throughput Losses](../blob/master/pm2016/c09.ppt?raw=True)
 1. <strike>Quality Management, Statistical Process Control, and Six-Sigma Capability</strike>
 1. Lean Operations and the Toyota Production System
 1. Betting on Uncertain Demand: the Newsvendor Model

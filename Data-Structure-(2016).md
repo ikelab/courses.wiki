@@ -25,6 +25,7 @@
 * Stacks and Queues
 * ~~List Abstractions~~
     * Java의 linked list class ([java.util.LinkedList](https://docs.oracle.com/javase/7/docs/api/java/util/LinkedList.html))와 iterator ([java.util.ListIterator](https://docs.oracle.com/javase/7/docs/api/java/util/ListIterator.html))의 사용: [ListIter.java](../blob/master/ds2016/ListIter.java?ts=4)
+    * 교재에 있는 position 사용: [ListPos.java](../blob/master/ds2016/ListPos.java?ts=4), [LinkedPositionalList.java](../blob/master/ds2016/LinkedPositionalList.java?ts=4), [Position.java](../blob/master/ds2016/Position.java?ts=4), [PositionalList.java](../blob/master/ds2016/PositionalList.java?ts=4)
 * Tree Structures
 * Heaps and Priority Queues
 * Hash Tables, Maps, and Skip Lists

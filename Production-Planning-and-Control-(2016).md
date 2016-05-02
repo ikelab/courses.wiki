@@ -1,8 +1,7 @@
-# 중간고사: 4월19일(화) 15:00
-* 10301호: 강용운~심성용
-* 8408호: 안준영~홍상우
+## 평가
+* 출석(10%), 중간고사(40%), 기말고사(40%), 기타(10%)
 
-# 강의계획(tentative)
+## 강의계획(tentative)
 * 1. [생산기능](../blob/master/ppc2016/c01.ppt?raw=true)
 * 4. [공정선택](../blob/master/ppc2016/c04.ppt?raw=true)
 * 6. [공정흐름분석 및 설비배치](../blob/master/ppc2016/c06.ppt?raw=true)

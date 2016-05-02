@@ -1,4 +1,8 @@
-# 강의 계획
+## 강의 개요
+### 평가
+* 출석(10%), 과제물(15%), 퀴즈(15%), 중간고사(30%), 기말고사(30%)
+
+## 강의 계획
 
 * Java Programming Basics
     - 왜 method와 class를 사용할까? 복소수 구현을 살펴보자
@@ -35,21 +39,21 @@
 * Graphs
 
 
-# 참고
+## 참고
 
 * [Interactive Tutorial](https://www.google.co.kr/search?newwindow=1&espv=2&q=java+interactive+tutorial Java)
 * [Advent of Code](http://adventofcode.com)
 
-# Assignment
+## Assignment
 
 * 제출 주소: [[http://bsclab.pusan.ac.kr]]
 * 참고: 회원가입 필요
 * 문의처: 510-1482
 * 모든 숙제는 특별한 언급이 없는 경우 __*.java 파일만 제출__
 
-### [[Data Structure (2016) HW1~6 점수]]
+#### [[Data Structure (2016) HW1~6 점수]]
 
-## H/W 7: Using stacks -- postfix evaluation
+### H/W 7: Using stacks -- postfix evaluation
 
 * 기한: 5월2일(월)
 * 중간고사 문제 8번, postfix notation으로 된 수식을 계산하는 method를 구현하시오.
@@ -61,7 +65,7 @@
 
 ### H/W 1~6는 4월24일까지만 제출 가능합니다. 그 이후에 제출하면 점수를 받을 수 없습니다.
 
-## H/W 6: Linked list application -- polynomials
+### H/W 6: Linked list application -- polynomials
 
 * 기한: 4월11일(월)
 * 다음과 같은 하나의 변수 x를 가지는 polynomial(다항식)의 덧셈을 계산해서 출력하는 프로그램을 작성해보자.
@@ -116,7 +120,7 @@ q = x^2 - 2x + 1
 q = fq = x^6 - 6x + 5
 ```
 
-## H/W 5: Matrix class implementation
+### H/W 5: Matrix class implementation
 
 * 기한: 4월4일(월)
 * [Matrix.java](../blob/master/ds2016/Matrix.java?ts=4)에서 `sub()`, `mul(double)`, `mul(Mat)`, `det()` 함수를 완성하여, 실행하면 아래와 같이 정확한 계산값을 출력하도록 만드시오.
@@ -143,7 +147,7 @@ x = |f| = |c * e| = |(a + b) * ((a - b) * -1)| = -3.0
 ```
 * 제출: 자신이 완성한 Matrix.java 파일
 
-## H/W 4: Object instantiation and referencing
+### H/W 4: Object instantiation and referencing
 
 * 기한: 3월30일(수)
 * [Rogue.java](../blob/master/ds2016/Rogue.java?ts=4)에서 `myDungeon()` 함수의 내용을 바꿔 임의로 만들어지는 것과 똑같은 던전을 만드시오.
@@ -156,7 +160,7 @@ x = |f| = |c * e| = |(a + b) * ((a - b) * -1)| = -3.0
     - [Roguelike](https://en.wikipedia.org/wiki/Roguelike) games
     - [Map generation](https://www.google.co.kr/search?q=roguelike+map+generation) for roguelike
 
-## H/W 3: User interaction and control flow
+### H/W 3: User interaction and control flow
 
 * 기한: 3월23일(수)
 * 다음과 같이 **숫자 맞추기** 게임(1부터 100까지)을 하는 Guess.java를 작성해서 제출하시오.
@@ -256,7 +260,7 @@ public class XXX {
             1. 친구에게 답이 어떻게 되는지 물어봐서 설명을 잘 듣고 이해한다.
             1. `state` &larr; 0.
 
-## H/W 2: Array 활용
+### H/W 2: Array 활용
 
 * 이번에는 [촬영을 하지 말아주세요](http://st.depositphotos.com/1054619/4338/v/950/depositphotos_43383903-Photography-prohibited.jpg).
 * 기한: 3월16일(수)
@@ -350,7 +354,7 @@ public class YYY {
                 1. `m` &larr; `m` + 1.
     1. `m` 출력.
 
-## H/W 1: Hello World
+### H/W 1: Hello World
 
 * 기한: 3월9일(수)
 * [Eclipse](http://www.eclipse.org) 설치

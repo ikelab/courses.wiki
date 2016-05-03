@@ -32,6 +32,11 @@
     * 교재에 있는 position 사용: [ListPos.java](../blob/master/ds2016/ListPos.java?ts=4), [LinkedPositionalList.java](../blob/master/ds2016/LinkedPositionalList.java?ts=4), [Position.java](../blob/master/ds2016/Position.java?ts=4), [PositionalList.java](../blob/master/ds2016/PositionalList.java?ts=4)
 * Tree Structures
     * 연습문제: R-8.6, R-8.7(a), R-8.12, R-8.19, R-8.20
+        * Quiz: 5월12일(목)
+        * Breadth-first traversal은 수업시간에 추가로 설명하겠습니다.
+    * Binary tree traversal 구현 (debug trace 꼭 해보세요!)
+        * Linked structure: [Traverse.java](../blob/master/ds2016/Traverse.java?ts=4)
+        * Array representation: [TraverseArr.java](../blob/master/ds2016/TraverseArr.java?ts=4)
 * Heaps and Priority Queues
 * Hash Tables, Maps, and Skip Lists
 * Search Tree Structures

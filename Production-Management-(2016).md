@@ -1,8 +1,4 @@
-# 중간 고사
-## 4월20일(수)
-## Cheating paper A4 한 면 준비해오십시오(양면 아님, 시험 후 제출).
-
-# 강의계획(tentative)
+### 강의계획(tentative)
 1. [Introduction](../blob/master/pm2016/c01.ppt?raw=True)
 1. [The Process View of the Organization](../blob/master/pm2016/c02.ppt?raw=True)
 1. [Understanding the Supply Process: Evaluating Process Capacity](../blob/master/pm2016/c03.ppt?raw=True)
@@ -24,10 +20,12 @@
 1. Sustainable Operations
 1. Business Model Innovation
 
-== Assignment ==
+### Assignment
 
 1. Exhibit 2.1
 1. Exhibit 3.1 or 3.2
 1. Exhibit 4.2
 1. Exhibit 5.1
 1. Exhibit 7.1 or 7.2
+1. Exhibit 12.1~7
+    * 사용할 수 있는 자료 없는 경우 가상의 자료를 만들어 풀이하십시오. 본문에 자료는 사용하지 마십시오.

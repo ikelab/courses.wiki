@@ -10,7 +10,7 @@
 * 9. [총괄계획](../blob/master/ppc2016/c09.ppt?raw=true)
 * 10. [일정계획](../blob/master/ppc2016/c10.ppt?raw=true)
 * 11. [프로젝트 일정계획](../blob/master/ppc2016/c11.ppt?raw=true)
-* 12. 독립수요품목의 재고관리
+* 12. [독립수요품목의 재고관리](../blob/master/ppc2016/c12.ppt?raw=true)
 * 13. 자재소요계획
 * 14. 린 시스템
 * 15. 공급사슬관리

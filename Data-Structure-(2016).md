@@ -37,6 +37,7 @@
     * Binary tree traversal 구현 (debug trace 꼭 해보세요!)
         * Linked structure: [Traverse.java](../blob/master/ds2016/Traverse.java?ts=4)
         * Array representation: [TraverseArr.java](../blob/master/ds2016/TraverseArr.java?ts=4)
+    * [Cannibals and missionaries problem](https://en.wikipedia.org/wiki/Missionaries_and_cannibals_problem): [Puzzle_MC.java](../blob/master/ds2016/Puzzle_MC.java?ts=4)
 * Heaps and Priority Queues
 * Hash Tables, Maps, and Skip Lists
 * Search Tree Structures

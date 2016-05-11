@@ -12,7 +12,7 @@
 1. <strike>Quality Management, Statistical Process Control, and Six-Sigma Capability</strike>
 1. [Lean Operations and the Toyota Production System](../blob/master/pm2016/c11.ppt?raw=True)
 1. [Betting on Uncertain Demand: the Newsvendor Model](../blob/master/pm2016/c12.ppt?raw=True)
-1. Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity
+1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](../blob/master/pm2016/c13.ppt?raw=True)
 1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
 1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
 1. Revenue Management with Capacity Controls

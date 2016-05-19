@@ -50,6 +50,7 @@
         * Array representation: [TraverseArr.java](../blob/master/ds2016/TraverseArr.java?ts=4)
     * [Cannibals and missionaries problem](https://en.wikipedia.org/wiki/Missionaries_and_cannibals_problem): [Puzzle_MC.java](../blob/master/ds2016/Puzzle_MC.java?ts=4)
 * Heaps and Priority Queues
+    * ~~9.5 Adaptable Priority Queue~~ (범위 아님)
     * 연습문제: R-9.1, R-9.2, R-9.4, R-9.5, R-9.9, R-9.12, R-9.13, R-9.15, R-9.22
         * Quiz: 5월19일(목) 16:30~16:40
 * Hash Tables, Maps, and Skip Lists

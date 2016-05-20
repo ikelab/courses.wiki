@@ -13,7 +13,7 @@
 1. [Lean Operations and the Toyota Production System](../blob/master/pm2016/c11.ppt?raw=True)
 1. [Betting on Uncertain Demand: the Newsvendor Model](../blob/master/pm2016/c12.ppt?raw=True)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](../blob/master/pm2016/c13.ppt?raw=True)
-1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model(../blob/master/pm2016/c14.ppt?raw=True)
+1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](../blob/master/pm2016/c14.ppt?raw=True)
 1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
 1. Revenue Management with Capacity Controls
 1. Supply Chain Coordination
@@ -28,4 +28,4 @@
 1. Exhibit 5.1
 1. Exhibit 7.1 or 7.2
 1. Exhibit 12.1~7
-    * 사용할 수 있는 자료 없는 경우 가상의 자료를 만들어 풀이하십시오. 본문에 자료는 사용하지 마십시오.
+    * Exhibit 12.1부터 시작하기 위해서는 Table 12.1과 같은 자료가 필요합니다. 현장에 유사한 자료는 있는 경우 사용하면 됩니다. 만일 적절한 자료 없는 경우 가상의 자료를 임의로 만들어 풀이하십시오. 본문에 있는 자료(Table 12.1)는 사용할 수 없습니다.

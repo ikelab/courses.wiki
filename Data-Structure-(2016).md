@@ -52,8 +52,11 @@
 * Heaps and Priority Queues
     * ~~9.5 Adaptable Priority Queue~~ (범위 아님)
     * 연습문제: R-9.1, R-9.2, R-9.4, R-9.5, R-9.9, R-9.12, R-9.13, R-9.15, R-9.22
-        * Quiz: 5월19일(목) 16:30~16:40
+        * Quiz: 5월24일(화) 16:30~16:40
 * Hash Tables, Maps, and Skip Lists
+    * ~~10.5 Sets, Multisets, and Multimaps~~ (범위 아님)
+    * 연습문제: R-10.3, R-10.4, R-10.5, R-10.6, R-10.8, R-10.16, R-10.21, R-10.29
+        * Quiz: 5월31일(화) 16:30~16:40
 * Search Tree Structures
 * Strings and Dynamic Programming
 * Sorting and Selections

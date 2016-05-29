@@ -13,6 +13,7 @@
 1. [Lean Operations and the Toyota Production System](../blob/master/pm2016/c11.ppt?raw=True)
 1. [Betting on Uncertain Demand: the Newsvendor Model](../blob/master/pm2016/c12.ppt?raw=True)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](../blob/master/pm2016/c13.ppt?raw=True)
+    * [Structure of newsvendor models](../blob/master/pm2016/newsvendor.pdf?raw=True)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](../blob/master/pm2016/c14.ppt?raw=True)
 1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](../blob/master/pm2016/c15.ppt?raw=True)
 1. Revenue Management with Capacity Controls

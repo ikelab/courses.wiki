@@ -56,7 +56,7 @@
 * Hash Tables, Maps, and Skip Lists
     * ~~10.5 Sets, Multisets, and Multimaps~~ (범위 아님)
     * 연습문제: R-10.3, R-10.4, R-10.5, R-10.6, R-10.8, R-10.16, R-10.21, R-10.29
-        * Quiz: 5월2일(목) 16:30~16:40
+        * Quiz: 6월2일(목) 16:30~16:40
 * Search Tree Structures
     * 범위: 11.1, 11.2, 11.3, 11.6.1, 11.6.2
     * 연습문제: R-11.2, R-11.4, R-11.7, R-11.8, R-11.12, R-11.20(a)(b)(c), R-11.25

@@ -5,11 +5,11 @@
 1. [Estimating and Reducing Labor Costs](../blob/master/pm2016/c04.ppt?raw=True)
     * [자동차 시장 strategic positioning](https://www.google.co.kr/search?q=bmw+toyota+strategic+positioning&tbm=isch)
 1. [Project Management](../blob/master/pm2016/c05.ppt?raw=True)
-1. The Link between Operations and Finance
+1. ~~The Link between Operations and Finance~~
 1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](../blob/master/pm2016/c07.ppt?raw=True)
 1. [Variability and Its Impact on Process Performance: Waiting Time Problems](../blob/master/pm2016/c08.ppt?raw=True)
 1. [The Impact of Variability on Process Performance: Throughput Losses](../blob/master/pm2016/c09.ppt?raw=True)
-1. <strike>Quality Management, Statistical Process Control, and Six-Sigma Capability</strike>
+1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
 1. [Lean Operations and the Toyota Production System](../blob/master/pm2016/c11.ppt?raw=True)
 1. [Betting on Uncertain Demand: the Newsvendor Model](../blob/master/pm2016/c12.ppt?raw=True)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](../blob/master/pm2016/c13.ppt?raw=True)
@@ -20,6 +20,10 @@
 1. Supply Chain Coordination
 1. Sustainable Operations
 1. Business Model Innovation
+
+### 평가
+* 출석(10%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(5%)
+* [중간고사 문제](../blob/master/pm2016/exam1.pdf?raw=True)
 
 ### Assignment
 

@@ -53,6 +53,7 @@
     * 범위: 11.1, 11.2, 11.3, 11.6.1, 11.6.2
     * 연습문제: R-11.2, R-11.4, R-11.7, R-11.8, R-11.12, R-11.20(a)(b)(c), R-11.25
 * Strings and Dynamic Programming
+    * ~~12.3 Tries~~ (범위 아님)
 * Sorting and Selections
 * Graphs
 

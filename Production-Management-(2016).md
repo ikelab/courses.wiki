@@ -1,3 +1,7 @@
+### 기말 고사
+* 6월15일(수)
+* Cheating paper A4 한 면 준비해오십시오(양면 아님, 시험 후 제출).
+
 ### 강의계획(tentative)
 1. [Introduction](../blob/master/pm2016/c01.ppt?raw=True)
 1. [The Process View of the Organization](../blob/master/pm2016/c02.ppt?raw=True)
@@ -16,7 +20,7 @@
     * [Structure of newsvendor models](../blob/master/pm2016/newsvendor.pdf?raw=True)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](../blob/master/pm2016/c14.ppt?raw=True)
 1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](../blob/master/pm2016/c15.ppt?raw=True)
-1. Revenue Management with Capacity Controls
+1. [Revenue Management with Capacity Controls](../blob/master/pm2016/c16.ppt?raw=True)
 1. Supply Chain Coordination
 1. Sustainable Operations
 1. Business Model Innovation

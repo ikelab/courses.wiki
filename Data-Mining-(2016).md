@@ -13,7 +13,7 @@ This class introduces basic concept of data mining and trains students to have a
 * 출석(10%), 숙제(20%), 중간고사(30%), 기말고사(30%), 기타(10%)
 
 ### Schedule (tentative)
-1. [Introduction to data mining (Tan et al.)](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)
+1. [Tan et al., Data Mining: Introduction](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)
 1. (S) R 프로그래밍을 위한 환경 준비하기
 1. (S) 데이터 타입, R 프로그래밍
 1. (S) 데이터 조작
@@ -34,6 +34,9 @@ This class introduces basic concept of data mining and trains students to have a
 1. Principle component analysis
 
 ### Assignment
+1. (9/6) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기
+  * 임의로 지정된 학생이 자료 또는 데이터 마이닝 관련 내용 질문
+  * (숙제 점수로 채점하지 않음)
 1. (9/8) (S) "2장 데이터 타입" 공부
   * 강의시간에 질의응답 후, 임의로 지정된 학생이 문제 풀이와 설명
   * 예: 벡터 (1, 2)와 벡터 (1, 1)의 합을 계산하시오.

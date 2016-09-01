@@ -7,7 +7,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(10%)
 
 ### Schedule (tentative)
-1. Understanding the Supply Chain
+1. [Understanding the Supply Chain](https://www.dropbox.com/s/5hasw8sa847b0qa/c01.ppt?dl=0)
 2. Supply Chain Performance: Achieving Strategic Fit and Scope
 3. Supply Chain Drivers and Metrics
 4. Designing Distribution Networks and Applications to Online Sales

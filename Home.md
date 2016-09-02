@@ -2,6 +2,7 @@
 * [[Supply Chain Management (2016)]]
 * [[Data Mining (2016)]]
 * [[Capstone Design (2016)]]
+* [[Production and Operations Management (2016)]]
 
 ### 2016, Spring
 * [[Production Planning and Control (2016)]]

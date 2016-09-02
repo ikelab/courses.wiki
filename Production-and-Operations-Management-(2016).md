@@ -1,0 +1,32 @@
+In this course, we look at organizations as entities that must match the supply of what they produce with the demand for their product by studying a number of quantitative models and qualitative strategies, which can be applied in different ways: i) ensuring that resources are used as efficiently as possible, ii) making desirable trade-offs between competing objectives, iii) redesigning or restructuring our operations so that we can improve performance along multiple dimesions simultaneousely.
+
+The topics of this course are: i) to analyze business processes with the methods and procedures by which a service is completed or a good is produced, ii) to introduce variability into business process analysis, iii) to discuss inventory control, information management, and process flexibility, iv) to cover tools of revenue management, v) to discuss supply chain management, sustainability, and business model innovation.
+
+### Textbooks
+* G. Cachon, C. Terwiesch, “Matching Supply with Demand: An Introduction to Operations Management,” 3rd Ed., McGraw-Hill, 2012.
+* G. Cachon, C. Terwiesch, (이진표, 장병윤, 정욱, 황승준 옮김) “생산 서비스 운영관리: 수요와 공급의 균형,” 3판, 지필미디어, 2013. (번역서)
+
+### References
+* 이상범, 류춘호, “현대 생산 운영관리,” 5판, 명경사, 2015. (생산관리 입문서)
+
+### Schedule (tentative)
+1. [Introduction](https://www.dropbox.com/s/aaqqym6np8jhsbq/c01.ppt?dl=0)
+1. The Process View of the Organization
+1. Understanding the Supply Process: Evaluating Process Capacity
+1. Estimating and Reducing Labor Costs
+1. Project Management
+1. ~~The Link between Operations and Finance~~
+1. Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model
+1. Variability and Its Impact on Process Performance: Waiting Time Problems
+1. The Impact of Variability on Process Performance: Throughput Losses
+1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
+1. Lean Operations and the Toyota Production System
+1. Betting on Uncertain Demand: the Newsvendor Model
+1. Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity
+1. Structure of newsvendor models
+1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
+1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
+1. Revenue Management with Capacity Controls
+1. Supply Chain Coordination
+1. ~~Sustainable Operations~~
+1. ~~Business Model Innovation~~

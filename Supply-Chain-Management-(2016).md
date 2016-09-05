@@ -5,6 +5,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 
 ### Grading
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(10%)
+* 숙제에 나온 문제들의 1/2 가량은 중간, 기말고사에 출제
 
 ### Schedule (tentative)
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/5hasw8sa847b0qa/c01.ppt?dl=0)
@@ -24,3 +25,8 @@ In this course, it is intended to fill the gap between supply chain practice and
 15. Sourcing Decisions in a Supply Chain
 16. Pricing and Revenue Management in a Supply Chain
 17. ~~Sustainability and the Supply Chain~~
+
+### Assignments
+1. (9/13까지) Sec. 1.6 Examples of Supply Chains은 사례 예시와 관련 질문을 통해 우리가 이 과목에서 배울 내용을 잘 보여주고 있습니다. 이 교과의 학습을 통해 우리는 이 절에서 제시된 사례의 내용과 그 중요성을 이해할 수 있습니다. 그리고 제시된 질문이, 무엇을 묻고 있으며, 그 해답을 찾는 것이 왜 중요하며, 적적한 답안을 제시하기 위해 어떻게 해야 하는지 논의할 것입니다. 즉, 이 절에는 우리의 학습목표가 숨어 있습니다. 첫 번째 숙제는 다음과 같습니다: **Sec. 1.6을 읽고 i) 감동을 받았거나, ii) 이해가 되지 않거나, iii) 토의를 해보고 싶은 것 등 어떤 것이라도, "하나 이상" 자신의 관심 내용을 보고서로 작성**
+  * 한 페이지, 수업시간에 제출(표지 없음, 제일 위에 학번과 이름을 적을 것)
+  * 수업시간에 보고서 내용을 토의할 예정임(하고 싶은 사람 우선, 없는 경우 임의로 선택)

@@ -56,7 +56,7 @@ This class introduces basic concept of data mining and trains students to have a
       * 참고: `identical(c(c(1,2), c(2,3)), c(1,2,2,3)) == TRUE`
     * (4, 6, 3)를 만들고 `tmp` 변수에 저장하시오.
     * (4, 6, 3, 4, 6, 3, ..., 4, 6, 3), 여기서 4는 10번 반복
-  * 벡터 v를 ("a", "b", "c", ..., "l")로 하자(참고: `letters`를 확인해볼 것).
+  * 벡터 v를 ("a", "b", "c", ..., "j")로 하자(참고: `letters`를 확인해볼 것).
     * `v`의 길이를 구하시오.
     * 3번 째 값이 무엇인지 보이시오.
     * `v`로부터 ("c", "d", "e", "f") 벡터를 만드시오.

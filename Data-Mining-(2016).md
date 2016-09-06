@@ -10,28 +10,34 @@ This class introduces basic concept of data mining and trains students to have a
 * [R-Fiddle](http://www.r-fiddle.org/)
 
 ### Grading
-* 출석(10%), 숙제(20%), 중간고사(30%), 기말고사(30%), 기타(10%)
+* 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
 ### Schedule (tentative)
 1. [Tan et al., Data Mining: Introduction](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)
-1. (S) R 프로그래밍을 위한 환경 준비하기
-1. (S) 데이터 타입, R 프로그래밍
-1. (S) 데이터 조작
-1. (S) 그래프, 통계분석
-1. (S) 선형회기
-1. (S) 분류알고리즘: 데이터 탐색, 전처리, 모델 평가 방법 설정
-1. (S) 로지스틱 회귀 모델
-1. (S) 의사 결정 나무
-1. (S) 신경망
-1. (S) 서포트 벡터 머신
-1. (S) 클래스 불균형
-1. (S) 문서 분류
+1. (S) 1장. R 프로그래밍을 위한 환경 준비하기
+1. (S) 2장. 데이터 타입
+1. (S) 3장. R 프로그래밍
+  * ~~07. 객체의 불변성~~, ~~08. 모듈 패턴~~
+    * 참고: 취소선(~~이런 것~~)은 수업 시간에 다루지 않는 내용을 표시합니다. 그렇다고 중요하지 않다는 것은 아닙니다. 개별적으로 공부하는 것을 추천하며, 그렇지 않더라도 필요할 때 찾아보기를 바랍니다. 수업 후반에 필요해지면 다시 보도록 하겠습니다.
+1. (S) 4장. 데이터 조작 I
+  * ~~02. 파일 입출력~~
+  * 04. apply 계열 함수: apply(), ~~lapply(), sapply(), tapply(), mapply()~~
+    * 참고: 생략한 내용들은 R 프로그램밍을 잘 하기 위해 중요한 것들입니다. 뒤에 필요할 때 같이 볼 예정입니다.
+  * ~~08. 데이터 프레임 컬럼 접근, 11. 편리한 처리를 위한 데이터의 재표현, 12. MySQL 연동~~
+1. (S) ~~5장. 데이터 조작 II~~
+1. (S) 6장. 그래프
+1. (S) 7장. 통계분석
+  * 04. 분할표: 분할표 작성, 합/비율의 계산, 독립성 검정, ~~피셔의 정확 검정, 맥니마 검정~~
+  * 06. 상관 분석: 피어슨 상관 계수, ~스피어만 상관 계수, 켄달의 순위 상관 계수, 상관 계수 검정~~
+  * 07. 추정 및 검정: 일표본 평균, 독립 이표본 평균, ~~짝지은 이표본 평균, 이표본 분산, 일표본 비율, 이표본 비율~
+1. (S) 8장. 선형회기
+1. (S) 9장. 분류알고리즘 I: 데이터 탐색, 전처리, 모델 평가 방법 설정
+1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
 1. (Z) Clustering
 1. (Z) Outlier detection
 1. (Z) Time series analysis and mining
 1. (Z) Association rules
 1. (Z) Social network analysis
-1. Principle component analysis
 
 ### Assignment
 1. (9/6) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기

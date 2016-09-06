@@ -76,7 +76,7 @@ This class introduces basic concept of data mining and trains students to have a
     * `B`와 `A`의 [element-wise](http://www.statmethods.net/advstats/matrix.html) 덧셈, 뺄셈, 곱셉, 나눗셈을 수행하시오.
     * `A`와 `B`가 같은 행렬인지 확인하시오(element-wise 아님, 즉, `A == B`아님).
   * 다음의 연립방정식의 해를 구하려한다: x + y - z = 0, 2x - y + 3z = 9, x + 2y + z = 8
-    * 위의 연립방정식을 A &middot; w = b의 행렬로 표시할 때 `A`와 `b'를 만드시오.
+    * 위의 연립방정식을 A &middot; w = b의 행렬로 표시할 때 `A`와 `b`를 만드시오.
     * `A`의 역행렬을 구하여 w를 구하시오.
     * `solve()`를 사용하여 w를 구하시오.
     * `A`와 w의 곱이 `b`가 맞는지 확인하시오.

@@ -7,8 +7,13 @@ This class is for supporting students to complete their final project required t
 1. (9/7) [Orientation](https://www.dropbox.com/s/ht06f7plw8te00d/%EC%A1%B8%EC%97%85%EA%B3%BC%EC%A0%9C%20%EB%B0%9C%ED%91%9C%20%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98_%ED%95%98%EB%B0%98%EA%B8%B0.pptx?dl=0) & 팀 구성
   * 지도교수 선정
   * 지도교수 면담(1차): [양식](https://www.dropbox.com/s/o2at5waxqtw2ju6/1%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
-1. (9/21) 프로젝트 초안 발표
-  * 주제명, 필요성, 주제소개, 연구방법, 예상결과, 수행일정, 역할분담 등
+1. (9/21) 프로젝트 초안 발표 및 캡스톤 프로젝트 신청
+  * 초안
+    * 주제, 필요성, 주제소개, 연구방법, 예상결과, 수행일정, 역할분담 등
+  * 캡스톤 프로젝트
+    * [캡스톤 디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14593&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=)
+    * [기업요구형 캡스톤디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14594&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=)
+    * 담당자: 홍지은, 510-1087, hong8655@pusan.ac.kr
 1. (9/28) 진행 사항 보고
 1. (10/5) 관련 연구 조사
 1. (10/12) 지도교수 면담(2차) -- 수업 없음

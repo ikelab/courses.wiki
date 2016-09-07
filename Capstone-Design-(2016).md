@@ -1,7 +1,7 @@
 This class is for supporting students to complete their final project required to be graduated. Every students will be grouped into a team and an advisory professor will be assigned to a team. After carrying out research and development, each team will be evaluated with their presentation and written reports based on their project outcome.
 
 ### Teams
-| 조 | 조원 | 지도교수(가안) | 주제(가안) |
+| 조 | 조원 | 지도교수 (가안) | 주제 (가안) |
 | :---: | --- | :---: | --- |
 |1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈 | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
 |2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 | 홍순도 | 스마트 쇼핑 카트 설계 |

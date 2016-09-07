@@ -1,1 +1,1 @@
-Information & Knowledge Engineering Lab.
+[Information & Knowledge Engineering Lab.](https://ikelab.github.io/)

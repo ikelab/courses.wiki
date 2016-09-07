@@ -1,12 +1,19 @@
 This class is for supporting students to complete their final project required to be graduated. Every students will be grouped into a team and an advisory professor will be assigned to a team. After carrying out research and development, each team will be evaluated with their presentation and written reports based on their project outcome.
 
 ### Teams
-* (To be determined)
+|  | 조원 | 지도교수(가안) | 주제(가안) |
+| --- | --- | :---: | --- |
+|1조| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈 | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
+|2조| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 | 홍순도 | 스마트 쇼핑 카트 설계 |
+|3조| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 | 박찬석 | 산업재해 발생시 사망률 예측 |
+|4조| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 | 류광열 | 야적장 관리를 위한 시스템 설계 |
+|5조| [김기연](mailto:kiyeon01111@naver.com), 최태원, 정나미, 원초롱 | 박찬석 | Korail 연계 티케팅 |
+|6조| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱	 | 김갑환 | 공정을 고려한 전반적인 설비재배치 |
 
 ### Schedule (tentative)
 1. (9/7) [Orientation](https://www.dropbox.com/s/ht06f7plw8te00d/%EC%A1%B8%EC%97%85%EA%B3%BC%EC%A0%9C%20%EB%B0%9C%ED%91%9C%20%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98_%ED%95%98%EB%B0%98%EA%B8%B0.pptx?dl=0) & 팀 구성
-  * 지도교수 선정
-  * 지도교수 면담(1차): [양식](https://www.dropbox.com/s/o2at5waxqtw2ju6/1%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
+  * 주제 및 지도교수 선정
+  * 지도교수 면담(1차): [양식](https://www.dropbox.com/s/o2at5waxqtw2ju6/1%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0) (추가로 아래 "초안" 내용으로 한 페이지 보고서를 준비해 가는 것이 좋습니다.)
 1. (9/21) 프로젝트 초안 발표 및 캡스톤 프로젝트 신청
   * 초안
     * 주제, 필요성, 주제소개, 연구방법, 예상결과, 수행일정, 역할분담 등

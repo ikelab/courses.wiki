@@ -45,10 +45,10 @@ This class introduces basic concept of data mining and trains students to have a
 * [모든 수강생](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=강재철,권민국,김근순,김민웅,김보성,김서영,김소담,김재혁,김정욱,김주연,동슈징,민영준,박성문,박원주,박진형,샤빙,신후철,원초롱,이하준,임지원,정성화,정종원,정진환,최수현,홍상우)
 
 ### Assignment
-1. (9/6) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기
+1. (9/6 수업시간까지) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기
   * 임의로 지정된 학생이 자료 또는 데이터 마이닝 관련 내용 질문
   * (숙제 점수로 채점하지 않음)
-1. (9/8) (S) "2장 데이터 타입" 공부
+1. (9/8 수업시간까지) (S) "2장 데이터 타입" 공부
   * 강의시간에 질의응답 후, 임의로 지정된 학생이 문제 풀이와 설명
   * 다음 주 변수 이름으로 적절한 것은?
     * `a`, `2a`, `a2`, `x.y`, `.2`, `.x`, `a-b`
@@ -90,6 +90,10 @@ This class introduces basic concept of data mining and trains students to have a
     * `d`의 컬럼 y만 보이시오.
     * `d`의 2번째 행 3번째 열에 있는 값을 보이시오.
     * `d`에서 1행부터 3행까지 y와 z 컬럼만 선택해서 보이시오.
+1. (9/13 수업시간까지) Grinberg, Reed, [Programming Exercises for R](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/reed/rexercises.pdf)에서
+  * Exercises 1. Vector
+  * Exercises 2. Matrices
+  * Exercises 3. Simple Functions
 
 ### Term Project
 * (추후 일정 공지)

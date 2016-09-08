@@ -41,6 +41,9 @@ This class introduces basic concept of data mining and trains students to have a
 1. (Z) Association rules
 1. (Z) Social network analysis
 
+### 선택
+* [모든 수강생](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=강재철,권민국,김근순,김민웅,김보성,김서영,김소담,김재혁,김정욱,김주연,동슈징,민영준,박성문,박원주,박진형,샤빙,신후철,원초롱,이하준,임지원,정성화,정종원,정진환,최수현,홍상우)
+
 ### Assignment
 1. (9/6) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기
   * 임의로 지정된 학생이 자료 또는 데이터 마이닝 관련 내용 질문

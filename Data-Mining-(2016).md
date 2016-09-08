@@ -94,6 +94,7 @@ This class introduces basic concept of data mining and trains students to have a
   * Exercises 1. Vector
   * Exercises 2. Matrices
   * Exercises 3. Simple Functions
+  * (S)의 3장을 공부하고, 4장에서 관련된 내용을 찾아보세요(`apply()` 등)
 
 ### Term Project
 * (추후 일정 공지)

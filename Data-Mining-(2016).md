@@ -12,6 +12,9 @@ This class introduces basic concept of data mining and trains students to have a
 ### Grading
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
+#### Quiz #1 (9/27 수업시간, 전산실)
+* [Assignment](#assignment) 2~4의 숙제 점수를 이 Quiz로 평가함
+
 ### Schedule (tentative)
 1. [Tan et al., Data Mining: Introduction](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)
 1. (S) 1장. R 프로그래밍을 위한 환경 준비하기
@@ -95,6 +98,7 @@ This class introduces basic concept of data mining and trains students to have a
   * Exercises 2. Matrices
   * Exercises 3. Simple Functions
   * (S)의 3장을 공부하고, 4장에서 관련된 내용을 찾아보세요(`apply()` 등)
+1. (9/20) (S) 6장까지 위 [Schedule](#schedule-tentative)에 지정된 범위 내용 공부
 
 ### Term Project
 * (추후 일정 공지)

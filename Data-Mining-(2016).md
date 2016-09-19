@@ -13,6 +13,7 @@ This class introduces basic concept of data mining and trains students to have a
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
 #### Quiz #1 (9/27 수업시간, 전산실)
+* 범위: [Assignment](#assignment) 2~4
 * [Assignment](#assignment) 2~4의 숙제 점수를 이 Quiz로 평가함
 
 ### Schedule (tentative)

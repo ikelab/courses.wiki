@@ -14,6 +14,8 @@ This class introduces basic concept of data mining and trains students to have a
 
 #### Quiz #1 (9/27 수업시간, 전산실)
 * 범위: [Assignment](#assignment) 2~4
+  * Assignment 3의 문제들과 유사한 것을 2 문제 출제
+     * 예: ![equation](http://www.sciweavers.org/tex2img.php?eq=1%2Bsin%28mc%5E2%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
 * [Assignment](#assignment) 2~4의 숙제 점수를 이 Quiz로 평가함
 
 ### Schedule (tentative)

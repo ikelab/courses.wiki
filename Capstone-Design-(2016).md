@@ -6,7 +6,7 @@ This class is for supporting students to complete their final project required t
 |1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈 | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
 |2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 | 홍순도 | 스마트 쇼핑 카트 설계 |
 |3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 | 박찬석 | 산업재해 발생시 사망률 예측 |
-|4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 | 류광열 | 야적장 관리를 위한 시스템 설계 |
+|4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 | 류광열 | IoT 기반 저압 전동기 고장 예측 시스템 설계 |
 |5| [김기연](mailto:kiyeon01111@naver.com), 최태원, 정나미, 원초롱 | 박찬석 | Korail 빈 좌석 연계 티케팅 |
 |6| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱	 | 김갑환 | 공정을 고려한 전반적인 설비재배치 |
 

@@ -1,13 +1,16 @@
 This class introduces basic concept of data mining and trains students to have ability of handling practical data using data mining technique. R is adopted to conduct the study. The class also provides techniques related to big data, which can be used in real practices.
 
 ### Text
-* (S) 서민구, [R을 이용한 데이터 분석 실무](http://r4pda.co.kr/), 길벗, 2014
+* (S) 서민구, "[R을 이용한 데이터 분석 실무](http://r4pda.co.kr/)," 길벗, 2014
 * (Z) Yanchang Zhao, [R and Data Mining: Examples and Case Studies](http://www.rdatamining.com/docs/RDataMining-book.pdf), 2015
 
-## Resources
+### Resources
 * [RDataMining.com: R and Data Mining](http://www.rdatamining.com/)
 * [27 Free Data Mining Books](http://www.dataonfocus.com/21-free-data-mining-books/)
 * [R-Fiddle](http://www.r-fiddle.org/)
+
+### References
+* (B) 배도선, 이낙영 외, "통계학 이론과 응용," 청문각, 2004
 
 ### Grading
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)

@@ -13,10 +13,22 @@ This class introduces basic concept of data mining and trains students to have a
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
 #### Quiz #1 (9/27 수업시간, 전산실)
-* 범위: [Assignment](#assignment) 2~4
-  * Assignment 3의 문제들과 유사한 것을 2 문제 출제
-     * 예: ![equation](http://www.sciweavers.org/tex2img.php?eq=1%2Bsin%28mc%5E2%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=)
 * [Assignment](#assignment) 2~4의 숙제 점수를 이 Quiz로 평가함
+* 범위: [Assignment](#assignment) 2~4
+  * Assignment 3의 문제들과 유사한 것을 두 문제 출제
+     * 예: 행의 개수 `r`과 `c`를 argument로 입력 받아 다음과 같은 `r`-by-`c` 행렬을 만드는 `ex1(r, c)` 함수를 작성하시오.
+  ```
+  > ex1(5, 9)
+       [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9]
+  [1,]    9    8    7    6    5    4    3    2    1
+  [2,]    0    9    8    7    6    5    4    3    2
+  [3,]    0    0    9    8    7    6    5    4    3
+  [4,]    0    0    0    9    8    7    6    5    4
+  [5,]    0    0    0    0    9    8    7    6    5
+  ```
+  * Assignment 4의 교재 내용을 약간 변형하여 두 문제 출제
+     * 예: iris에서 versicolor 종에 대한 자료 중 Sepal.Length가 평균보다 큰 행만 뽑아내는 함수 `ex2()`를 작성하시오. 이때 Sepal.Length와 Sepal.Width만 결과에 포함되게 하시오.
+  * 추가로 전반적인 응용 능력을 확인하는 문제 하나 출제
 
 ### Schedule (tentative)
 1. [Tan et al., Data Mining: Introduction](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)

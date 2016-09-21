@@ -3,12 +3,13 @@ This class is for supporting students to complete their final project required t
 ### Teams
 | 조 | 조원 | 지도교수 (희망) | 주제 (가안) |
 | :---: | --- | :---: | --- |
-|1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈 | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
-|2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 | 홍순도 | 스마트 쇼핑 카트 설계 |
-|3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 | 박찬석 | 산업재해 발생시 사망률 예측 |
-|4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 | 류광열 | IoT 기반 저압 전동기 고장 예측 시스템 설계 |
-|5| [김기연](mailto:kiyeon01111@naver.com), 최태원, 정나미, 원초롱 | 박찬석 | Korail 빈 좌석 연계 티케팅 |
-|6| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱	 | 김갑환 | 공정을 고려한 전반적인 설비재배치 |
+|1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=민덕연,안준영,장병훈) | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
+|2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박태영,김도근,손웅,김서영) | 홍순도 | 스마트 쇼핑 카트 설계 |
+|3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이두영,정지훈,이원범,최용하) | 박찬석 | 산업재해 발생시 사망률 예측 |
+|4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,박찬호,김소담,김수연) | 류광열 | IoT 기반 저압 전동기 고장 예측 시스템 설계 |
+|5| [김기연](mailto:kiyeon01111@naver.com), 최태원, 정나미, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김기연,최태원,정나미,원초롱) | 박찬석 | Korail 빈 좌석 연계 티케팅 |
+|6| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=신승동,강경태,김휘태,왕롱) | 김갑환 | 공정을 고려한 전반적인 설비재배치 |
+* [조 임의 선택](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=1조,2조,3조,4조,5조,6조)
 
 ### Schedule (tentative)
 1. (9/7) [Orientation](https://www.dropbox.com/s/ht06f7plw8te00d/%EC%A1%B8%EC%97%85%EA%B3%BC%EC%A0%9C%20%EB%B0%9C%ED%91%9C%20%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98_%ED%95%98%EB%B0%98%EA%B8%B0.pptx?dl=0) & 팀 구성

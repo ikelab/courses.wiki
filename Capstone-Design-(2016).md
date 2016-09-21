@@ -23,6 +23,8 @@ This class is for supporting students to complete their final project required t
     * [기업요구형 캡스톤디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14594&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=)
     * 담당자: 홍지은, 510-1087, hong8655@pusan.ac.kr
 1. (9/28) 진행 사항 보고
+  * 첫 초안 발표 이후 진행된 연구 내용을 중점적으로 발표
+  * 초안 발표 때 나온 코멘트와 질문 등을 참고하여('참고'지 '반드시 따라서'가 아닙니다) 연구를 진행하고 발표 내용을 보충
 1. (10/5) 관련 연구 조사
 1. (10/12) 지도교수 면담(2차) -- 수업 없음
   * [양식](https://www.dropbox.com/s/bpoailnm27kg6j4/2%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)

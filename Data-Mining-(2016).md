@@ -17,7 +17,7 @@ This class introduces basic concept of data mining and trains students to have a
 * 범위: [Assignment](#assignment) 2~4
   * Assignment 3의 문제들과 유사한 것을 두 문제 출제
      * 예: 행의 개수 `r`과 `c`를 argument로 입력 받아 다음과 같은 `r`-by-`c` 행렬을 만드는 `ex1(r, c)` 함수를 작성하시오.
-  ```
+  ```r
   > ex1(5, 9)
        [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9]
   [1,]    9    8    7    6    5    4    3    2    1

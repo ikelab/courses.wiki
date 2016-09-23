@@ -35,6 +35,11 @@ In this course, it is intended to fill the gap between supply chain practice and
   * 수업시간에 보고서 내용을 토의할 예정임(하고 싶은 사람 우선, 없는 경우 임의로 선택)
 1. (9/25까지) [Ch. 2 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=68698)(PLMS에 설문조사 형식으로 올라가 있음)
   * "질문에 답하세요"를 누르면 숙제를 시작할 수 있습니다.
+    * **1~10번까지 하면 됩니다. Blockbuster와 관련된 11, 12, 13번은 할 필요 없습니다.**
+    * **한번 제출하고 나면 '수정'이나 '다시 제출'이 안됩니다. 주의해주세요.**
+      * 다음 번부터 실제 숙제를 할 때, 만일 실수로 완성하지 못하고 제출했다면 나에게 메일로 답을 적어보내는 것으로 하죠. '여러 번 제출'하게 할 수도 있지만 학생들이 많아 제출 된 것을 제대로 관리하는 것이 상당히 힘들 것 같아서입니다.
   * 이 숙제는 점수 채점을 하지 않습니다. 이와 같은 방법으로 숙제를 하는 것에 어려운 점이 없을지 확인해보기 위한 목적입니다.
     * 문제가 있을 경우 bhha@pusan.ac.kr로 메일을 보내거나 알려주세요.
-1. (9/29까지) [Ch. 3 온라인 숙제](http://plms.pusan.ac.kr/mod/assign/view.php?id=70260) Case Study "Seven-Eleven Japan Co."의  7개의 Study Questions에 대해 답변하세요. 각 질문 당 100 단어 내외로 작성해주세요.
+1. (10/2까지) [Ch. 3 온라인 숙제](http://plms.pusan.ac.kr/mod/assign/view.php?id=70260) Case Study "Seven-Eleven Japan Co."의  7개의 Study Questions에 대해 답변하세요.
+  * 각 질문 당 100 단어 내외로 작성해주세요.
+  * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**

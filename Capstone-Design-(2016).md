@@ -3,7 +3,7 @@ This class is for supporting students to complete their final project required t
 ### Teams
 | 조 | 조원 | 지도교수 (희망) | 주제 (가안) |
 | :---: | --- | :---: | --- |
-|1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=민덕연,안준영,장병훈) | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
+|1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈, 옥승범 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=민덕연,안준영,장병훈) | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
 |2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박태영,김도근,손웅,김서영) | 홍순도 | Self Card Design |
 |3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이두영,정지훈,이원범,최용하) | 박찬석 | 데이터 마이닝을 활용한 산업재해 예측 모델 개발 |
 |4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,박찬호,김소담,김수연) | 류광열 | IoT 기반 저압 전동기 고장 진단 시스템 설계 |

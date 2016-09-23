@@ -13,7 +13,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Introduction](https://www.dropbox.com/s/aaqqym6np8jhsbq/c01.ppt?dl=0)
 1. [The Process View of the Organization](https://www.dropbox.com/s/4r83c33esq8vzo9/c02.ppt?dl=0)
 1. [Understanding the Supply Process: Evaluating Process Capacity](https://www.dropbox.com/s/g5s4077q3qqk6vv/c03.ppt?dl=0)
-1. Estimating and Reducing Labor Costs
+1. [Estimating and Reducing Labor Costs](https://www.dropbox.com/s/34lzvcwvp9isk2e/c04.ppt?dl=0)
 1. Project Management
 1. ~~The Link between Operations and Finance~~
 1. Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model
@@ -41,3 +41,4 @@ The topics of this course are: i) to analyze business processes with the methods
 
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs
   * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행
+2. Exhibit 4.2: Labor cost calculation

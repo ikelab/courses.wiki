@@ -4,19 +4,14 @@ This class introduces basic concept of data mining and trains students to have a
 * (S) 서민구, "[R을 이용한 데이터 분석 실무](http://r4pda.co.kr/)," 길벗, 2014
 * (Z) Yanchang Zhao, [R and Data Mining: Examples and Case Studies](http://www.rdatamining.com/docs/RDataMining-book.pdf), 2015
 
-### Resources
-* [RDataMining.com: R and Data Mining](http://www.rdatamining.com/)
-* [27 Free Data Mining Books](http://www.dataonfocus.com/21-free-data-mining-books/)
-* [R-Fiddle](http://www.r-fiddle.org/)
-
 ### References
 * (B) 배도선, 이낙영 외, "통계학 이론과 응용," 청문각, 2004
 
 ### Grading
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
-#### Quiz #1 (9/27 수업시간, 전산실)
-* [Assignment](#assignment) 2~4의 숙제 점수를 이 Quiz로 평가함
+#### 숙제평가 #1 (9/27 수업시간, 전산실)
+* [Assignment](#assignment) 2~4의 숙제 점수를 평가함
 * 범위: [Assignment](#assignment) 2~4
   * Assignment 3의 문제들과 유사한 것을 두 문제 출제
      * 예: 행의 개수 `r`과 `c`를 argument로 입력 받아 다음과 같은 `r`-by-`c` 행렬을 만드는 `ex1(r, c)` 함수를 작성하시오.
@@ -32,6 +27,14 @@ This class introduces basic concept of data mining and trains students to have a
   * Assignment 4의 교재 내용을 약간 변형하여 두 문제 출제
      * 예: iris에서 versicolor 종에 대한 자료 중 Sepal.Length가 평균보다 큰 행만 뽑아내는 함수 `ex2()`를 작성하시오. 이때 Sepal.Length와 Sepal.Width만 결과에 포함되게 하시오.
   * 추가로 전반적인 응용 능력을 확인하는 문제 하나 출제
+
+### Resources
+* [RDataMining.com: R and Data Mining](http://www.rdatamining.com/)
+* [27 Free Data Mining Books](http://www.dataonfocus.com/21-free-data-mining-books/)
+* [R-Fiddle](http://www.r-fiddle.org/)
+
+### 읽을 거리
+* [아버지 떠올리며 어르신 C형간염 진료 매진했을 뿐인데](http://media.daum.net/society/welfare/newsview?newsid=20160925192454519)
 
 ### Schedule (tentative)
 1. [Tan et al., Data Mining: Introduction](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)

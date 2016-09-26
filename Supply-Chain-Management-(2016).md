@@ -12,7 +12,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/5hasw8sa847b0qa/c01.ppt?dl=0)
 2. [Supply Chain Performance: Achieving Strategic Fit and Scope](https://www.dropbox.com/s/eplks8n1cz4tmry/c02.ppt?dl=0)
 3. [Supply Chain Drivers and Metrics](https://www.dropbox.com/s/ccsduasl34twy88/c03.ppt?dl=0)
-4. Designing Distribution Networks and Applications to Online Sales
+4. [Designing Distribution Networks and Applications to Online Sales](https://www.dropbox.com/s/k1n7i2gwwt7lqib/c04.ppt?dl=0)
 5. Network Design in the Supply Chain
 6. ~~Designing Global Supply Chain Networks~~
 7. ~~Demand Forecasting in a Supply Chain~~

@@ -11,6 +11,7 @@ This class introduces basic concept of data mining and trains students to have a
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
 #### 숙제평가 #1 (9/27 수업시간, 전산실)
+* [여기](http://plms.pusan.ac.kr/mod/assign/view.php?id=70473)에 작성한 코드를 제출해주세요.
 * [Assignment](#assignment) 2~4의 숙제 점수를 평가함
 * 범위: [Assignment](#assignment) 2~4
   * Assignment 3의 문제들과 유사한 것을 두 문제 출제
@@ -35,6 +36,7 @@ This class introduces basic concept of data mining and trains students to have a
 
 ### 읽을 거리
 * [아버지 떠올리며 어르신 C형간염 진료 매진했을 뿐인데](http://media.daum.net/society/welfare/newsview?newsid=20160925192454519)
+* [현재가 된 인공지능과 당신의 이야기](https://storyfunding.daum.net/project/4273)
 
 ### Schedule (tentative)
 1. [Tan et al., Data Mining: Introduction](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap1_intro.ppt)

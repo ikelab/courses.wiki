@@ -11,6 +11,7 @@ This class introduces basic concept of data mining and trains students to have a
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
 #### 숙제평가 #1 (9/27 수업시간, 전산실)
+* [[문제|DM2016 Assignment Evaluation #1]]
 * [여기](http://plms.pusan.ac.kr/mod/assign/view.php?id=70473)에 작성한 코드를 제출해주세요.
 * [Assignment](#assignment) 2~4의 숙제 점수를 평가함
 * 범위: [Assignment](#assignment) 2~4

@@ -29,7 +29,7 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
 ```
 
 ### 3. Data manipulation
-`iris` 데이터 세트에서 versicolor 종에 대한 자료 중 Sepal.Length가 평균보다 **1.1배 이상 큰** 행만 골라내는 함수 `fn3()`를 작성하시오. 결과는 Sepal.Length와 Sepal.Width만 포함하도록 하며, Sepal.Length와 Sepal.Width 순으로 정렬하시오. 구체적인 실행 예시는 다음과 같다:
+`iris` 데이터 세트에서 versicolor 종에 대한 자료 중 Sepal.Length가 **평균보다 1.1배 이상 큰** 행만 골라내는 함수 `fn3()`를 작성하시오. 결과는 Sepal.Length와 Sepal.Width만 포함하도록 하며, Sepal.Length와 Sepal.Width 순으로 정렬하시오. 구체적인 실행 예시는 다음과 같다:
 ```r
 > fn3()
    Sepal.Length Sepal.Width
@@ -45,7 +45,7 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
 ```
 
 ### 4. Graphing
-정규분포를 따르는 난수를 생성하는 함수 `rnorm()`과 확률밀도함수를 구하는 함수 `dnorm()`을 사용하여, `n`을 입력 받아 정규분포에서 `n` 개의 난수를 뽑아 histogram과 확률밀도함수를 동시에 그리는 함수 `fn4(n)`을 작성하시오. 구체적인 실행 예시는 다음과 같다:
+정규분포를 따르는 난수를 생성하는 함수 `rnorm()`과 확률밀도함수를 구하는 함수 `dnorm()`을 사용하여, `n`을 입력 받아 표준정규분포에서 `n` 개의 난수를 뽑아 histogram과 표준정규분포의 확률밀도함수를 동시에 그리는 함수 `fn4(n)`을 작성하시오. 구체적인 실행 예시는 다음과 같다:
 ```r
 > fn4(100)
 ```

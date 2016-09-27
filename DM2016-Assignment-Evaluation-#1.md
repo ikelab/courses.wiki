@@ -37,6 +37,20 @@ fn1 <- function(x, n) {
 * 해답
 ```r
 fn2 <- function(n) {
+	p = diag(n)
+	p[, 1] = 1
+	for (i in 3:n) {
+		for (j in 2:(i - 1)) {
+			p[i, j] = p[i - 1, j - 1] + p[i - 1, j]
+		}
+	}
+	p[p == 0] = NA
+	p
+}
+```
+* 다른 해답
+```r
+fn2 <- function(n) {
 	p = outer(0:(n - 1), 0:(n - 1), choose)
 	p[p == 0] = NA
 	p

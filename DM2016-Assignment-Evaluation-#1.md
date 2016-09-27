@@ -9,6 +9,13 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
  [1] 19.00000 20.00000 18.33333 17.16667 17.00000 14.50000 17.00000 19.33333
  [9] 21.83333 20.66667
 ```
+* 해답
+```r
+fn1 <- function(x, n) {
+	l = length(x)
+	apply(sapply(1:n, function(k) {x[k:(l - n + k)]}) / n, 1, sum)
+}
+```
 
 ### 2. Matrix
 주어진 `n`에 대하여 `n` 줄의 크기를 가지는 [파스칼의 삼각형](https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%8A%A4%EC%B9%BC%EC%9D%98_%EC%82%BC%EA%B0%81%ED%98%95)을 만드는 함수 `fn2(n)`을 작성하시오. 구체적인 실행 예시는 다음과 같다:
@@ -27,6 +34,14 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
 [5,]    1    4    6    4    1   NA
 [6,]    1    5   10   10    5    1
 ```
+* 해답
+```r
+fn2 <- function(n) {
+	p = outer(0:(n - 1), 0:(n - 1), choose)
+	p[p == 0] = NA
+	p
+}
+```
 
 ### 3. Data manipulation
 `iris` 데이터 세트에서 versicolor 종에 대한 자료 중 Sepal.Length가 **평균보다 1.1배 이상 큰** 행만 골라내는 함수 `fn3()`를 작성하시오. 결과는 Sepal.Length와 Sepal.Width만 포함하도록 하며, Sepal.Length와 Sepal.Width 순으로 정렬하시오. 구체적인 실행 예시는 다음과 같다:
@@ -43,6 +58,15 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
 53          6.9         3.1
 51          7.0         3.2
 ```
+* 해답
+  * 평균을 전체 평균이 아니라 versicolor 종의 평균을 사용해도 무방합니다.
+```r
+fn3 <- function() {
+	x = subset(iris, Species == 'versicolor' & Sepal.Length > mean(iris$Sepal.Length) * 1.1,
+		select=c(Sepal.Length, Sepal.Width))
+	orderBy(~ Sepal.Length + Sepal.Width, x)
+}
+```
 
 ### 4. Graphing
 정규분포를 따르는 난수를 생성하는 함수 `rnorm()`과 확률밀도함수를 구하는 함수 `dnorm()`을 사용하여, `n`을 입력 받아 표준정규분포에서 `n` 개의 난수를 뽑아 histogram과 표준정규분포의 확률밀도함수를 동시에 그리는 함수 `fn4(n)`을 작성하시오. 구체적인 실행 예시는 다음과 같다:
@@ -54,3 +78,12 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
 > fn4(10000)
 ```
 ![](https://github.com/ikelab/courses/blob/master/dm2016/fn4_10000.png)
+* 해답
+```r
+fn4 <- function(n) {
+	hist(rnorm(n), freq=F)
+	x = seq(-4, 4, 0.01)
+	y = dnorm(x)
+	lines(x, y)
+}
+```

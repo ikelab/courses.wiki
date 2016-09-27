@@ -12,6 +12,12 @@ This class introduces basic concept of data mining and trains students to have a
 
 #### 숙제평가 #1 (9/27 수업시간, 전산실)
 * [[문제|DM2016 Assignment Evaluation #1]]
+  * 채점 기준(각 문제 당)
+    * 1점: 관련 코드가 조금이라도 있으면
+    * 2점: 관련 코드가 있으면(예: 1번 문제에서 Exercise 3-2의 해답을 붙여놓은 경우)
+    * 3점: 문제에 적절한 노력이 보이면
+    * 4점: 완벽에 조금 모자라면
+    * 5점: 완벽하면
 * [여기](http://plms.pusan.ac.kr/mod/assign/view.php?id=70473)에 작성한 코드를 제출해주세요.
 * [Assignment](#assignment) 2~4의 숙제 점수를 평가함
 * 범위: [Assignment](#assignment) 2~4

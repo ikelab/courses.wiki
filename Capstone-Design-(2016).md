@@ -19,13 +19,20 @@ This class is for supporting students to complete their final project required t
   * 초안
     * 주제, 필요성, 주제소개, 연구방법, 예상결과, 수행일정, 역할분담 등
   * 캡스톤 프로젝트
-    * [캡스톤 디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14593&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=)
-    * [기업요구형 캡스톤디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14594&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=)
+    * [캡스톤 디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14593&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=), [기업요구형 캡스톤디자인](http://linc.pusan.ac.kr/02_edu/02_original.php?idx=14594&pg_mode=View&bid=snotice&page=0%A2%E7_search=%A2%E7_yn=&sv=&sw=&gid=)
     * 담당자: 홍지은, 510-1087, hong8655@pusan.ac.kr
 1. (9/28) 진행 사항 보고
   * 첫 초안 발표 이후 진행된 연구 내용을 중점적으로 발표
   * 초안 발표 때 나온 코멘트와 질문 등을 참고하여('참고'지 '반드시 따라서'가 아닙니다) 연구를 진행하고 발표 내용을 보충
-1. (10/5) 관련 연구 조사
+1. (10/5) 관련 연구 공부
+  * (지난 발표 때 나온 코멘트와 질문 등을 참고하여 변경, 추가된 내용 발표에 더하여)
+  * 관련 연구 요약 발표
+    * 기존 관련 연구 내용 검토
+      * 부산대학교 도서관 [학술논문 검색](https://lib.pusan.ac.kr/resource/e-article/) 이용
+    * 기존 연구방법/한계/문제점 등을 요약하고 자신들의 연구와 비교
+    * 참고
+      * [논문 잘 쓰는 법](http://darkpgmr.tistory.com/124)
+      * [과학 논문 작성 과정에 관한 고찰](http://scienceon.hani.co.kr/151818)
 1. (10/12) 지도교수 면담(2차) -- 수업 없음
   * [양식](https://www.dropbox.com/s/bpoailnm27kg6j4/2%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
 1. (10/19) 진행 사항 보고

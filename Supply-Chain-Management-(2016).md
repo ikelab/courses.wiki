@@ -1,12 +1,15 @@
 In this course, it is intended to fill the gap between supply chain practice and academic community by providing state-of-the-art models, concepts, and solution methods that are important for the design, control, operation, and management of supply chain systems. In particular, it will be attempted both to convey the intuition behind many key supply chain concepts and to provide simple techniques that can be used to analyze various aspects of the supply chain.
 
-### Textbook
-* Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
-
 ### Grading
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(10%)
   * [[숙제 점수(9/26자)|SCM2016숙제점수]]
 * 숙제에 나온 문제들의 1/2 가량은 중간, 기말고사에 출제
+
+### Textbook
+* Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
+
+### 읽을 거리
+* ["샌드위치 왔어요"..美서 첫 상용 드론 배달 성공](http://media.daum.net/foreign/others/newsview?newsid=20160724150515897)
 
 ### Schedule (tentative)
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/5hasw8sa847b0qa/c01.ppt?dl=0)

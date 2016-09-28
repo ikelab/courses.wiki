@@ -101,8 +101,6 @@ fn3 <- function() {
 ```r
 fn4 <- function(n) {
 	hist(rnorm(n), freq=F)
-	x = seq(-4, 4, 0.01)
-	y = dnorm(x)
-	lines(x, y)
+	curve(dnorm, -5, 5, add=T)
 }
 ```

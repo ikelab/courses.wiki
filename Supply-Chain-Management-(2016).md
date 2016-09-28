@@ -43,5 +43,5 @@ In this course, it is intended to fill the gap between supply chain practice and
     * 이와 같은 방법으로 숙제를 하는 것에 어려운 점이 없을지 확인해보기 위한 목적입니다.
     * 문제가 있을 경우 bhha@pusan.ac.kr로 메일을 보내거나 알려주세요.
 1. (10/2까지) [Ch. 3 온라인 숙제](http://plms.pusan.ac.kr/mod/assign/view.php?id=70260) Case Study "Seven-Eleven Japan Co."의  7개의 Study Questions에 대해 답변하세요.
-  * 각 질문 당 100 단어 내외로 작성해주세요.
+  * 각 질문 당 50~100 단어 내외로 작성해주세요.
   * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**

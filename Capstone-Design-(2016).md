@@ -28,7 +28,9 @@ This class is for supporting students to complete their final project required t
   * (지난 발표 때 나온 코멘트와 질문 등을 참고하여 변경, 추가된 내용 발표에 더하여)
   * 관련 연구 요약 발표
     * 기존 관련 연구 내용 검토
+      * 관련 연구? 주제, 산업, 방법론 등에 관련성이 있는 것을 의미함
       * 부산대학교 도서관 [학술논문 검색](https://lib.pusan.ac.kr/resource/e-article/) 이용
+      * 적어도 10편 이상의 논문을 찾아볼 것
     * 기존 연구방법/한계/문제점 등을 요약하고 자신들의 연구와 비교
     * 참고
       * [논문 잘 쓰는 법](http://darkpgmr.tistory.com/124)

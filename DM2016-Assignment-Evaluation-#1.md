@@ -12,8 +12,13 @@ Vector `x`와 정수 `n`을 입력으로 받아 `n` 기간의 가중평균(movin
 * 해답
 ```r
 fn1 <- function(x, n) {
-	l = length(x)
-	apply(sapply(1:n, function(k) {x[k:(l - n + k)]}) / n, 1, sum)
+	rowSums(outer(1:(length(x) - n + 1), 1:n, function(i, j) {x[i + j - 1]})) / n
+}
+```
+* 다른 해답
+```r
+fn1 <- function(x, n) {
+	apply(sapply(1:n, function(k) {x[k:(length(x) - n + k)]}), 1, sum) / n
 }
 ```
 

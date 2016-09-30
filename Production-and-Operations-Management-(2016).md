@@ -22,8 +22,8 @@ The topics of this course are: i) to analyze business processes with the methods
 1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
 1. Lean Operations and the Toyota Production System
 1. Betting on Uncertain Demand: the Newsvendor Model
+  * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity
-1. Structure of newsvendor models
 1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
 1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
 1. Revenue Management with Capacity Controls

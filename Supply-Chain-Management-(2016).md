@@ -16,7 +16,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 2. [Supply Chain Performance: Achieving Strategic Fit and Scope](https://www.dropbox.com/s/eplks8n1cz4tmry/c02.ppt?dl=0)
 3. [Supply Chain Drivers and Metrics](https://www.dropbox.com/s/ccsduasl34twy88/c03.ppt?dl=0)
 4. [Designing Distribution Networks and Applications to Online Sales](https://www.dropbox.com/s/k1n7i2gwwt7lqib/c04.ppt?dl=0)
-5. Network Design in the Supply Chain
+5. [Network Design in the Supply Chain](https://www.dropbox.com/s/4czsbxwb0plnja2/c05.ppt?dl=0)
 6. ~~Designing Global Supply Chain Networks~~
 7. ~~Demand Forecasting in a Supply Chain~~
 8. Aggregate Planning in a Supply Chain
@@ -48,3 +48,4 @@ In this course, it is intended to fill the gap between supply chain practice and
 1. (10/2까지) [Ch. 3 온라인 숙제](http://plms.pusan.ac.kr/mod/assign/view.php?id=70260) Case Study "Seven-Eleven Japan Co."의  7개의 Study Questions에 대해 답변하세요.
   * 각 질문 당 50~100 단어 내외로 작성해주세요.
   * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**
+1. (10/9까지) [Ch. 4 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=72020)

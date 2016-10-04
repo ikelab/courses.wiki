@@ -61,7 +61,7 @@ This class introduces basic concept of data mining and trains students to have a
   * ~~11. 편리한 처리를 위한 데이터의 재표현, 12. MySQL 연동~~
 1. (S) ~~5장. 데이터 조작 II~~
 1. (S) 6장. 그래프
-1. (S) 7장. [통계분석](https://nbviewer.jupyter.org/urls/dl.dropbox.com/s/40nak4fxec7p3we/s07.ipynb?flush_cache=true)
+1. (S) 7장. [통계분석](https://nbviewer.jupyter.org/github/ikelab/courses/blob/master/dm2016/s07.ipynb?flush_cache=true)
   * 04. 분할표: 분할표 작성, 합/비율의 계산, 독립성 검정, ~~피셔의 정확 검정, 맥니마 검정~~
   * 06. 상관 분석: 피어슨 상관 계수, ~~스피어만 상관 계수, 켄달의 순위 상관 계수, 상관 계수 검정~~
   * 07. 추정 및 검정: 일표본 평균, 독립 이표본 평균, ~~짝지은 이표본 평균, 이표본 분산, 일표본 비율, 이표본 비율~~

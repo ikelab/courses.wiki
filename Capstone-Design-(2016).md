@@ -4,11 +4,11 @@ This class is for supporting students to complete their final project required t
 | 조 | 조원 | 지도교수 (희망) | 주제 (가안) |
 | :---: | --- | :---: | --- |
 |1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈, 옥승범 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=민덕연,안준영,장병훈) | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
-|2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박태영,김도근,손웅,김서영) | 홍순도 | Self Card Design |
-|3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이두영,정지훈,이원범,최용하) | 박찬석 | 데이터 마이닝을 활용한 산업재해 예측 모델 개발 |
-|4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,박찬호,김소담,김수연) | 류광열 | IoT 기반 저압 전동기 고장 진단 시스템 설계 |
+|2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박태영,김도근,손웅,김서영) | 홍순도 | Self Cart Design |
+|3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이두영,정지훈,이원범,최용하) | 김갑환 | (주)거원산업의 라인증설에 대한 조립라인 시설배치 |
+|4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,박찬호,김소담,김수연) | 류광열 | IoT를 이용한 저압전동기 고장진단시스템 설계 |
 |5| [김기연](mailto:kiyeon01111@naver.com), 최태원, 정나미, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김기연,최태원,정나미,원초롱) | 박찬석 | 빈 좌석 연계 자동화 시스템 |
-|6| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=신승동,강경태,김휘태,왕롱) | 김갑환 | 공정을 고려한 전반적인 설비재배치 |
+|6| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=신승동,강경태,김휘태,왕롱) | 김갑환 | 볼 나사 생산 업체의 자재취급시스템 모델 개발 및 시스템 설계 |
 * [조 임의 선택](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=1조,2조,3조,4조,5조,6조)
 
 ### Schedule (tentative)
@@ -38,6 +38,7 @@ This class is for supporting students to complete their final project required t
 1. (10/12) 지도교수 면담(2차) -- 수업 없음
   * [양식](https://www.dropbox.com/s/bpoailnm27kg6j4/2%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
 1. (10/19) 진행 사항 보고
+  * 2차면담지와 관련 양식 제출
 1. (10/26) 프로젝트 수행 -- 수업 없음
 1. (11/2) 진행 사항 보고
 1. (11/9) 진행 사항 보고

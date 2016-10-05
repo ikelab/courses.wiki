@@ -3,9 +3,9 @@ This class is for supporting students to complete their final project required t
 ### Teams
 | 조 | 조원 | 지도교수 (희망) | 주제 (가안) |
 | :---: | --- | :---: | --- |
-|1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈, 옥승범 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=민덕연,안준영,장병훈) | 윤원영 | 스포츠 복권 최적 승부 조합 예측 |
+|1| [민덕연](mailto:mdy611@naver.com), 안준영, 장병훈, 옥승범 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=민덕연,안준영,장병훈) | 윤원영 | 스포츠 복권 이용자를 위한 프리미어리그 경기 득점 예측 |
 |2| [박태영](mailto:hurabonobono@gmail.com), 김도근, 손웅, 김서영 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박태영,김도근,손웅,김서영) | 홍순도 | Self Cart Design |
-|3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이두영,정지훈,이원범,최용하) | 김갑환 | (주)거원산업의 라인증설에 대한 조립라인 시설배치 |
+|3| [이두영](mailto:tessan1234@naver.com), 정지훈, 이원범, 최용하 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이두영,정지훈,이원범,최용하) | 김갑환 | 자동차 부품제조공장의 라인증설에 대한 조립라인 개선 |
 |4| [정진환](mailto:jinhwan0830@naver.com), 박찬호, 김소담, 김수연 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,박찬호,김소담,김수연) | 류광열 | IoT를 이용한 저압전동기 고장진단시스템 설계 |
 |5| [김기연](mailto:kiyeon01111@naver.com), 최태원, 정나미, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김기연,최태원,정나미,원초롱) | 박찬석 | 빈 좌석 연계 자동화 시스템 |
 |6| [신승동](mailto:sinsin3270@gmail.com), 강경태, 김휘태, 왕롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=신승동,강경태,김휘태,왕롱) | 김갑환 | 볼 나사 생산 업체의 자재취급시스템 모델 개발 및 시스템 설계 |
@@ -35,10 +35,12 @@ This class is for supporting students to complete their final project required t
     * 참고
       * [논문 잘 쓰는 법](http://darkpgmr.tistory.com/124)
       * [과학 논문 작성 과정에 관한 고찰](http://scienceon.hani.co.kr/151818)
-1. (10/12) 지도교수 면담(2차) -- 수업 없음
-  * [양식](https://www.dropbox.com/s/bpoailnm27kg6j4/2%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
+1. (10/12) 지도교수 면담(2차) 및 관련 연구 추가 보고
+  * [2차 면담지와 양식](https://www.dropbox.com/s/bpoailnm27kg6j4/2%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
+  * 추가 보고: 2조, 5조, 6조
 1. (10/19) 진행 사항 보고
-  * 2차면담지와 관련 양식 제출
+  * 면담 내용 요약 및 연구 진행사항 발표
+  * 2차면담지, 과제진행요약서, 관련연구요약서 제출
 1. (10/26) 프로젝트 수행 -- 수업 없음
 1. (11/2) 진행 사항 보고
 1. (11/9) 진행 사항 보고

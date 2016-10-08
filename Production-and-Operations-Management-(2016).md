@@ -17,6 +17,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Project Management](https://www.dropbox.com/s/xgptvis848konn9/c05.ppt?dl=0)
 1. ~~The Link between Operations and Finance~~
 1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](https://www.dropbox.com/s/fw6bo3gbekru9p4/c07.ppt?dl=0)
+  * C.f. [Weighted average cost of capital](https://www.google.co.kr/search?newwindow=1&espv=2&q=weighted+average+cost+of+capital)
 1. Variability and Its Impact on Process Performance: Waiting Time Problems
 1. The Impact of Variability on Process Performance: Throughput Losses
 1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~

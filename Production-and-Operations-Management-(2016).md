@@ -16,7 +16,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Estimating and Reducing Labor Costs](https://www.dropbox.com/s/34lzvcwvp9isk2e/c04.ppt?dl=0)
 1. [Project Management](https://www.dropbox.com/s/xgptvis848konn9/c05.ppt?dl=0)
 1. ~~The Link between Operations and Finance~~
-1. Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model
+1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](https://www.dropbox.com/s/fw6bo3gbekru9p4/c07.ppt?dl=0)
 1. Variability and Its Impact on Process Performance: Waiting Time Problems
 1. The Impact of Variability on Process Performance: Throughput Losses
 1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
@@ -41,4 +41,5 @@ The topics of this course are: i) to analyze business processes with the methods
 
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs
   * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행
-2. Exhibit 4.2: Labor cost calculation
+1. Exhibit 4.2: Labor cost calculation
+1. Exhibit 7.2: Finding the economic order quantity

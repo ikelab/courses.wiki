@@ -42,6 +42,7 @@ This class introduces basic concept of data mining and trains students to have a
 * [R-Fiddle](http://www.r-fiddle.org/)
 
 ### 읽을 거리
+* Susan Etlinger, [What Do We Do with All This Big Data](https://www.ted.com/talks/susan_etlinger_what_do_we_do_with_all_this_big_data?language=ko)
 * [아버지 떠올리며 어르신 C형간염 진료 매진했을 뿐인데](http://media.daum.net/society/welfare/newsview?newsid=20160925192454519)
 * [현재가 된 인공지능과 당신의 이야기](https://storyfunding.daum.net/project/4273)
 

@@ -37,6 +37,7 @@ This class introduces basic concept of data mining and trains students to have a
   * 추가로 전반적인 응용 능력을 확인하는 문제 하나 출제
 
 ### Resources
+* [kaggle](https://www.kaggle.com/)
 * [RDataMining.com: R and Data Mining](http://www.rdatamining.com/)
 * [27 Free Data Mining Books](http://www.dataonfocus.com/21-free-data-mining-books/)
 * [R-Fiddle](http://www.r-fiddle.org/)

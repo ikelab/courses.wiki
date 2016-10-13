@@ -65,6 +65,7 @@ This class introduces basic concept of data mining and trains students to have a
 1. (S) 6장. 그래프
 1. (S) 7장. [통계분석](https://nbviewer.jupyter.org/github/ikelab/courses/blob/master/dm2016/s07.ipynb?flush_cache=true)
   * 04. 분할표: 분할표 작성, 합/비율의 계산, 독립성 검정, ~~피셔의 정확 검정, 맥니마 검정~~
+    * 참고: [Pearson's chi-squared test](https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test)
   * 06. 상관 분석: 피어슨 상관 계수, ~~스피어만 상관 계수, 켄달의 순위 상관 계수, 상관 계수 검정~~
   * 07. 추정 및 검정: 일표본 평균, 독립 이표본 평균, ~~짝지은 이표본 평균, 이표본 분산, 일표본 비율, 이표본 비율~~
 1. (S) 8장. [선형회기](https://www.dropbox.com/s/funvssde5joxcln/s08.pdf?dl=0)

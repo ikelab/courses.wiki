@@ -4,7 +4,7 @@ The topics of this course are: i) to analyze business processes with the methods
 
 ### 중간 고사
 * 10월29일(토) 1시간15분(?)
-* 범위: Ch. 1~5, 7~9, 11
+* 범위: Ch. 1~5, 7~9
 * Cheating paper A4 한 면 준비해오십시오(양면 아님)
   * 시험 후 답안지와 함께 제출합니다. 이름을 써주세요.
 * 참고: [중간고사 샘플](../blob/master/pm2016/exam1.pdf?raw=True)

@@ -3,7 +3,13 @@ In this course, it is intended to fill the gap between supply chain practice and
 ### Grading
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(10%)
   * [[숙제 점수(9/26자)|SCM2016숙제점수]]
-* 숙제에 나온 문제들의 1/2 가량은 중간, 기말고사에 출제
+* 중간, 기말고사의 1/2 정도는 숙제에 나온 문제들을 출제할 예정임
+
+#### 중간 고사
+* 10월27일(목) 10:30~12:00
+* 301호: 강\*\* ~ 박\*\*
+* 8407호: 배\*\* ~ 장\*\*
+* 8408호: 전\*\* ~ 황\*\*
 
 ### Textbook
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016

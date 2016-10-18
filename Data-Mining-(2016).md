@@ -10,6 +10,33 @@ This class introduces basic concept of data mining and trains students to have a
 ### Grading
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
+#### 중간고사
+* 10월25일(화) Schedule에서 S7~S9
+* 예시
+  * 다음의 선형회귀의 결과에서 Coefficients 항목의 speed와 관련된 Pr(>|T|)의 귀무가설(H0)은 무엇인가?
+  ```
+> m = lm(dist ~ speed, data=cars)
+> summary(m)
+
+Call:
+lm(formula = dist ~ speed, data = cars)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-29.069  -9.525  -2.272   9.215  43.201 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -17.5791     6.7584  -2.601   0.0123 *  
+speed         3.9324     0.4155   9.464 1.49e-12 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 15.38 on 48 degrees of freedom
+Multiple R-squared:  0.6511,    Adjusted R-squared:  0.6438 
+F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
+  ```
+
 #### 숙제평가 #1 (9/27 수업시간, 전산실)
 * [[문제|DM2016 Assignment Evaluation #1]]
   * 채점 기준(각 문제 당)

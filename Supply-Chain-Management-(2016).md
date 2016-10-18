@@ -21,7 +21,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 7. ~~Demand Forecasting in a Supply Chain~~
 8. [Aggregate Planning in a Supply Chain](https://www.dropbox.com/s/f2ftzlkgtfecagx/c08.ppt?dl=0)
 9. [Sales and Operations Planning: Planning Supply and Demand in a Supply Chain](https://www.dropbox.com/s/f5j77dg8h1ouu9j/c09.ppt?dl=0)
-10. Coordination in a Supply Chain
+10. [Coordination in a Supply Chain](https://www.dropbox.com/s/diqgouhluvygvsh/c10.ppt?dl=0)
 11. Managing Economies of Scale in a Supply Chain: Cycle Inventory
 12. Managing Uncertainty in a Supply Chain: Safety Inventory
 13. Determining the Optimal Level of Product Availability

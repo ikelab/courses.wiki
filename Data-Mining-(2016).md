@@ -11,7 +11,7 @@ This class introduces basic concept of data mining and trains students to have a
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
 #### 중간고사
-* 10월25일(화) Schedule에서 S7~S9
+* 10월25일(화), Schedule에서 S7~S9, closed book
 * 예시
   * 다음의 선형회귀의 결과에서 Coefficients 항목의 speed와 관련된 Pr(>|T|)의 귀무가설(H0)은 무엇인가?
   ```
@@ -36,6 +36,15 @@ Residual standard error: 15.38 on 48 degrees of freedom
 Multiple R-squared:  0.6511,    Adjusted R-squared:  0.6438 
 F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
   ```
+
+#### 숙제평가 #2 (11/1 수업시간)
+* 10분 가량 쪽지 시험, closed book
+* 예시
+  * 다음 중 분류를 위한 모델이 아닌 것은? 1) 로지스틱 회귀 모델, 2) PCA, 3) 신경망, 4) Support vector machine
+  * (O/X) 다음은 랜덤 포레스트 모델의 시각화 결과이다 (   ):
+
+  <img src="https://lh3.googleusercontent.com/-2EDT_glohlc/VfeFLwDp8dI/AAAAAAAACE4/UbmFruJK7oU/s0/484_1.jpg" width="300">
+
 
 #### 숙제평가 #1 (9/27 수업시간, 전산실)
 * [[문제|DM2016 Assignment Evaluation #1]]
@@ -121,6 +130,8 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
   * (S)의 3장을 공부하고, 4장에서 관련된 내용을 찾아보세요(`apply()`, `sapply()` 등)
 1. (9/20) (S) 6장까지 위 [Schedule](#schedule-tentative)에 지정된 범위 내용 공부
 1. (10/6) (S) 8장 선형회기 공부
+1. (11/1) (S) 10장 분류 알고리즘 II, 1절(로지스틱 회귀 모델)부터 5절(서포트 벡터 머신)을 읽어보고 R 코드 실행
+  * 11월1일(화) 수업시간에 숙제평가 #2로 확인
 
 ### Term Project
 * (추후 일정 공지)

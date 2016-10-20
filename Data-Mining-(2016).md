@@ -41,7 +41,7 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
 * 10분 가량 쪽지 시험, closed book
 * 예시
   * 다음 중 분류를 위한 모델이 아닌 것은? 1) 로지스틱 회귀 모델, 2) PCA, 3) 신경망, 4) Support vector machine
-  * (O/X) 다음은 랜덤 포레스트 모델의 시각화 결과이다 (   ):
+  * 다음은 랜덤 포레스트 모델의 시각화 결과이다 (O/X):
 
   <img src="https://lh3.googleusercontent.com/-2EDT_glohlc/VfeFLwDp8dI/AAAAAAAACE4/UbmFruJK7oU/s0/484_1.jpg" width="300">
 
@@ -107,6 +107,7 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
 1. (S) 8장. [선형회기](https://www.dropbox.com/s/funvssde5joxcln/s08.pdf?dl=0)
 1. (S) 9장. [[분류알고리즘 I: 데이터 탐색, 전처리, 모델 평가 방법 설정|DM2016 9. 분류알고리즘 I]]
 1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
+  * [[소개|DM2016 10. 분류알고리즘 II 소개]]
 1. (Z) Clustering
 1. (Z) Outlier detection
 1. (Z) Time series analysis and mining
@@ -131,7 +132,7 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
 1. (9/20) (S) 6장까지 위 [Schedule](#schedule-tentative)에 지정된 범위 내용 공부
 1. (10/6) (S) 8장 선형회기 공부
 1. (11/1) (S) 10장 분류 알고리즘 II, 1절(로지스틱 회귀 모델)부터 5절(서포트 벡터 머신)을 읽어보고 R 코드 실행
-  * 11월1일(화) 수업시간에 숙제평가 #2로 확인
+  * 11월1일(화) 수업시간에 [숙제평가 #2](#user-content-숙제평가-2-111-수업시간)로 확인
 
 ### Term Project
 * (추후 일정 공지)

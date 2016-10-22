@@ -47,6 +47,9 @@ The topics of this course are: i) to analyze business processes with the methods
   * 가급적 자신의 업무와 관련된 자료를 사용할 것을 추천합니다.
   * 전혀 자료를 구할 수 없는 경우에만 가상으로 그럴듯하게 만들어 사용하십시오.
 
+### 숙제1~4는 10월5일까지 제출 가능합니다.
+### [[제출현황|POM2016_HW]]
+
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs
   * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행해주십시오.
 1. Exhibit 4.2: Labor cost calculation

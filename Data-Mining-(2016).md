@@ -107,7 +107,7 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
 1. (S) 8장. [선형회기](https://www.dropbox.com/s/funvssde5joxcln/s08.pdf?dl=0)
 1. (S) 9장. [[분류알고리즘 I: 데이터 탐색, 전처리, 모델 평가 방법 설정|DM2016 9. 분류알고리즘 I]]
 1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
-  * [[소개|DM2016 10. 분류알고리즘 II 소개]]
+  * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/x6jylg0x5f8d00o/s08_1.ppt?dl=0)
 1. (Z) Clustering
 1. (Z) Outlier detection
 1. (Z) Time series analysis and mining

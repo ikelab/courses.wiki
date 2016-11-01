@@ -10,6 +10,8 @@ This class introduces basic concept of data mining and trains students to have a
 ### Grading
 * 출석(10%), 숙제(15%), 중간고사(25%), 기말고사(25%), 텀 프로젝트(15%), 기타(10%)
 
+## [[숙제평가 점수|DM_2014 숙제평가 점수]]
+
 #### 중간고사
 * [문제](https://www.dropbox.com/s/kgpbhac2fnklaj2/exam1.pdf?dl=0)
 * 10월25일(화), Schedule에서 S7~S9, closed book

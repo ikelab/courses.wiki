@@ -55,3 +55,4 @@ In this course, it is intended to fill the gap between supply chain practice and
   * 각 질문 당 50~100 단어 내외로 작성해주세요.
   * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**
 1. (10/9까지) [Ch. 4 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=72020)
+1. (11/7까지) [Ch. 11 온라인 숙제(1)](http://plms.pusan.ac.kr/mod/feedback/view.php?id=76281)

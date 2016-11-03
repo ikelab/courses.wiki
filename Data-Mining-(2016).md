@@ -12,68 +12,22 @@ This class introduces basic concept of data mining and trains students to have a
 
 ## [[숙제평가 점수|DM_2014 숙제평가 점수]]
 
-#### 중간고사
-* [문제](https://www.dropbox.com/s/kgpbhac2fnklaj2/exam1.pdf?dl=0)
-* 10월25일(화), Schedule에서 S7~S9, closed book
-* 예시
-  * 다음의 선형회귀의 결과에서 Coefficients 항목의 speed와 관련된 Pr(>|T|)의 귀무가설(H0)은 무엇인가?
-  ```
-> m = lm(dist ~ speed, data=cars)
-> summary(m)
+### Teams
+| | 팀원 | 교재 발표 |
+| --- | :--- | :--- |
+| 1조 | 김근순, 민영준, 권민국 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김근순,민영준,권민국) | 9장. Association rules |
+| 2조 | 정성화, 김재혁, 박진형 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정성화,김재혁,박진형) | 8장. Time series analysis and mining |
+| 3조 | 강재철, 동슈징, 신후철 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=강재철,동슈징,신후철) | 10장. Text mining |
+| 4조 | 김보성, 박원주, 정종원 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김보성,박원주,정종원) | 11장. Social network analysis |
+| 5조 | 김서영, 임지원, 샤빙   [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김서영,임지원,샤빙) | 7장. Outlier detection |
+| 6조 | 정진환, 김소담, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,김소담,원초롱) | 6장. Clustering |
+[(조 임의 선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=1조,2조,3조,4조,5조,6조)
 
-Call:
-lm(formula = dist ~ speed, data = cars)
-
-Residuals:
-    Min      1Q  Median      3Q     Max 
--29.069  -9.525  -2.272   9.215  43.201 
-
-Coefficients:
-            Estimate Std. Error t value Pr(>|t|)    
-(Intercept) -17.5791     6.7584  -2.601   0.0123 *  
-speed         3.9324     0.4155   9.464 1.49e-12 ***
----
-Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
-
-Residual standard error: 15.38 on 48 degrees of freedom
-Multiple R-squared:  0.6511,    Adjusted R-squared:  0.6438 
-F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
-  ```
-
-#### 숙제평가 #2 (11/1 수업시간)
-* 10분 가량 쪽지 시험, closed book
-* 예시
-  * 다음 중 분류를 위한 모델이 아닌 것은? 1) 로지스틱 회귀 모델, 2) PCA, 3) 신경망, 4) Support vector machine
-  * 다음은 랜덤 포레스트 모델의 시각화 결과이다 (O/X):
-
-  <img src="https://lh3.googleusercontent.com/-2EDT_glohlc/VfeFLwDp8dI/AAAAAAAACE4/UbmFruJK7oU/s0/484_1.jpg" width="300">
-
-
-#### 숙제평가 #1 (9/27 수업시간, 전산실)
-* [[문제|DM2016 Assignment Evaluation #1]]
-  * 채점 기준(각 문제 당)
-    * 1점: 관련 코드가 조금이라도 있으면
-    * 2점: 관련 코드가 있으면(예: 1번 문제에서 Exercise 3-2의 해답을 붙여놓은 경우)
-    * 3점: 문제에 적절한 노력이 보이면
-    * 4점: 완벽에 조금 모자라면
-    * 5점: 완벽하면
-* [여기](http://plms.pusan.ac.kr/mod/assign/view.php?id=70473)에 작성한 코드를 제출해주세요.
-* [Assignment](#assignment) 2~4의 숙제 점수를 평가함
-* 범위: [Assignment](#assignment) 2~4
-  * Assignment 3의 문제들과 유사한 것을 두 문제 출제
-     * 예: 행의 개수 `r`과 `c`를 argument로 입력 받아 다음과 같은 `r`-by-`c` 행렬을 만드는 `ex1(r, c)` 함수를 작성하시오.
-  ```r
-  > ex1(5, 9)
-       [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9]
-  [1,]    9    8    7    6    5    4    3    2    1
-  [2,]    0    9    8    7    6    5    4    3    2
-  [3,]    0    0    9    8    7    6    5    4    3
-  [4,]    0    0    0    9    8    7    6    5    4
-  [5,]    0    0    0    0    9    8    7    6    5
-  ```
-  * Assignment 4의 교재 내용을 약간 변형하여 두 문제 출제
-     * 예: iris에서 versicolor 종에 대한 자료 중 Sepal.Length가 평균보다 큰 행만 뽑아내는 함수 `ex2()`를 작성하시오. 이때 Sepal.Length와 Sepal.Width만 결과에 포함되게 하시오.
-  * 추가로 전반적인 응용 능력을 확인하는 문제 하나 출제
+### Term Project
+* (11/8) 제안 발표
+  * 각 팀당 5분 이내, 발표자료 준비
+* (11/22) 중간 진행 사항 발표
+* (12/6) 최종 결과 발표
 
 ### Resources
 * [kaggle](https://www.kaggle.com/)
@@ -110,15 +64,14 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
 1. (S) 8장. [선형회기](https://www.dropbox.com/s/funvssde5joxcln/s08.pdf?dl=0)
 1. (S) 9장. [[분류알고리즘 I: 데이터 탐색, 전처리, 모델 평가 방법 설정|DM2016 9. 분류알고리즘 I]]
 1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
+  * ~~07. 문서분류~~
   * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/x6jylg0x5f8d00o/s08_1.ppt?dl=0)
-1. (Z) Clustering
-1. (Z) Outlier detection
-1. (Z) Time series analysis and mining
-1. (Z) Association rules
-1. (Z) Social network analysis
-
-### 선택
-* [모든 수강생](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=강재철,권민국,김근순,김민웅,김보성,김서영,김소담,김재혁,김정욱,김주연,동슈징,민영준,박성문,박원주,박진형,샤빙,신후철,원초롱,이하준,임지원,정성화,정종원,정진환,최수현,홍상우)
+1. (Z) 6장. Clustering
+1. (Z) 7장. Outlier detection
+1. (Z) 8장. Time series analysis and mining
+1. (Z) 9장. Association rules
+1. (Z) 10장. Text mining
+1. (Z) 11장. Social network analysis
 
 ### Assignment
 1. (9/6 수업시간까지) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기
@@ -137,5 +90,64 @@ F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
 1. (11/1) (S) 10장 분류 알고리즘 II, 1절(로지스틱 회귀 모델)부터 5절(서포트 벡터 머신)을 읽어보고 R 코드 실행
   * 11월1일(화) 수업시간에 [숙제평가 #2](#user-content-숙제평가-2-111-수업시간)로 확인
 
-### Term Project
-* (추후 일정 공지)
+### 중간고사 (10/25)
+* [문제](https://www.dropbox.com/s/kgpbhac2fnklaj2/exam1.pdf?dl=0)
+* Schedule에서 S7~S9, closed book
+* 예시
+  * 다음의 선형회귀의 결과에서 Coefficients 항목의 speed와 관련된 Pr(>|T|)의 귀무가설(H0)은 무엇인가?
+  ```
+> m = lm(dist ~ speed, data=cars)
+> summary(m)
+
+Call:
+lm(formula = dist ~ speed, data = cars)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-29.069  -9.525  -2.272   9.215  43.201 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -17.5791     6.7584  -2.601   0.0123 *  
+speed         3.9324     0.4155   9.464 1.49e-12 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 15.38 on 48 degrees of freedom
+Multiple R-squared:  0.6511,    Adjusted R-squared:  0.6438 
+F-statistic: 89.57 on 1 and 48 DF,  p-value: 1.49e-12
+  ```
+
+### 숙제평가 #1 (9/27 수업시간, 전산실)
+* [[문제|DM2016 Assignment Evaluation #1]]
+  * 채점 기준(각 문제 당)
+    * 1점: 관련 코드가 조금이라도 있으면
+    * 2점: 관련 코드가 있으면(예: 1번 문제에서 Exercise 3-2의 해답을 붙여놓은 경우)
+    * 3점: 문제에 적절한 노력이 보이면
+    * 4점: 완벽에 조금 모자라면
+    * 5점: 완벽하면
+* [여기](http://plms.pusan.ac.kr/mod/assign/view.php?id=70473)에 작성한 코드를 제출해주세요.
+* [Assignment](#assignment) 2~4의 숙제 점수를 평가함
+* 범위: [Assignment](#assignment) 2~4
+  * Assignment 3의 문제들과 유사한 것을 두 문제 출제
+     * 예: 행의 개수 `r`과 `c`를 argument로 입력 받아 다음과 같은 `r`-by-`c` 행렬을 만드는 `ex1(r, c)` 함수를 작성하시오.
+  ```r
+  > ex1(5, 9)
+       [,1] [,2] [,3] [,4] [,5] [,6] [,7] [,8] [,9]
+  [1,]    9    8    7    6    5    4    3    2    1
+  [2,]    0    9    8    7    6    5    4    3    2
+  [3,]    0    0    9    8    7    6    5    4    3
+  [4,]    0    0    0    9    8    7    6    5    4
+  [5,]    0    0    0    0    9    8    7    6    5
+  ```
+  * Assignment 4의 교재 내용을 약간 변형하여 두 문제 출제
+     * 예: iris에서 versicolor 종에 대한 자료 중 Sepal.Length가 평균보다 큰 행만 뽑아내는 함수 `ex2()`를 작성하시오. 이때 Sepal.Length와 Sepal.Width만 결과에 포함되게 하시오.
+  * 추가로 전반적인 응용 능력을 확인하는 문제 하나 출제
+
+### 숙제평가 #2 (11/1 수업시간)
+* 10분 가량 쪽지 시험, closed book
+* 예시
+  * 다음 중 분류를 위한 모델이 아닌 것은? 1) 로지스틱 회귀 모델, 2) PCA, 3) 신경망, 4) Support vector machine
+  * 다음은 랜덤 포레스트 모델의 시각화 결과이다 (O/X):
+
+  <img src="https://lh3.googleusercontent.com/-2EDT_glohlc/VfeFLwDp8dI/AAAAAAAACE4/UbmFruJK7oU/s0/484_1.jpg" width="300">

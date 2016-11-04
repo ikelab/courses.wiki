@@ -32,7 +32,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [The Impact of Variability on Process Performance: Throughput Losses](https://www.dropbox.com/s/26z3iwguk6xi8al/c09.ppt?dl=0)
 1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
 1. ~~Lean Operations and the Toyota Production System~~
-1. Betting on Uncertain Demand: the Newsvendor Model
+1. [Betting on Uncertain Demand: the Newsvendor Model](https://www.dropbox.com/s/xqo3b5bfcmcqxm1/c12.ppt?dl=0)
   * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity
 1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
@@ -59,3 +59,5 @@ The topics of this course are: i) to analyze business processes with the methods
 1. Exhibit 7.2: Finding the economic order quantity
 1. Exhibit 8.1: Waiting time calculation
   * CV<sub>_a_</sub>와 CV<sub>_p_</sub>는 실제 자료를 바탕으로 계산하거나 합리적인 예측을 통해 유추하십시오.
+1. Exhibit 12.1~7: Betting on uncertain demand
+  * Exhibit 12.1부터 시작하기 위해서는 Table 12.1과 같은 자료가 필요합니다. 현장에 유사한 자료는 있는 경우 사용하면 됩니다. 만일 적절한 자료 없는 경우 가상의 자료를 임의로 만들어 풀이하십시오. 본문에 있는 자료(Table 12.1)는 사용할 수 없습니다.

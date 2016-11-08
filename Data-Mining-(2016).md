@@ -65,7 +65,7 @@ This class introduces basic concept of data mining and trains students to have a
 1. (S) 9장. [[분류알고리즘 I: 데이터 탐색, 전처리, 모델 평가 방법 설정|DM2016 9. 분류알고리즘 I]]
 1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
   * ~~07. 문서분류~~
-  * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/x6jylg0x5f8d00o/s08_1.ppt?dl=0)
+  * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/xnm4wnezb6qggbi/s10_1.ppt?dl=0)
 1. (Z) 6장. Clustering
 1. (Z) 7장. Outlier detection
 1. (Z) 8장. Time series analysis and mining

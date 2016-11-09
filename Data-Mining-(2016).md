@@ -36,6 +36,7 @@ This class introduces basic concept of data mining and trains students to have a
 * [R-Fiddle](http://www.r-fiddle.org/)
 
 ### 읽을 거리
+* Dmitry Nozhnin, [데이터 마이닝으로 게임 이탈 예측하기](http://www.kocca.kr/knowledge/abroad/indu/__icsFiles/afieldfile/2012/11/05/PredictingChurnData-MiningYourGame.pdf)
 * Susan Etlinger, [What Do We Do with All This Big Data](https://www.ted.com/talks/susan_etlinger_what_do_we_do_with_all_this_big_data?language=ko)
 * [아버지 떠올리며 어르신 C형간염 진료 매진했을 뿐인데](http://media.daum.net/society/welfare/newsview?newsid=20160925192454519)
 * [현재가 된 인공지능과 당신의 이야기](https://storyfunding.daum.net/project/4273)
@@ -65,7 +66,7 @@ This class introduces basic concept of data mining and trains students to have a
 1. (S) 9장. [[분류알고리즘 I: 데이터 탐색, 전처리, 모델 평가 방법 설정|DM2016 9. 분류알고리즘 I]]
 1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
   * ~~07. 문서분류~~
-  * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/xnm4wnezb6qggbi/s10_1.ppt?dl=0)
+  * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/xnm4wnezb6qggbi/s10_1.ppt?dl=0), [자료#2](https://www.dropbox.com/s/p2cga3zlf9ssfkd/s10_2.ppt?dl=0)
 1. (Z) 6장. Clustering
 1. (Z) 7장. Outlier detection
 1. (Z) 8장. Time series analysis and mining

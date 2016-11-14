@@ -48,7 +48,7 @@ This class is for supporting students to complete their final project required t
 1. (11/16) 졸업논문 작성 준비
   * 강의: 졸업논문 작성 방법, 표절 예방 교육
   * 발표: 진행사항 보고
-  * 졸업논문 양식(배포 예정)
+  * [졸업논문 양식](https://www.dropbox.com/s/7ecnla54yla4zsb/%EC%A1%B8%EC%97%85%EA%B3%BC%EC%A0%9C%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D_%EC%82%B0%EC%97%85%EA%B3%B5%ED%95%99%EA%B3%BC_2016%EB%85%84%EC%88%98%EC%A0%95.hwp?dl=0)
 1. (11/23) 지도교수 면담(3차) -- 수업 없음
   * 면담 양식(배포 예정)
   * 지도교수님께 과제 보고서 검토 요청

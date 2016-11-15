@@ -13,6 +13,7 @@ This class introduces basic concept of data mining and trains students to have a
 ## [[숙제평가 점수|DM_2014 숙제평가 점수]]
 
 ### Teams
+#### 발표자료를 하루 전까지 하병현(bhha@pusan.ac.kr)에게 보내주세요.
 | | 팀원 | 교재 발표 |
 | --- | :--- | :--- |
 | 1조 | 김근순, 민영준, 권민국 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김근순,민영준,권민국) | 9장. Association rules |
@@ -67,6 +68,7 @@ This class introduces basic concept of data mining and trains students to have a
 1. (S) 10장. 분류알고리즘 II: 기계 학습 알고리즘
   * ~~07. 문서분류~~
   * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/xnm4wnezb6qggbi/s10_1.ppt?dl=0), [자료#2](https://www.dropbox.com/s/p2cga3zlf9ssfkd/s10_2.ppt?dl=0)
+  * 참고: Andrew Ng, [Support Vector Machines](http://cs229.stanford.edu/notes/cs229-notes3.pdf)
 1. (Z) 6장. Clustering
 1. (Z) 7장. Outlier detection
 1. (Z) 8장. Time series analysis and mining

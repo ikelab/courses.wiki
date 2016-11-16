@@ -50,9 +50,10 @@ This class is for supporting students to complete their final project required t
   * 발표: 진행사항 보고
   * [졸업논문 양식](https://www.dropbox.com/s/7ecnla54yla4zsb/%EC%A1%B8%EC%97%85%EA%B3%BC%EC%A0%9C%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D_%EC%82%B0%EC%97%85%EA%B3%B5%ED%95%99%EA%B3%BC_2016%EB%85%84%EC%88%98%EC%A0%95.hwp?dl=0) (참고: [창의기반 캡스톤 결과보고서](https://www.dropbox.com/s/kie37um0n6yxp53/%EC%BA%A1%EC%8A%A4%ED%86%A4%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C_%EC%B0%BD%EC%9D%98%EA%B8%B0%EB%B0%98_%EB%8B%B4%EB%8B%B9%EA%B5%90%EC%88%98_%ED%95%99%EA%B3%BC_%EB%8C%80%ED%91%9C%ED%95%99%EC%83%9D.hwp?dl=0))
 1. (11/23) 지도교수 면담(3차) -- 수업 없음
-  * 면담 양식(배포 예정)
-  * 지도교수님께 과제 보고서 검토 요청
+  * [면담 양식](https://www.dropbox.com/s/44i32ov7qz5cxcm/3%EC%B0%A8%EB%A9%B4%EB%8B%B4%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D.hwp?dl=0)
+  * 지도교수님께 (1) 과제 보고서 및 (2) 최종 마무리 계획 검토 요청(준비하여 면담)
 1. (11/30) 최종 발표 준비
+  * 최종발표 리허설(15분, 준비된 발표자)
   * 면담지 제출
 1. (12/2) 졸업 과제 발표
   * 12/29까지 학과로 과제 보고서 제출

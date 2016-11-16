@@ -58,7 +58,8 @@ This class is for supporting students to complete their final project required t
 1. (12/2) 졸업 과제 발표
   * 12/29까지 학과로 과제 보고서 제출
 1. (12/7) 과제 보고서 검토 내용 피드백
-1. (12/14) 최종 보고서 수정 및 제출
+  * 수업 시간에 다같이
+1. (12/14) 최종 보고서 수정 및 제출 -- 수업 없음
 
 ### 수업 진행
 * 발표의 경우 기본적으로 각 팀당 15분 발표 + 질의응답

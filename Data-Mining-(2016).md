@@ -26,8 +26,10 @@ This class introduces basic concept of data mining and trains students to have a
 
 ### Term Project
 * (11/8) 제안 발표
-  * 각 팀당 5분 이내, 발표자료 준비
+  * 각 팀 당 5분 이내, 발표자료 준비
 * (11/22) 중간 진행 사항 발표
+  * 팀 당 5분 가량 발표 + 5분 가량 논의
+  * 발표자료 출력해서 한 부 제출해주세요.
 * (12/6) 최종 결과 발표
 
 ### Resources
@@ -69,7 +71,7 @@ This class introduces basic concept of data mining and trains students to have a
   * ~~07. 문서분류~~
   * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/xnm4wnezb6qggbi/s10_1.ppt?dl=0), [자료#2](https://www.dropbox.com/s/p2cga3zlf9ssfkd/s10_2.ppt?dl=0)
   * 참고: Andrew Ng, [Support Vector Machines](http://cs229.stanford.edu/notes/cs229-notes3.pdf)
-1. (Z) 6장. Clustering
+1. (Z) 6장. [Clustering](https://www.dropbox.com/s/15s9za0qtng4dd5/z06.pptx?dl=0)
 1. (Z) 7장. Outlier detection
 1. (Z) 8장. Time series analysis and mining
 1. (Z) 9장. Association rules

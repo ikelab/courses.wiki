@@ -46,7 +46,7 @@ This class is for supporting students to complete their final project required t
 1. (11/9) 상세 연구내용 진행사항 및 마무리 계획 발표
   * 구체적으로!
 1. (11/16) 졸업논문 작성 준비
-  * 강의: 졸업논문 작성 방법, 표절 예방 교육
+  * 강의: [졸업논문 작성 방법, 표절 예방 교육](https://www.dropbox.com/s/p6khovfmsitj3wh/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%9E%91%EC%84%B1.pptx?dl=0)
   * 발표: 진행사항 보고
   * [졸업논문 양식](https://www.dropbox.com/s/7ecnla54yla4zsb/%EC%A1%B8%EC%97%85%EA%B3%BC%EC%A0%9C%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%96%91%EC%8B%9D_%EC%82%B0%EC%97%85%EA%B3%B5%ED%95%99%EA%B3%BC_2016%EB%85%84%EC%88%98%EC%A0%95.hwp?dl=0) (참고: [창의기반 캡스톤 결과보고서](https://www.dropbox.com/s/kie37um0n6yxp53/%EC%BA%A1%EC%8A%A4%ED%86%A4%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C_%EC%B0%BD%EC%9D%98%EA%B8%B0%EB%B0%98_%EB%8B%B4%EB%8B%B9%EA%B5%90%EC%88%98_%ED%95%99%EA%B3%BC_%EB%8C%80%ED%91%9C%ED%95%99%EC%83%9D.hwp?dl=0))
 1. (11/23) 지도교수 면담(3차) -- 수업 없음

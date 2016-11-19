@@ -29,6 +29,8 @@ This class introduces basic concept of data mining and trains students to have a
   * 각 팀 당 5분 이내, 발표자료 준비
 * (11/22) 중간 진행 사항 발표
   * 팀 당 5분 가량 발표 + 5분 가량 논의
+  * 분석 대상 데이터에 대해 exploratory data analysis 수행하여 자료에 대한 전반적인 이해한 내용과 향후 분석 계획을 포함하여 발표해주세요.
+    * (S) 9장. 분류알고리즘 I의 데이터 탐색 참고
   * 발표자료 출력해서 한 부 제출해주세요.
 * (12/6) 최종 결과 발표
 

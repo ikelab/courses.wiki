@@ -5,6 +5,9 @@ In this course, it is intended to fill the gap between supply chain practice and
   * [[숙제 점수(9/26자)|SCM2016숙제점수]]
 * 중간, 기말고사의 1/2 정도는 숙제에 나온 문제들을 출제할 예정임
 
+### 기말 고사
+* 12월20일(화) 10:30~12:00
+
 #### 중간 고사
 * 10월27일(목) 10:30~12:00
 * 301호: 강\*\* ~ 박\*\*
@@ -30,7 +33,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 10. [Coordination in a Supply Chain](https://www.dropbox.com/s/diqgouhluvygvsh/c10.ppt?dl=0)
 11. [Managing Economies of Scale in a Supply Chain: Cycle Inventory](https://www.dropbox.com/s/id2215bfqdg0wpo/c11.ppt?dl=0)
 12. [Managing Uncertainty in a Supply Chain: Safety Inventory](https://www.dropbox.com/s/nvtfdt72rlapr72/c12.ppt?dl=0)
-13. Determining the Optimal Level of Product Availability
+13. [Determining the Optimal Level of Product Availability](https://www.dropbox.com/s/1y0fvqmzx4daift/c13.ppt?dl=0)
 14. Transportation in a Supply Chain
 15. Sourcing Decisions in a Supply Chain
 16. Pricing and Revenue Management in a Supply Chain
@@ -55,4 +58,5 @@ In this course, it is intended to fill the gap between supply chain practice and
   * 각 질문 당 50~100 단어 내외로 작성해주세요.
   * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**
 1. (10/9까지) [Ch. 4 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=72020)
-1. (11/7까지) [Ch. 11 온라인 숙제(1)](http://plms.pusan.ac.kr/mod/feedback/view.php?id=76281)
+1. (11/7까지) [Ch. 11 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=76281)
+1. (11/27까지) [Ch. 12 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=78787)

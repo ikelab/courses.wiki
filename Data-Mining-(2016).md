@@ -5,6 +5,7 @@ This class introduces basic concept of data mining and trains students to have a
 * (Z) Yanchang Zhao, [R and Data Mining: Examples and Case Studies](http://www.rdatamining.com/docs/RDataMining-book.pdf), 2015
 
 ### References
+* Tan, Steinbach, Kumar, Introduction to Data Mining, Pearson, 2005
 * (B) 배도선, 이낙영 외, "통계학 이론과 응용," 청문각, 2004
 
 ### Grading
@@ -74,7 +75,10 @@ This class introduces basic concept of data mining and trains students to have a
   * [[소개|DM2016 10. 분류알고리즘 II 소개]], [자료#1](https://www.dropbox.com/s/xnm4wnezb6qggbi/s10_1.ppt?dl=0), [자료#2](https://www.dropbox.com/s/p2cga3zlf9ssfkd/s10_2.ppt?dl=0)
   * 참고: Andrew Ng, [Support Vector Machines](http://cs229.stanford.edu/notes/cs229-notes3.pdf)
 1. (Z) 6장. [Clustering](https://www.dropbox.com/s/15s9za0qtng4dd5/z06.pptx?dl=0)
-1. (Z) 7장. Outlier detection
+  * 참고: [Distance measures](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap2_data.pdf#page=24)
+  * 참고: [Cluster Analysis 1](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap8_basic_cluster_analysis.pdf) and [Cluster Analysis 2](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap9_advanced_cluster_analysis.pdf) of Tan et al. (2005)
+1. (Z) 7장. [Outlier detection](https://www.dropbox.com/s/9z703li9z5sixq1/z07.pptx?dl=0)
+  * 참고: [Anomaly Detection](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap10_anomaly_detection.pdf) of Tan et al. (2005)
 1. (Z) 8장. Time series analysis and mining
 1. (Z) 9장. Association rules
 1. (Z) 10장. Text mining

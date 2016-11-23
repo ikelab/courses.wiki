@@ -34,7 +34,8 @@ In this course, it is intended to fill the gap between supply chain practice and
 11. [Managing Economies of Scale in a Supply Chain: Cycle Inventory](https://www.dropbox.com/s/id2215bfqdg0wpo/c11.ppt?dl=0)
 12. [Managing Uncertainty in a Supply Chain: Safety Inventory](https://www.dropbox.com/s/nvtfdt72rlapr72/c12.ppt?dl=0)
 13. [Determining the Optimal Level of Product Availability](https://www.dropbox.com/s/1y0fvqmzx4daift/c13.ppt?dl=0)
-14. Transportation in a Supply Chain
+  * 참고: [Newsvendor model structure](../blob/master/newsvendor.pdf)
+14. ~~Transportation in a Supply Chain~~
 15. Sourcing Decisions in a Supply Chain
 16. Pricing and Revenue Management in a Supply Chain
 17. ~~Sustainability and the Supply Chain~~

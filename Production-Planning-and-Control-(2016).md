@@ -1,5 +1,16 @@
 ## 기말고사: 6월14일(화) 15:00
-### 시험장소**(중간고사와 반대임)** -- 10301호: 안준영~홍상우, 8407호: 강용운~심성용
+* 시험장소**(중간고사와 반대임)** -- 10301호: 안준영~홍상우, 8407호: 강용운~심성용
+
+### 교과목표
+* Development of application ability via advanced production management and inventory theory
+* Fostering of ability of mathematical programming and analysis such as formulation, solution technology, implementation
+* Establishment of production management concepts such as production planning, inventory models, transportation, network * design, layout
+
+### 주교재
+* 이상범, 류춘호, 현대 생산 운영관리, 제5판, 명경사, 2015
+
+### 부교재
+* Cachon and Terwiesch, Matching Supply with Demand: An Introduction to Operations Management, 3rd edition, McGraw-Hill, 2012
 
 ### 평가
 * 출석(10%), 중간고사(40%), 기말고사(40%), 기타(10%)

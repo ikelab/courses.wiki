@@ -36,7 +36,7 @@ The topics of this course are: i) to analyze business processes with the methods
   * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](https://www.dropbox.com/s/uvtcib1x0dmuocw/c13.ppt?dl=0)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/8b94qw4tx2ft945/c14.ppt?dl=0)
-1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
+1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](https://www.dropbox.com/s/yjjhqa4p554hmws/c15.ppt?dl=0)
 1. Revenue Management with Capacity Controls
 1. Supply Chain Coordination
 1. ~~Sustainable Operations~~
@@ -61,3 +61,5 @@ The topics of this course are: i) to analyze business processes with the methods
   * CV<sub>_a_</sub>와 CV<sub>_p_</sub>는 실제 자료를 바탕으로 계산하거나 합리적인 예측을 통해 유추하십시오.
 1. Exhibit 12.1~7: Betting on uncertain demand
   * Exhibit 12.1부터 시작하기 위해서는 Table 12.1과 같은 자료가 필요합니다. 현장에 유사한 자료는 있는 경우 사용하면 됩니다. 만일 적절한 자료 없는 경우 가상의 자료를 임의로 만들어 풀이하십시오. 본문에 있는 자료(Table 12.1)는 사용할 수 없습니다.
+1. Practice problem: Q13.6 (Shillings)
+1. Practice problem: Q14.7 (Schmears Shirts)

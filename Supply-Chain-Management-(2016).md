@@ -36,7 +36,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 13. [Determining the Optimal Level of Product Availability](https://www.dropbox.com/s/1y0fvqmzx4daift/c13.ppt?dl=0)
   * 참고: [Newsvendor model structure](../blob/master/newsvendor.pdf)
 14. ~~Transportation in a Supply Chain~~
-15. Sourcing Decisions in a Supply Chain
+15. [Sourcing Decisions in a Supply Chain](https://www.dropbox.com/s/w17dobfqdksi573/c15.ppt?dl=0)
 16. Pricing and Revenue Management in a Supply Chain
 17. ~~Sustainability and the Supply Chain~~
 

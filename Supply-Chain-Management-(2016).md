@@ -61,3 +61,4 @@ In this course, it is intended to fill the gap between supply chain practice and
 1. (10/9까지) [Ch. 4 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=72020)
 1. (11/7까지) [Ch. 11 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=76281)
 1. (11/27까지) [Ch. 12 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=78787)
+1. (12/4까지) [Ch. 13 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=80015)

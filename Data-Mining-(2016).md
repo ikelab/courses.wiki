@@ -34,6 +34,9 @@ This class introduces basic concept of data mining and trains students to have a
     * (S) 9장. 분류알고리즘 I의 데이터 탐색 참고
   * 발표자료 출력해서 한 부 제출해주세요.
 * (12/6) 최종 결과 발표
+  * 슬라이드 5장 이내(표지, 목차 제외)
+  * 팀 당 5분 이내 발표 + 5분 이내 논의
+  * 발표자료 출력해서 한 부 제출해주세요.
 
 ### Resources
 * [kaggle](https://www.kaggle.com/)
@@ -80,7 +83,7 @@ This class introduces basic concept of data mining and trains students to have a
 1. (Z) 7장. [Outlier detection](https://www.dropbox.com/s/9z703li9z5sixq1/z07.pptx?dl=0)
   * 참고: [Anomaly Detection](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap10_anomaly_detection.pdf) of Tan et al. (2005)
 1. (Z) 8장. [Time series analysis and mining](https://www.dropbox.com/s/5sk23pjbsl391yq/z08.ppt?dl=0)
-1. (Z) 9장. Association rules
+1. (Z) 9장. [Association rules](https://www.dropbox.com/s/1dzee6zu1x4c9vd/z09.pptx?dl=0)
 1. (Z) 10장. Text mining
 1. (Z) 11장. Social network analysis
 

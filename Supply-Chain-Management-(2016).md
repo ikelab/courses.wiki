@@ -7,12 +7,16 @@ In this course, it is intended to fill the gap between supply chain practice and
 
 ### 기말 고사
 * 12월20일(화) 10:30~12:00
-
-#### 중간 고사
-* 10월27일(목) 10:30~12:00
 * 301호: 강\*\* ~ 박\*\*
 * 8407호: 배\*\* ~ 장\*\*
 * 8408호: 전\*\* ~ 황\*\*
+
+#### 중간 고사
+* 10월27일(목) 10:30~12:00
+* 결과(총점: 270)
+  * 평균: 106.9, 표준편차: 33.1, 최소: 27, 최대: 186
+
+  ![](../blob/master/scm2016/mid.png?raw=true)
 
 ### Textbook
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016

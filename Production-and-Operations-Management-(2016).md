@@ -37,8 +37,8 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](https://www.dropbox.com/s/uvtcib1x0dmuocw/c13.ppt?dl=0)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/8b94qw4tx2ft945/c14.ppt?dl=0)
 1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](https://www.dropbox.com/s/yjjhqa4p554hmws/c15.ppt?dl=0)
-1. Revenue Management with Capacity Controls
-1. Supply Chain Coordination
+1. [Revenue Management with Capacity Controls](https://www.dropbox.com/s/fyb5q7oxpru1bho/c16.ppt?dl=0)
+1. [Supply Chain Coordination](https://www.dropbox.com/s/a7zuc6fajynxyef/c17.ppt?dl=0)
 1. ~~Sustainable Operations~~
 1. ~~Business Model Innovation~~
 

@@ -2,12 +2,11 @@ In this course, we look at organizations as entities that must match the supply 
 
 The topics of this course are: i) to analyze business processes with the methods and procedures by which a service is completed or a good is produced, ii) to introduce variability into business process analysis, iii) to discuss inventory control, information management, and process flexibility, iv) to cover tools of revenue management, v) to discuss supply chain management, sustainability, and business model innovation.
 
-### 중간 고사
-* 10월29일(토) 1시간15분
-* 범위: Ch. 1~5, 7~9
+### 기말 고사
+* 12월17일(토) 1시간15분
+* 범위: Ch. 12~15
 * Cheating paper A4 한 면 준비해오십시오(양면 아님)
   * 시험 후 답안지와 함께 제출합니다. 이름을 써주세요.
-* 참고: [중간고사 샘플](../blob/master/pm2016/exam1.pdf?raw=True)
 
 ### Requirements & Grading
 출석(10%), 숙제(10%), 중간고사(35%), 기말고사(35%), 기타(10%)
@@ -62,4 +61,4 @@ The topics of this course are: i) to analyze business processes with the methods
 1. Exhibit 12.1~7: Betting on uncertain demand
   * Exhibit 12.1부터 시작하기 위해서는 Table 12.1과 같은 자료가 필요합니다. 현장에 유사한 자료는 있는 경우 사용하면 됩니다. 만일 적절한 자료 없는 경우 가상의 자료를 임의로 만들어 풀이하십시오. 본문에 있는 자료(Table 12.1)는 사용할 수 없습니다.
 1. Practice problem: Q13.6 (Shillings)
-1. Practice problem: Q14.7 (Schmears Shirts)
+1. ~~Practice problem: Q14.7 (Schmears Shirts)~~

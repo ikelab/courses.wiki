@@ -82,7 +82,7 @@ This class introduces basic concept of data mining and trains students to have a
   * 참고: [Cluster Analysis 1](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap8_basic_cluster_analysis.pdf) and [Cluster Analysis 2](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap9_advanced_cluster_analysis.pdf) of Tan et al. (2005)
 1. (Z) 7장. [Outlier detection](https://www.dropbox.com/s/9z703li9z5sixq1/z07.pptx?dl=0)
   * 참고: [Anomaly Detection](http://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap10_anomaly_detection.pdf) of Tan et al. (2005)
-1. (Z) 8장. [Time series analysis and mining](https://www.dropbox.com/s/5sk23pjbsl391yq/z08.ppt?dl=0)
+1. (Z) 8장. [Time series analysis and mining](https://www.dropbox.com/s/9fdz2ywpx363587/z08.pptx?dl=0)
 1. (Z) 9장. [Association rules](https://www.dropbox.com/s/1dzee6zu1x4c9vd/z09.pptx?dl=0)
 1. (Z) 10장. Text mining
 1. (Z) 11장. Social network analysis

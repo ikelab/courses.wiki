@@ -2,7 +2,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 
 ### Grading
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(10%)
-  * [[숙제 점수(9/26자)|SCM2016숙제점수]]
+  * [[숙제 점수(12/8자)|SCM2016숙제점수]]
 * 중간, 기말고사의 1/2 정도는 숙제에 나온 문제들을 출제할 예정임
 
 ### 기말고사
@@ -11,7 +11,8 @@ In this course, it is intended to fill the gap between supply chain practice and
 * 8407호: 배\*\* ~ 장\*\*
 * 8408호: 전\*\* ~ 황\*\*
 
-## 공지:중간고사 9번 채점기준 변경 및 재채점
+## 공지: 중간고사 점수 이의 확인 12월8일 오후 2시30분까지
+## 공지: 중간고사 9번 채점기준 변경 및 재채점
 * 변경사항
   * 기존 "부분 점수 없음"에서 "부분 점수 있음"으로 변경
   * 기존 "모범 답안만 인정"에서 "다른 답안도 인정"으로 변경

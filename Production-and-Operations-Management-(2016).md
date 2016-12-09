@@ -8,6 +8,9 @@ The topics of this course are: i) to analyze business processes with the methods
 * Cheating paper A4 한 면 준비해오십시오(양면 아님)
   * 시험 후 답안지와 함께 제출합니다. 이름을 써주세요.
 
+### 숙제5, 6은(숙제7은 취소) 기말 고사 때까지 제출해주십시오.
+* 지금까지 제가 받은 숙제는 12월11일까지 확인하고 제출 현황을 고쳐두겠습니다.
+
 ### Requirements & Grading
 출석(10%), 숙제(10%), 중간고사(35%), 기말고사(35%), 기타(10%)
 
@@ -49,7 +52,6 @@ The topics of this course are: i) to analyze business processes with the methods
   * 가급적 자신의 업무와 관련된 자료를 사용할 것을 추천합니다.
   * 전혀 자료를 구할 수 없는 경우에만 가상으로 그럴듯하게 만들어 사용하십시오.
 
-### 숙제1~4는 10월5일까지 제출 가능합니다.
 ### [[제출현황|POM2016_HW]]
 
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs

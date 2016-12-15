@@ -85,6 +85,7 @@ This class introduces basic concept of data mining and trains students to have a
   * 참고: [transform](https://www.dropbox.com/s/8lrmu3y1s3irqz2/z08_a.ppt?dl=0)
 1. (Z) 9장. [Association rules](https://www.dropbox.com/s/1dzee6zu1x4c9vd/z09.pptx?dl=0)
 1. (Z) 10장. [Text mining](https://www.dropbox.com/s/pr43wxk0tsa3yuk/z10.pptx?dl=0)
+  * 참고: [What's Cooking?](https://www.kaggle.com/c/whats-cooking) (kaggle), [a solution](https://www.analyticsvidhya.com/blog/2015/12/kaggle-solution-cooking-text-mining-competition/)
 1. (Z) 11장. [Social network analysis](https://www.dropbox.com/s/gtuqjcfrhvs4s6f/z11.pptx?dl=0)
 
 ### Assignment

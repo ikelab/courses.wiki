@@ -87,6 +87,7 @@ This class introduces basic concept of data mining and trains students to have a
 1. (Z) 10장. [Text mining](https://www.dropbox.com/s/pr43wxk0tsa3yuk/z10.pptx?dl=0)
   * 참고: [What's Cooking?](https://www.kaggle.com/c/whats-cooking) (kaggle), [a solution](https://www.analyticsvidhya.com/blog/2015/12/kaggle-solution-cooking-text-mining-competition/)
 1. (Z) 11장. [Social network analysis](https://www.dropbox.com/s/gtuqjcfrhvs4s6f/z11.pptx?dl=0)
+  * 참고: [모난 연구소](http://blog.naver.com/edgelab), [R 분석과 프로그래밍](http://rfriend.tistory.com/)
 
 ### Assignment
 1. (9/6 수업시간까지) Tan et al.의 Data Mining: Introduction 및 관련 자료(아무거나) 읽기

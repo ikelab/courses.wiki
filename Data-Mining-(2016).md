@@ -14,14 +14,14 @@ This class introduces basic concept of data mining and trains students to have a
 
 ### Teams
 #### 발표자료를 하루 전까지 하병현(bhha@pusan.ac.kr)에게 보내주세요.
-| | 팀원 | 교재 발표 |
-| --- | :--- | :--- |
-| 1조 | 김근순, 민영준, 권민국 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김근순,민영준,권민국) | 9장. Association rules |
-| 2조 | 정성화, 김재혁, 박진형 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정성화,김재혁,박진형) | 8장. Time series analysis and mining |
-| 3조 | 강재철, 동슈징, 신후철 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=강재철,동슈징,신후철) | 10장. Text mining |
-| 4조 | 김보성, 박원주, 정종원 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김보성,박원주,정종원) | 11장. Social network analysis |
-| 5조 | 김서영, 임지원, 샤빙   [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김서영,임지원,샤빙) | 7장. Outlier detection |
-| 6조 | 정진환, 김소담, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,김소담,원초롱) | 6장. Clustering |
+| | 팀원 | 교재 발표 | 프로젝트 |
+| --- | :--- | :--- | :--- |
+| 1조 | 김근순, 민영준, 권민국 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김근순,민영준,권민국) | 9장. Association rules | [Kobe Bryant Shot analysis](https://www.dropbox.com/s/xc2kon1ihlppc5l/t1.pptx?dl=0) |
+| 2조 | 정성화, 김재혁, 박진형 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정성화,김재혁,박진형) | 8장. Time series analysis and mining | [영화 데이터 분석을 통해 투자 여부 결정](https://www.dropbox.com/s/2q9lxe6yrljnfro/t2.pptx?dl=0) |
+| 3조 | 강재철, 동슈징, 신후철 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=강재철,동슈징,신후철) | 10장. Text mining | [크라우드 펀딩 Data Mining](https://www.dropbox.com/s/n9cllmbp3oytzqj/t3.pptx?dl=0) |
+| 4조 | 김보성, 박원주, 정종원 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김보성,박원주,정종원) | 11장. Social network analysis | [공대생을 위한 바늘구멍 통과하기](https://www.dropbox.com/s/96e1h785016z6sk/t4.pptx?dl=0) |
+| 5조 | 김서영, 임지원, 샤빙   [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김서영,임지원,샤빙) | 7장. Outlier detection | [온라인게임 분석](https://www.dropbox.com/s/tdo79r5k2zdbhop/t5.pptx?dl=0) |
+| 6조 | 정진환, 김소담, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,김소담,원초롱) | 6장. Clustering | [날씨(기온, 습도, 풍량, 기압)에 따라 배달 음식점 경영을?](https://www.dropbox.com/s/k361jjyowewhe61/t6.pptx?dl=0) |
 [(조 임의 선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=1조,2조,3조,4조,5조,6조)
 
 ### Term Project

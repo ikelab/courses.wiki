@@ -39,20 +39,20 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](https://www.dropbox.com/s/uvtcib1x0dmuocw/c13.ppt?dl=0)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/8b94qw4tx2ft945/c14.ppt?dl=0)
 1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](https://www.dropbox.com/s/yjjhqa4p554hmws/c15.ppt?dl=0)
-1. [Revenue Management with Capacity Controls](https://www.dropbox.com/s/fyb5q7oxpru1bho/c16.ppt?dl=0)
-1. [Supply Chain Coordination](https://www.dropbox.com/s/a7zuc6fajynxyef/c17.ppt?dl=0)
+1. ~~[Revenue Management with Capacity Controls](https://www.dropbox.com/s/fyb5q7oxpru1bho/c16.ppt?dl=0)~~
+1. ~~[Supply Chain Coordination](https://www.dropbox.com/s/a7zuc6fajynxyef/c17.ppt?dl=0)~~
 1. ~~Sustainable Operations~~
 1. ~~Business Model Innovation~~
 
 ### Assignments
+#### [[제출현황|POM2016_HW]]
+
 * 유의 사항
   * 보고서는 표지 없이 첫 장 제일 위에 숙제명(예: "Exhibit 2.1")과 이름을 써주세요.
   * 워드 프로세서를 사용하지 않고 손으로 작성해도 무방합니다.
   * 책에 있는 예제 또는 연습문제에 나오는 예시는 사용할 수 없습니다.
   * 가급적 자신의 업무와 관련된 자료를 사용할 것을 추천합니다.
   * 전혀 자료를 구할 수 없는 경우에만 가상으로 그럴듯하게 만들어 사용하십시오.
-
-### [[제출현황|POM2016_HW]]
 
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs
   * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행해주십시오.

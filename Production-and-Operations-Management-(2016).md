@@ -9,7 +9,7 @@ The topics of this course are: i) to analyze business processes with the methods
   * 시험 후 답안지와 함께 제출합니다. 이름을 써주세요.
 
 ### 숙제5, 6은(숙제7은 취소) 기말 고사 때까지 제출해주십시오.
-* 지금까지 제가 받은 숙제는 12월11일까지 확인하고 제출 현황을 고쳐두겠습니다.
+* 최종 [[제출현황|POM2016_HW]] 올려두었습니다. 확인 부탁합니다.
 
 ### Requirements & Grading
 출석(10%), 숙제(10%), 중간고사(35%), 기말고사(35%), 기타(10%)
@@ -45,15 +45,13 @@ The topics of this course are: i) to analyze business processes with the methods
 1. ~~Business Model Innovation~~
 
 ### Assignments
-#### [[제출현황|POM2016_HW]]
-
+* **[[제출현황|POM2016_HW]]**
 * 유의 사항
   * 보고서는 표지 없이 첫 장 제일 위에 숙제명(예: "Exhibit 2.1")과 이름을 써주세요.
   * 워드 프로세서를 사용하지 않고 손으로 작성해도 무방합니다.
   * 책에 있는 예제 또는 연습문제에 나오는 예시는 사용할 수 없습니다.
   * 가급적 자신의 업무와 관련된 자료를 사용할 것을 추천합니다.
   * 전혀 자료를 구할 수 없는 경우에만 가상으로 그럴듯하게 만들어 사용하십시오.
-
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs
   * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행해주십시오.
 1. Exhibit 4.2: Labor cost calculation

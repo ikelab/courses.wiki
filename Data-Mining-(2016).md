@@ -42,6 +42,7 @@ This class introduces basic concept of data mining and trains students to have a
 * [RDataMining.com: R and Data Mining](http://www.rdatamining.com/)
 * [27 Free Data Mining Books](http://www.dataonfocus.com/21-free-data-mining-books/)
 * [R-Fiddle](http://www.r-fiddle.org/)
+* Michael Nielsen, [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
 
 ### 읽을 거리
 * Dmitry Nozhnin, [데이터 마이닝으로 게임 이탈 예측하기](http://www.kocca.kr/knowledge/abroad/indu/__icsFiles/afieldfile/2012/11/05/PredictingChurnData-MiningYourGame.pdf)

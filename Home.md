@@ -1,3 +1,7 @@
+### 2017, Spring
+* [[Production Planning and Control (2017)]]
+* [[Manufacturing Systems Management (2017)]]
+
 ### 2016, Fall
 * [[Supply Chain Management (2016)]]
 * [[Data Mining (2016)]]

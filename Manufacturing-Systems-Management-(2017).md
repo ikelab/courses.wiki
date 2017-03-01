@@ -14,8 +14,8 @@ The topics of this course are: i) to analyze business processes with the methods
 * Stevenson, "Operations Management," 12th Ed., McGraw-Hill Education, 2015 (introductory textbook)
 
 ### Schedule (tentative)
-1. Introduction
-1. The Process View of the Organization
+1. [Introduction](https://www.dropbox.com/s/crqcmev50zsool2/c01.ppt?dl=0)
+1. [The Process View of the Organization](https://www.dropbox.com/s/xd7a20g36y43zex/c02.ppt?dl=0)
 1. Understanding the Supply Process: Evaluating Process Capacity
 1. Estimating and Reducing Labor Costs
 1. Project Management

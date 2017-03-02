@@ -1,0 +1,38 @@
+This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
+
+### 교과목표
+* Representing production & operations management problems mathematically by using formulation, solution technique,
+programming, etc.
+* Ability to design and implement capacity planning, process selection, inventory management, aggregate planning, material requirement planning, lean operations, and scheduling
+* Understanding of ethical issues on operations management at all levels, and thinking of sustainable business practices that consider future of people and the planet.
+
+### 주교재
+* 문일경 외 5인, "생산 및 운영관리," 생능, 2016
+  * 정오표: [생능출판사 홈페이지](http://www.booksr.co.kr/) 참고
+
+### 부교재
+* Cachon and Terwiesch, "Matching Supply with Demand: An Introduction to Operations Management," 3rd Ed., McGraw-Hill, 2012
+
+### 평가
+* 출석(10%), 숙제(10%), 중간고사(35%), 기말고사(35%), 기타(10%)
+
+### 강의계획(tentative)
+1. 생산 및 운영관리의 개념
+1. 생산 전략
+1. 제품 설계 및 개발
+1. 프로세스 분석
+1. 프로세스 변동성
+1. 입지선택
+1. 용량계획
+1. 수요예측
+1. 총괄생산계획
+1. 일정계획
+1. 프로젝트 관리
+1. 자재소요계획법
+1. 재고 관리
+1. 품질경영
+1. 토요타 생산 시스템
+1. 공급망관리
+
+### Assignment
+* (To be announced)

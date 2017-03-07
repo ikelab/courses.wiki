@@ -18,7 +18,7 @@ programming, etc.
 
 ### 강의계획(tentative)
 1. [생산 및 운영관리의 개념](https://www.dropbox.com/s/4wydywxmfjm20zq/c01.ppt?dl=0)
-1. 생산 전략
+1. [생산 전략](https://www.dropbox.com/s/c1yhncpqn8qcf1c/c02.ppt?dl=0)
 1. 제품 설계 및 개발
 1. 프로세스 분석
 1. 프로세스 변동성

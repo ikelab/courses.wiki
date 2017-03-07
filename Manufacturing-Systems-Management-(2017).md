@@ -36,4 +36,4 @@ The topics of this course are: i) to analyze business processes with the methods
 1. ~~Business Model Innovation~~
 
 ### Assignments
-1. Get two companies and contrast them by doing Exhibit 2.1 with their balance sheets.
+1. Get two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.

@@ -16,7 +16,7 @@ The topics of this course are: i) to analyze business processes with the methods
 ### Schedule (tentative)
 1. [Introduction](https://www.dropbox.com/s/crqcmev50zsool2/c01.ppt?dl=0)
 1. [The Process View of the Organization](https://www.dropbox.com/s/xd7a20g36y43zex/c02.ppt?dl=0)
-1. Understanding the Supply Process: Evaluating Process Capacity
+1. [Understanding the Supply Process: Evaluating Process Capacity](https://www.dropbox.com/s/w7670ysiqcwv7cc/c03.ppt?dl=0)
 1. Estimating and Reducing Labor Costs
 1. Project Management
 1. ~~The Link between Operations and Finance~~

@@ -36,4 +36,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. ~~Business Model Innovation~~
 
 ### Assignments
-1. Get two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.
+* Submission due date: at the class one week after the assignment was given (e.g., if an assignment is given Mar. 14, it would be submitted at the class of Mar. 21)
+
+1. Choose two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.
+1. Solve Q3.9.

@@ -22,7 +22,7 @@ programming, etc.
 1. [제품 설계 및 개발](https://www.dropbox.com/s/dc090o6wramjhp2/c03.ppt?dl=0)
 1. [프로세스 분석](https://www.dropbox.com/s/btk5p8dh1ou9pge/c04.ppt?dl=0)
 1. 프로세스 변동성(뒤로 미룸)
-1. 입지선택
+1. ~~입지선택~~
 1. 용량계획
 1. 수요예측
 1. 총괄생산계획
@@ -38,3 +38,4 @@ programming, etc.
 1. (3월21일 화요일 수업시간까지) QFD 수행
     * 1 페이지 리포트. 표지 없음. 제일 위에 숙제 제목, 학번, 이름 표시
     * 임의로 선택된 세 사람이 수업 시간에 숙제 내용 발표
+1. (3월30일 목요일 수업시간 전까지) [4장 프로세스 분석, 연습문제 10번](http://plms.pusan.ac.kr/mod/assign/view.php?id=101197)

@@ -23,7 +23,7 @@ programming, etc.
 1. [프로세스 분석](https://www.dropbox.com/s/btk5p8dh1ou9pge/c04.ppt?dl=0)
 1. 프로세스 변동성(뒤로 미룸)
 1. ~~입지선택~~
-1. 용량계획
+1. [용량계획](https://www.dropbox.com/s/km152zfyi1eem8r/c07.ppt?dl=0)
 1. 수요예측
 1. 총괄생산계획
 1. 일정계획

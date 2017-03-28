@@ -40,3 +40,4 @@ The topics of this course are: i) to analyze business processes with the methods
 
 1. Choose two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.
 1. Solve Q3.9.
+1. Solve Q4.7.

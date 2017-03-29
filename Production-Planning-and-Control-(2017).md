@@ -43,5 +43,6 @@ programming, etc.
 1. (3월30일 목요일 수업시간 전까지) [4장 프로세스 분석, 연습문제 10번](http://plms.pusan.ac.kr/mod/assign/view.php?id=101197)
     * "정오표"에 따라 작업 A의 소요시간을 60으로 합니다.
     * [PLMS](http://plms.pusan.ac.kr/mod/assign/view.php?id=101197)에 숙제를 제출해주세요. (리포트를 수업시간에 제출하는 것이 아닙니다.)
+    * **첨부 파일은 올릴 수 없습니다. 텍스트로만 답안을 작성해주세요.**
 1. (4월6일 목요일 수업시간 전까지) [7장 용량 계획, 연습문제 8번, 9번](http://plms.pusan.ac.kr/mod/assign/view.php?id=103014)
     * 첨부 파일은 올릴 수 없습니다. 텍스트로만 답안을 작성해주세요.

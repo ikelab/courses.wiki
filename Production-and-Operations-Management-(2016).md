@@ -29,13 +29,13 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Project Management](https://www.dropbox.com/s/xgptvis848konn9/c05.ppt?dl=0)
 1. ~~The Link between Operations and Finance~~
 1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](https://www.dropbox.com/s/fw6bo3gbekru9p4/c07.ppt?dl=0)
-  * C.f. [Weighted average cost of capital](https://www.google.co.kr/search?newwindow=1&espv=2&q=weighted+average+cost+of+capital)
+    * C.f. [Weighted average cost of capital](https://www.google.co.kr/search?newwindow=1&espv=2&q=weighted+average+cost+of+capital)
 1. [Variability and Its Impact on Process Performance: Waiting Time Problems](https://www.dropbox.com/s/wnc20u23iip0gx8/c08.ppt?dl=0)
 1. [The Impact of Variability on Process Performance: Throughput Losses](https://www.dropbox.com/s/26z3iwguk6xi8al/c09.ppt?dl=0)
 1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
 1. ~~Lean Operations and the Toyota Production System~~
 1. [Betting on Uncertain Demand: the Newsvendor Model](https://www.dropbox.com/s/xqo3b5bfcmcqxm1/c12.ppt?dl=0)
-  * [Newsvendor model structure](../blob/master/newsvendor.pdf)
+    * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](https://www.dropbox.com/s/uvtcib1x0dmuocw/c13.ppt?dl=0)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/8b94qw4tx2ft945/c14.ppt?dl=0)
 1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](https://www.dropbox.com/s/yjjhqa4p554hmws/c15.ppt?dl=0)
@@ -53,12 +53,12 @@ The topics of this course are: i) to analyze business processes with the methods
   * 가급적 자신의 업무와 관련된 자료를 사용할 것을 추천합니다.
   * 전혀 자료를 구할 수 없는 경우에만 가상으로 그럴듯하게 만들어 사용하십시오.
 1. Exhibit 2.1: Calculating inventory turns and per-unit inventory costs
-  * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행해주십시오.
+    * 유사한 분야에서 경쟁하는 두 개의 기업(또는 조직)에 대하여 분석 수행해주십시오.
 1. Exhibit 4.2: Labor cost calculation
 1. Exhibit 7.2: Finding the economic order quantity
 1. Exhibit 8.1: Waiting time calculation
-  * CV<sub>_a_</sub>와 CV<sub>_p_</sub>는 실제 자료를 바탕으로 계산하거나 합리적인 예측을 통해 유추하십시오.
+    * CV<sub>_a_</sub>와 CV<sub>_p_</sub>는 실제 자료를 바탕으로 계산하거나 합리적인 예측을 통해 유추하십시오.
 1. Exhibit 12.1~7: Betting on uncertain demand
-  * Exhibit 12.1부터 시작하기 위해서는 Table 12.1과 같은 자료가 필요합니다. 현장에 유사한 자료는 있는 경우 사용하면 됩니다. 만일 적절한 자료 없는 경우 가상의 자료를 임의로 만들어 풀이하십시오. 본문에 있는 자료(Table 12.1)는 사용할 수 없습니다.
+    * Exhibit 12.1부터 시작하기 위해서는 Table 12.1과 같은 자료가 필요합니다. 현장에 유사한 자료는 있는 경우 사용하면 됩니다. 만일 적절한 자료 없는 경우 가상의 자료를 임의로 만들어 풀이하십시오. 본문에 있는 자료(Table 12.1)는 사용할 수 없습니다.
 1. Practice problem: Q13.6 (Shillings)
 1. ~~Practice problem: Q14.7 (Schmears Shirts)~~

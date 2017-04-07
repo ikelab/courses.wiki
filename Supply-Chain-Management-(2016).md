@@ -7,13 +7,11 @@ In this course, it is intended to fill the gap between supply chain practice and
 
 ### 기말고사
 * 결과(총점: 150) -- 평균: 46.1, 표준편차: 20.3, 최소: 0, 최대: 97
-
-  ![](../blob/master/scm2016/final.png?raw=true)
+![](../blob/master/scm2016/final.png?raw=true)
 
 ### 중간고사
 * 결과(총점: 270) -- 평균: 106.9, 표준편차: 33.1, 최소: 27, 최대: 186
-
-  ![](../blob/master/scm2016/mid.png?raw=true)
+![](../blob/master/scm2016/mid.png?raw=true)
 
 ### Textbook
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
@@ -35,7 +33,7 @@ In this course, it is intended to fill the gap between supply chain practice and
 11. [Managing Economies of Scale in a Supply Chain: Cycle Inventory](https://www.dropbox.com/s/id2215bfqdg0wpo/c11.ppt?dl=0)
 12. [Managing Uncertainty in a Supply Chain: Safety Inventory](https://www.dropbox.com/s/nvtfdt72rlapr72/c12.ppt?dl=0)
 13. [Determining the Optimal Level of Product Availability](https://www.dropbox.com/s/1y0fvqmzx4daift/c13.ppt?dl=0)
-  * 참고: [Newsvendor model structure](../blob/master/newsvendor.pdf)
+    * 참고: [Newsvendor model structure](../blob/master/newsvendor.pdf)
 14. ~~Transportation in a Supply Chain~~
 15. [Sourcing Decisions in a Supply Chain](https://www.dropbox.com/s/w17dobfqdksi573/c15.ppt?dl=0)
 16. [Pricing and Revenue Management in a Supply Chain](https://www.dropbox.com/s/qkhq0v7d1nv2omm/c16.ppt?dl=0)
@@ -46,19 +44,19 @@ In this course, it is intended to fill the gap between supply chain practice and
 
 ### Assignments
 1. (9/13까지) Sec. 1.6 Examples of Supply Chains은 사례 예시와 관련 질문을 통해 우리가 이 과목에서 배울 내용을 잘 보여주고 있습니다. 이 교과의 학습을 통해 우리는 이 절에서 제시된 사례의 내용과 그 중요성을 이해할 수 있습니다. 그리고 제시된 질문이, 무엇을 묻고 있으며, 그 해답을 찾는 것이 왜 중요하며, 적적한 답안을 제시하기 위해 어떻게 해야 하는지 논의할 것입니다. 즉, 이 절에는 우리의 학습목표가 숨어 있습니다. 첫 번째 숙제는 다음과 같습니다: **Sec. 1.6을 읽고 i) 감동을 받았거나, ii) 이해가 되지 않거나, iii) 토의를 해보고 싶은 것 등 어떤 것이라도, "하나 이상" 자신의 관심 내용을 보고서로 작성**
-  * 한 페이지, 수업시간에 제출(표지 없음, 제일 위에 학번과 이름을 적을 것)
-  * 수업시간에 보고서 내용을 토의할 예정임(하고 싶은 사람 우선, 없는 경우 임의로 선택)
+    * 한 페이지, 수업시간에 제출(표지 없음, 제일 위에 학번과 이름을 적을 것)
+    * 수업시간에 보고서 내용을 토의할 예정임(하고 싶은 사람 우선, 없는 경우 임의로 선택)
 1. (9/25까지) [Ch. 2 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=68698)(PLMS에 설문조사 형식으로 올라가 있음)
-  * "질문에 답하세요"를 누르면 숙제를 시작할 수 있습니다.
-    * **1~10번까지 하면 됩니다. Blockbuster와 관련된 11, 12, 13번은 할 필요 없습니다.**
-    * **한번 제출하고 나면 '수정'이나 '다시 제출'이 안됩니다. 주의해주세요.**
-      * 다음 번부터 실제 숙제를 할 때, 만일 실수로 완성하지 못하고 제출했다면 나에게 메일로 답을 적어보내는 것으로 하죠. '여러 번 제출'하게 할 수도 있지만 학생들이 많아 제출 된 것을 제대로 관리하는 것이 상당히 힘들 것 같아서입니다.
-  * 이 숙제는 시범용으로 점수 채점을 하지 않습니다. 단 제출 여부는 확인합니다.
-    * 이와 같은 방법으로 숙제를 하는 것에 어려운 점이 없을지 확인해보기 위한 목적입니다.
-    * 문제가 있을 경우 bhha@pusan.ac.kr로 메일을 보내거나 알려주세요.
+    * "질문에 답하세요"를 누르면 숙제를 시작할 수 있습니다.
+      * **1~10번까지 하면 됩니다. Blockbuster와 관련된 11, 12, 13번은 할 필요 없습니다.**
+      * **한번 제출하고 나면 '수정'이나 '다시 제출'이 안됩니다. 주의해주세요.**
+        * 다음 번부터 실제 숙제를 할 때, 만일 실수로 완성하지 못하고 제출했다면 나에게 메일로 답을 적어보내는 것으로 하죠. '여러 번 제출'하게 할 수도 있지만 학생들이 많아 제출 된 것을 제대로 관리하는 것이 상당히 힘들 것 같아서입니다.
+    * 이 숙제는 시범용으로 점수 채점을 하지 않습니다. 단 제출 여부는 확인합니다.
+      * 이와 같은 방법으로 숙제를 하는 것에 어려운 점이 없을지 확인해보기 위한 목적입니다.
+      * 문제가 있을 경우 bhha@pusan.ac.kr로 메일을 보내거나 알려주세요.
 1. (10/2까지) [Ch. 3 온라인 숙제](http://plms.pusan.ac.kr/mod/assign/view.php?id=70260) Case Study "Seven-Eleven Japan Co."의  7개의 Study Questions에 대해 답변하세요.
-  * 각 질문 당 50~100 단어 내외로 작성해주세요.
-  * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**
+    * 각 질문 당 50~100 단어 내외로 작성해주세요.
+    * **4판과 6판의 문제 내용이 모두 같습니다. 4판을 보고 숙제해도 됩니다.**
 1. (10/9까지) [Ch. 4 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=72020)
 1. (11/7까지) [Ch. 11 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=76281)
 1. (11/27까지) [Ch. 12 온라인 숙제](http://plms.pusan.ac.kr/mod/feedback/view.php?id=78787)

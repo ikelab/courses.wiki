@@ -22,6 +22,7 @@ This class introduces basic concept of data mining and trains students to have a
 | 4조 | 김보성, 박원주, 정종원 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김보성,박원주,정종원) | 11장. Social network analysis | [공대생을 위한 바늘구멍 통과하기](https://www.dropbox.com/s/96e1h785016z6sk/t4.pptx?dl=0) |
 | 5조 | 김서영, 임지원, 샤빙   [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김서영,임지원,샤빙) | 7장. Outlier detection | [온라인게임 분석](https://www.dropbox.com/s/tdo79r5k2zdbhop/t5.pptx?dl=0) |
 | 6조 | 정진환, 김소담, 원초롱 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=정진환,김소담,원초롱) | 6장. Clustering | [날씨(기온, 습도, 풍량, 기압)에 따라 배달 음식점 경영을?](https://www.dropbox.com/s/k361jjyowewhe61/t6.pptx?dl=0) |
+
 [(조 임의 선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=1조,2조,3조,4조,5조,6조)
 
 ### Term Project

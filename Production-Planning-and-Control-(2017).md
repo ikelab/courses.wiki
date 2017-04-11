@@ -29,7 +29,7 @@ programming, etc.
 1. ~~입지선택~~
 1. [용량계획](https://www.dropbox.com/s/km152zfyi1eem8r/c07.ppt?dl=0)
 1. [수요예측](https://www.dropbox.com/s/fvl9w0bd6pzbd00/c08.ppt?dl=0)
-1. 총괄생산계획
+1. [총괄생산계획](https://www.dropbox.com/s/crvmdumtajeiikd/c09.ppt?dl=0)
 1. 일정계획
 1. 프로젝트 관리
 1. 자재소요계획법

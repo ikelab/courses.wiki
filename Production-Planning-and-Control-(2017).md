@@ -1,5 +1,11 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
+## 중간고사: 4월18일 화요일 3시~4시20분
+* 전산실: 강**~민** (22명) + 사**~신**(7명)
+* 10703호: 박**~변** (13명)
+* 10301호: 안**~후** (34명)
+* 참고: 8407 사용불가.. ㅡㅡ
+
 ### 교과목표
 * Representing production & operations management problems mathematically by using formulation, solution technique,
 programming, etc.

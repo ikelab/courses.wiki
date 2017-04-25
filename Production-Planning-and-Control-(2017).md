@@ -37,7 +37,7 @@ programming, etc.
 1. [수요예측](https://www.dropbox.com/s/fvl9w0bd6pzbd00/c08.ppt?dl=0)
     * (수정) 추적지표 계산에 사용되는 MAD는 다음과 같이 계산: _MAD<sub>t</sub>_ = _MAD_<sub>_t_-1</sub> + α(|_e<sub>t</sub>_| - _MAD_<sub>_t_-1</sub>), 즉, _CET<sub>t</sub>_ 가 아니라 _e<sub>t</sub>_ 사용 (형균씨 고마와요~)
 1. [총괄생산계획](https://www.dropbox.com/s/crvmdumtajeiikd/c09.ppt?dl=0)
-1. 일정계획
+1. [일정계획](https://www.dropbox.com/s/0hxnj1hu91zeu40/c10.ppt?dl=0)
 1. 프로젝트 관리
 1. 자재소요계획법
 1. 재고 관리

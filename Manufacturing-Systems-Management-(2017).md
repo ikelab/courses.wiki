@@ -43,3 +43,9 @@ The topics of this course are: i) to analyze business processes with the methods
 1. Solve Q3.9.
 1. Solve Q4.7.
 1. Solve Q5.4.
+1. Study Sec. 1 of Newsvendor Model Structure and show the followings:
+    1. Expected sales = μ - Expected lost sales
+    1. Expected leftover inventory = _Q_ - Expected sales
+    1. Expected profit = _C<sub>u</sub>_ * Expected sales - _C<sub>o</sub>_ * Expected leftover inventory
+    1. Expected revenue = Price * Expected sales + Salvage value * Expected leftover
+    1. Expected profit = Expected revenue – Purchase price * _Q_

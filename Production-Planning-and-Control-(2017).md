@@ -7,7 +7,7 @@ This course enables students to establish the concepts of production and operati
 * 통계
     * 130점 총점 기준 -- 평균: 75.7, 표준편차: 21.5, 최소: 5, 최대: 102
     ![](../blob/master/pom2017/hist_mid_130.png?raw=true)
-    * 130점 총점 기준 -- 평균: 58.2, 표준편차: 16.5, 최소: 3.8, 최대: 78.5
+    * 100점 총점 기준 -- 평균: 58.2, 표준편차: 16.5, 최소: 3.8, 최대: 78.5
     ![](../blob/master/pom2017/hist_mid_100.png?raw=true)
 * 답안지 확인: 5월19일(금) 10:30~16:30 10622호
     * 시간이 안 맞는 학생들은 다른 날을 잡읍시다.

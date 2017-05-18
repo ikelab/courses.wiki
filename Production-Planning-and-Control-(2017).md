@@ -3,7 +3,8 @@ This course enables students to establish the concepts of production and operati
 ## 중간고사 성적 확인
 * [PLMS에 게시](http://plms.pusan.ac.kr/mod/assign/view.php?id=113464)
     * 100점 만점으로 환산된 점수입니다(PLMS에서 만점을 100점보다 높게 할 수 없네요 ㅡㅡ).
-    * 원래 총점이 130점입니다. 게시된 점수에서 1.3을 곱하면 실제 성적을 알 수 있습니다.
+    * 원래 총점이 130점입니다. 게시된 점수에서 1.3을 곱하면 실제 성적이 됩니다.
+    * 실제 점수는 피드백에 적어두었습니다.
 * 통계
     * 130점 총점 기준 -- 평균: 75.7, 중앙값: 82, 표준편차: 21.5, 최소: 5, 최대: 102
     ![](../blob/master/pom2017/hist_mid_130.png?raw=true)

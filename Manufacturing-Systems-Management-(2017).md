@@ -49,3 +49,4 @@ The topics of this course are: i) to analyze business processes with the methods
     1. Expected profit = _C<sub>u</sub>_ * Expected sales - _C<sub>o</sub>_ * Expected leftover inventory
     1. Expected revenue = Price * Expected sales + Salvage value * Expected leftover
     1. Expected profit = Expected revenue – Purchase price * _Q_
+1. Solve Q13.6.

@@ -1,15 +1,15 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
-## 중간고사 성적 확인
+## 중간고사 성적
+* (5월24일) 답안지 확인 끝냈습니다. 새로운 성적은 PLMS에 올렸습니다. 아래 통계도 따라서 수정되었습니다.
+    * 답안지는 내 연구실에 방문하면 주겠습니다. 필요하면 오세요.
 * [PLMS에 게시](http://plms.pusan.ac.kr/mod/assign/view.php?id=113464)
     * 100점 만점으로 환산된 점수입니다(PLMS에서 만점을 100점보다 높게 할 수 없네요 ㅡㅡ).
     * 원래 총점이 130점입니다. 게시된 점수에서 1.3을 곱하면 실제 성적이 됩니다.
     * 실제 점수는 피드백에 적어두었습니다.
 * 통계
-    * 130점 총점 기준 -- 평균: 75.7, 중앙값: 82, 표준편차: 21.5, 최소: 5, 최대: 102
+    * 130점 총점 기준 -- 평균: 76.0, 중앙값: 82, 표준편차: 21.6, 최소: 5, 최대: 102
     ![](../blob/master/pom2017/hist_mid_130.png?raw=true)
-    * 100점 총점 기준 -- 평균: 58.2, 중앙값: 63.1, 표준편차: 16.5, 최소: 3.8, 최대: 78.5
-    ![](../blob/master/pom2017/hist_mid_100.png?raw=true)
 * 답안지 확인: 5월19일(금) 10:30~16:30 10622호
     * 시간이 안 맞는 학생들은 다른 날을 잡읍시다.
 

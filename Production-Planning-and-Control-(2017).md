@@ -38,7 +38,7 @@ programming, etc.
 1. [생산 전략](https://www.dropbox.com/s/c1yhncpqn8qcf1c/c02.ppt?dl=0)
 1. [제품 설계 및 개발](https://www.dropbox.com/s/dc090o6wramjhp2/c03.ppt?dl=0)
 1. [프로세스 분석](https://www.dropbox.com/s/btk5p8dh1ou9pge/c04.ppt?dl=0)
-1. 프로세스 변동성(뒤로 미룸)
+1. ~~프로세스 변동성~~
 1. ~~입지선택~~
 1. [용량계획](https://www.dropbox.com/s/km152zfyi1eem8r/c07.ppt?dl=0)
 1. [수요예측](https://www.dropbox.com/s/fvl9w0bd6pzbd00/c08.ppt?dl=0)

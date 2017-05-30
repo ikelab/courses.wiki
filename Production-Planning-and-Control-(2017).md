@@ -47,7 +47,7 @@ programming, etc.
 1. [일정계획](https://www.dropbox.com/s/0hxnj1hu91zeu40/c10.ppt?dl=0)
 1. [프로젝트 관리](https://www.dropbox.com/s/yp31fkfzxitgxb1/c11.ppt?dl=0)
 1. [자재소요계획법](https://www.dropbox.com/s/3kd0vlavtmahx1z/c12.ppt?dl=0)
-1. [재고 관리(작성중)](https://www.dropbox.com/s/8llin4008wg6y6p/c13.ppt?dl=0)
+1. [재고 관리](https://www.dropbox.com/s/8llin4008wg6y6p/c13.ppt?dl=0)
 1. ~~품질경영~~
 1. 토요타 생산 시스템
 1. ~~공급망관리~~

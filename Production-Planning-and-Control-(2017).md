@@ -1,5 +1,8 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
+## 숙제 채점
+* 채점중입니다. 모두 마치고 일괄적으로 확인하면 좋겠습니다.
+
 ## 중간고사 성적
 * (5월24일) 답안지 확인 끝냈습니다. 새로운 성적은 PLMS에 올렸습니다. 아래 통계도 따라서 수정되었습니다.
     * 답안지는 내 연구실에 방문하면 주겠습니다. 필요하면 오세요.

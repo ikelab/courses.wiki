@@ -30,8 +30,10 @@ programming, etc.
 * 출석(10%), 숙제(10%), 중간고사(35%), 기말고사(35%), 기타(10%)
 
 ### 졸업생 및 전문가 초청 수업([전체 계획](http://uwcms.pusan.ac.kr/user/ie/k2board/ie1490936362841_b_img.jpg))
-* 4월27일(목) **이상호**(01학번 선배, LG디스플레이 과장): 디스플레이 생산 및 운영 관리 체제의 이해
-* 6월08일(목) **김인규**(동양테크 전문이사): 기업활동과 생산제조 현장의 산업공학적인 관점 사례 연구
+* 4월27일(목) [디스플레이 생산 및 운영 관리 체제의 이해](https://www.dropbox.com/s/5wmp96tsknt90qf/display.pdf?dl=0)
+    * 이상호(96학번 선배, LG디스플레이 과장)
+* 6월08일(목) [MRP/ERP/SCM 사례 연구](https://www.dropbox.com/s/g6syz5cx03vj22u/erp.pdf?dl=0)
+    * 김인규(동양테크 전문이사)
 
 ### 강의계획(tentative)
 1. [생산 및 운영관리의 개념](https://www.dropbox.com/s/4wydywxmfjm20zq/c01.ppt?dl=0)

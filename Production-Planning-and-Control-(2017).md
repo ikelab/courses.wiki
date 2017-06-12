@@ -5,7 +5,7 @@ This course enables students to establish the concepts of production and operati
 
 ## 중간고사 성적
 * (5월24일) 답안지 확인 끝냈습니다. 새로운 성적은 PLMS에 올렸습니다. 아래 통계도 따라서 수정되었습니다.
-    * 답안지는 내 연구실에 방문하면 주겠습니다. 필요하면 오세요.
+    * 답안지는 내 연구실로 와서 찾아가세요.
 * [PLMS에 게시](http://plms.pusan.ac.kr/mod/assign/view.php?id=113464)
     * 100점 만점으로 환산된 점수입니다(PLMS에서 만점을 100점보다 높게 할 수 없네요 ㅡㅡ).
     * 원래 총점이 130점입니다. 게시된 점수에서 1.3을 곱하면 실제 성적이 됩니다.

@@ -1,7 +1,7 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
 ## 숙제 채점
-* 채점중입니다. 모두 마치고 일괄적으로 확인하면 좋겠습니다.
+* 채점중입니다. 기말고사 채점 결과 확인할 때 같이 봅시다.
 
 ## 중간고사 성적
 * (5월24일) 답안지 확인 끝냈습니다. 새로운 성적은 PLMS에 올렸습니다. 아래 통계도 따라서 수정되었습니다.
@@ -54,7 +54,7 @@ programming, etc.
 1. [자재소요계획법](https://www.dropbox.com/s/3kd0vlavtmahx1z/c12.ppt?dl=0)
 1. [재고 관리](https://www.dropbox.com/s/8llin4008wg6y6p/c13.ppt?dl=0)
 1. ~~품질경영~~
-1. 토요타 생산 시스템
+1. [토요타 생산 시스템](https://www.dropbox.com/s/wdkjbk3g9rqy9c7/c14.ppt?dl=0)
 1. ~~공급망관리~~
 
 ### Assignment

@@ -1,5 +1,10 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
+## 기말고사: 6월20일(화)
+* 시험장소
+    * 10301호 강OO~성OO
+    * 8407호 손OO~후OO
+
 ## 숙제 채점
 * 채점중입니다. 기말고사 채점 결과 확인할 때 같이 봅시다.
 

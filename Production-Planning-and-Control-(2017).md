@@ -1,9 +1,10 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
 ## 기말고사
+* [PLMS에 게시](http://plms.pusan.ac.kr/mod/assign/view.php?id=120146)
 * 통계
     * 190점 총점 기준 -- 평균: 104.2, 중앙값: 111, 표준편차: 36.8, 최소: 8, 최대: 179
-    ![](../blob/master/pom2017/hist_final?raw=true)
+    ![](../blob/master/pom2017/hist_final.png?raw=true)
 
 ## 숙제 채점: PLMS에 게시
 * 숙제 만점

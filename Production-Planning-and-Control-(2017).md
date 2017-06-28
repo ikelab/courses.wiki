@@ -1,12 +1,13 @@
 This course enables students to establish the concepts of production and operations management by studying framework and tools of production management, and to establish the related concepts such as new product development, process analysis and design, forecasting, independent and dependent inventory systems, project management, etc. Moreover, students can learn advanced technology through case studies of world class companies.
 
-## 기말고사: 6월20일(화)
-* 시험장소
-    * 10301호 강OO~성OO
-    * 8407호 손OO~후OO
+## 기말고사
+* 통계
+    * 190점 총점 기준 -- 평균: 104.2, 중앙값: 111, 표준편차: 36.8, 최소: 8, 최대: 179
+    ![](../blob/master/pom2017/hist_final?raw=true)
 
-## 숙제 채점
-* 채점중입니다. 기말고사 채점 결과 확인할 때 같이 봅시다.
+## 숙제 채점: PLMS에 게시
+* 숙제 만점
+    * 숙제1: 3, 숙제2: 2, 숙제3: 4, 숙제4: 3, 숙제5: 6, 숙제6: 2
 
 ## 중간고사 성적
 * (5월24일) 답안지 확인 끝냈습니다. 새로운 성적은 PLMS에 올렸습니다. 아래 통계도 따라서 수정되었습니다.

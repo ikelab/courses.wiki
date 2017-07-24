@@ -1,3 +1,8 @@
+### 2017, Fall
+* [[Operations Research I (2017)]]
+* [[Supply Chain Management (2017)]]
+* [[Advanced Production and Operations Management (2017)]]
+
 ### 2017, Spring
 * [[Production Planning and Control (2017)]]
 * [[Manufacturing Systems Management (2017)]]

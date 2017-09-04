@@ -12,3 +12,14 @@ This course introduces the basic mathematical programming models. It includes ba
 ### Textbooks
 * Taha, Operations Research: An Introduction, 9th Ed., Pearson, 2011
 * Taha (최인찬, 문일경, 류춘호, 김재희 옮김), 경영과학, 9판, 교보문고, 2012 (번역서)
+
+### Schedule (Tentative)
+1. What Is Operations Research?
+1. Modeling with Linear Programming
+1. The Simplex Method and Sensitivity Analysis
+1. Duality and Post-Optimal Analysis
+1. Transportation Model and Its Variants
+1. Network Models
+1. Advanced Linear Programming
+1. ~~Goal Programming~~
+1. Integer Linear Programming

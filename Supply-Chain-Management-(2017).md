@@ -17,7 +17,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 * [아마존 홀푸드 인수.."이번엔 서민들 일자리 빼앗나" 우려](http://v.media.daum.net/v/20170619143216760)
 
 ### Schedule (tentative)
-1. Understanding the Supply Chain
+1. [Understanding the Supply Chain](https://www.dropbox.com/s/e7ylizfpxdsfatl/c01.ppt?dl=0)
 2. Supply Chain Performance: Achieving Strategic Fit and Scope
 3. Supply Chain Drivers and Metrics
 4. Designing Distribution Networks and Applications to Online Sales

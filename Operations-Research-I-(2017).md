@@ -1,0 +1,14 @@
+This course introduces the basic mathematical programming models. It includes basic concept of optimizations, feasibility, boundness, convexity and optimality. It covers linear programming models, simplex methods, duality, transportation problem and assignment problem. This course leads students to the understanding of more complex problems and solution methods as well.
+
+### Course Objectives
+* Students should be able to solve the real world problems by linear programming
+* Students should be able to obtain necessary data and use the appropriate tools for the optimization
+* Students should be able to model and formulate the linear programming problems
+* Students should be able to define the variables and build the mathematical models
+
+### Requirements & Grading
+* Attendance (10%), Homework Assignment (20%), Midterm Exam (30%), Final Exam (40%)
+
+### Textbooks
+* Taha, Operations Research: An Introduction, 9th Ed., Pearson, 2011
+* Taha (최인찬, 문일경, 류춘호, 김재희 옮김), 경영과학, 9판, 교보문고, 2012 (번역서)

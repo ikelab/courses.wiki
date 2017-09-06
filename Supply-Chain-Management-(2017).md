@@ -1,6 +1,9 @@
 In this course, it is intended to fill the gap between supply chain practice and academic community by providing state-of-the-art models, concepts, and solution methods that are important for the design, control, operation, and management of supply chain systems. In particular, it will be attempted both to convey the intuition behind many key supply chain
 concepts and to provide simple techniques that can be used to analyze various aspects of the supply chain.
 
+## 9월11일(월) HW1, "Sec. 6.1 Examples of Supply Chains"를 읽어오는 숙제는 9월13일(수)로 연기합니다.
+## 수업 진도를 고려해서입니다. 숙제를 확인하는 퀴즈도 9월13일(수) 수업시간에 보겠습니다.
+
 ### Course Objectives
 * Cultivation of understanding and developing novel knowledge by studying the state-of-the-art models of supply chain management and changes in business environment
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.
@@ -37,4 +40,6 @@ concepts and to provide simple techniques that can be used to analyze various as
 17. ~~Sustainability and the Supply Chain~~
 
 ### Assignments
-1. (9/11까지) Sec. 1.6 Examples of Supply Chains은 사례 예시와 관련 질문을 통해 우리가 이 과목에서 배울 내용을 잘 보여주고 있습니다. 공급사슬관리를 공부함으로써 우리는 위에서 제시된 사례의 내용과 그 중요성을 이해할 수 있습니다. 우리는 이 과목을 통해 제시된 질문의 정확한 의미와, 그 질문이 왜 중요하며, 해답을 제시하기 위해 어떤 것을 생각해야 하는지 논의할 것입니다. 즉, 이 절에는 우리의 학습목표가 숨어 있습니다. 첫 번째 숙제는 Sec. 1.6의 내용과 질문을 꼼꼼히 읽고 이해하는 것입니다. 숙제는 9월11일에 퀴즈로 평가합니다.
+1. (9/13까지) Sec. 1.6 Examples of Supply Chains 읽고 이해하기
+    * 이 절은 사례 예시와 관련 질문을 통해 우리가 이 과목에서 배울 내용을 잘 보여주고 있습니다. 공급사슬관리를 공부함으로써 우리는 위에서 제시된 사례의 내용과 그 중요성을 이해할 수 있습니다. 우리는 이 과목을 통해 제시된 질문의 정확한 의미와, 그 질문이 왜 중요하며, 해답을 제시하기 위해 어떤 것을 생각해야 하는지 논의할 것입니다. 즉, 이 절에는 우리의 학습목표가 숨어 있습니다. 첫 번째 숙제는 Sec. 1.6의 내용과 질문을 꼼꼼히 읽고 이해하는 것입니다.
+    * 숙제는 9월13일(수)에 퀴즈로 평가합니다.

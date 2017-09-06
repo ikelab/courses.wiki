@@ -15,7 +15,7 @@ This course introduces the basic mathematical programming models. It includes ba
 
 ### Schedule (Tentative)
 1. [What Is Operations Research?](https://www.dropbox.com/s/pi75a01y3g46a8r/ch01.ppt?dl=0)
-1. Modeling with Linear Programming
+1. [Modeling with Linear Programming](https://www.dropbox.com/s/fjnxr9z0sggfg4y/ch02.ppt?dl=0)
     * [엑셀 해찾기 참고](http://jaykim361.tistory.com/520)
     * [Appendix C - AMPL Modeling Language](https://media.pearsoncmg.com/intl/ge/2017/cws/ema_ge_taha_orai_10/cw/content/Z04_TAHA5547_10_GE_APPC.pdf) (교재의 표지 안쪽에 있는 패스워드를 사용해서 등록해야 함)
     * [AMPL: A Modeling Language for Mathematical Programming](http://ampl.com/resources/the-ampl-book/)

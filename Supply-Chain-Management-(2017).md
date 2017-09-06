@@ -18,7 +18,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 
 ### Schedule (tentative)
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/e7ylizfpxdsfatl/c01.ppt?dl=0)
-2. Supply Chain Performance: Achieving Strategic Fit and Scope
+2. [Supply Chain Performance: Achieving Strategic Fit and Scope](https://www.dropbox.com/s/jon9zlug16maypn/c02.ppt?dl=0)
 3. Supply Chain Drivers and Metrics
 4. Designing Distribution Networks and Applications to Online Sales
 5. Network Design in the Supply Chain

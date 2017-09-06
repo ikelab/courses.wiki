@@ -30,4 +30,4 @@ This course introduces the basic mathematical programming models. It includes ba
 
 ### Assignments
 1. Textbook problem 1-1, 1-5.
-    * 채점 안 함, 보고서 제출 필요 없음, 풀어보고 수업시간에 살펴볼 계획임
+    * 채점 안 함, 보고서 제출 필요 없음, 풀어보고 수업시간에 같이 살펴볼 계획임

@@ -1,5 +1,7 @@
 This course introduces the basic mathematical programming models. It includes basic concept of optimizations, feasibility, boundness, convexity and optimality. It covers linear programming models, simplex methods, duality, transportation problem and assignment problem. This course leads students to the understanding of more complex problems and solution methods as well.
 
+## 9월15일(목) 10:30 전산실 강의!!
+
 ### Course Objectives
 * Students should be able to solve the real world problems by linear programming
 * Students should be able to obtain necessary data and use the appropriate tools for the optimization

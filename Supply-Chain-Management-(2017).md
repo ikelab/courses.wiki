@@ -1,16 +1,13 @@
 In this course, it is intended to fill the gap between supply chain practice and academic community by providing state-of-the-art models, concepts, and solution methods that are important for the design, control, operation, and management of supply chain systems. In particular, it will be attempted both to convey the intuition behind many key supply chain
 concepts and to provide simple techniques that can be used to analyze various aspects of the supply chain.
 
-## 9월11일(월) HW1, "Sec. 6.1 Examples of Supply Chains"를 읽어오는 숙제는 9월13일(수)로 연기합니다.
-## 수업 진도를 고려해서입니다. 숙제를 확인하는 퀴즈도 9월13일(수) 수업시간에 보겠습니다.
-
 ### Course Objectives
 * Cultivation of understanding and developing novel knowledge by studying the state-of-the-art models of supply chain management and changes in business environment
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.
 * Ability to design and implement distribution networks, sales and operations planning, cycle & safety inventory, product availability, sourcing decision, and revenue management
 
 ### Grading
-* 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), 기타(10%)
+* 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), **신문기사 발표(5%), 기타(5%)**
 
 ### Textbook
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
@@ -45,7 +42,32 @@ concepts and to provide simple techniques that can be used to analyze various as
     * 숙제는 9월13일(수)에 퀴즈로 평가합니다.
         * 예시) Macy's omni-channel retailing은 off-line과 on-line 중 하나의 판로를 선택하여 운영 효율을 높이는 것을 목표로 한다. (O/X?)
 
-### 신문기사 발표(안)
-* 4명이 한팀
-* 발표자는 임의로 선정
-* 점수는 발표하면 하면 만점
+### 신문기사 발표
+* 일정(tentative)
+    * 발표자는 임의로 선정
+
+| 날짜 | 팀 | 내용 |
+|---|---|:---:|
+| 9월25일 | 최혜리, 김수연, 이동훈, 이재빈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=최혜리,김수연,이동훈,이재빈) | |
+| 9월27일 | 박주성, 김민지, 남수경, 차이창쉬 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박주성,김민지,남수경,차이창쉬) | |
+| 10월11일 | 유재인, 박진주, 박홍식, 김형균 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=유재인,박진주,박홍식,김형균) | |
+| 10월23일 | 김현지, 윤준혁, 이준영, 이준희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김현지,윤준혁,이준영,이준희) | |
+| 10월25일 | 안종주, 김택훈, 이찬서, 김도희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=안종주,김택훈,이찬서,김도희) | |
+| 10월30일 | 박지운, 박성현, 손승빈, 김태홍 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박지운,박성현,손승빈,김태홍) | |
+| 11월1일 | 이수형, 남건우, 허우밍, 김범수 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이수형,남건우,허우밍,김범수) | |
+| 11월6일 | 박재흥, 송촹, 이상욱, 장민성 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박재흥,송촹,이상욱,장민성) | |
+| 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | |
+| 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | |
+| 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | |
+| 11월20일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | |
+| 11월22일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | |
+| 11월27일 | 윤동준, 김정욱, 이승석, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | |
+| 11월29일 | 송현호, 후치팡, 사공진, 김아현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=송현호,후치팡,사공진,김아현) | |
+| 12월4일 | 주위광, 정수연, 왕양, 최병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=주위광,정수연,왕양,최병훈) | |
+| 12월6일 | 전상형, 윤명훈, 임주현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=전상형,윤명훈,임주현) | |
+
+* SCM 관련 기사를 읽고 요약(+ 시사점, 의견)
+    * 여러 개의 기사를 정리해도 괜찮음
+    * 다른 조와 주제가 겹쳐도 되지만 내용이 같으면 안됨
+* 슬라이드 한 장을 만들어와 발표 보조 도구로 사용
+    * 수업 시작 전 미리 띄워놓읍시다.

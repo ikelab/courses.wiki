@@ -13,7 +13,7 @@ This course introduces the basic mathematical programming models. It includes ba
 * Attendance (10%), Homework Assignment (20%), Midterm Exam (30%), Final Exam (40%)
 
 ### Textbooks
-* Taha, Operations Research: An Introduction, 10th Ed., Pearson, 2011
+* Taha, Operations Research: An Introduction, 10th Ed., Pearson, 2017
 * Taha (최인찬, 문일경, 류춘호, 김재희 옮김), 경영과학, 9판, 교보문고, 2012 (번역서)
 
 ### Schedule (Tentative)
@@ -32,6 +32,7 @@ This course introduces the basic mathematical programming models. It includes ba
 1. What Is Operations Research, Again?
 
 ### Assignments
+* **Textbook problem은 모두 10판을 기준으로 합니다. 예를 들어 2-17과 2-18의 경우 9판과 10판의 문제가 다릅니다. 9판으로 공부하는 학생들은 10판을 빌려보고 확인해주세요.**
 1. Textbook problem 1-1, 1-5.
     * 채점 안 함, 보고서 제출 필요 없음, 풀어보고 수업시간에 같이 살펴볼 계획임
 1. (9/19 수업시간까지) Textbook problem 2-17, 2-19.

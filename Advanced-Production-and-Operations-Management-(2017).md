@@ -40,5 +40,11 @@ The topics of this course are: i) to analyze business processes with the methods
 1. ~~Sustainable Operations~~
 1. ~~Business Model Innovation~~
 
+### 현장 분석
+* 실제 프로세스를 하나 선택하여 Exhibit 3.1 또는 3.2를 수행
+* 1차 발표(10월25일) 
+    * 10분이내
+    * 대상 및 대략적인 분석 계획
+
 ### Assignments
 1. Choose two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.

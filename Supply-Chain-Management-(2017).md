@@ -7,7 +7,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 * Ability to design and implement distribution networks, sales and operations planning, cycle & safety inventory, product availability, sourcing decision, and revenue management
 
 ### Grading
-* 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), **신문기사 발표(5%), 기타(5%)**
+* 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), **신문기사 발표(5%)**, 기타(5%)
 
 ### Textbook
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
@@ -19,7 +19,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 ### Schedule (tentative)
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/e7ylizfpxdsfatl/c01.ppt?dl=0)
 2. [Supply Chain Performance: Achieving Strategic Fit and Scope](https://www.dropbox.com/s/jon9zlug16maypn/c02.ppt?dl=0)
-3. Supply Chain Drivers and Metrics
+3. [Supply Chain Drivers and Metrics](https://www.dropbox.com/s/am7px5s73riant8/c03.ppt?dl=0)
 4. Designing Distribution Networks and Applications to Online Sales
 5. Network Design in the Supply Chain
 6. ~~Designing Global Supply Chain Networks~~
@@ -41,6 +41,9 @@ concepts and to provide simple techniques that can be used to analyze various as
     * 이 절은 사례 예시와 관련 질문을 통해 우리가 이 과목에서 배울 내용을 잘 보여주고 있습니다. 공급사슬관리를 공부함으로써 우리는 위에서 제시된 사례의 내용과 그 중요성을 이해할 수 있습니다. 우리는 이 과목을 통해 제시된 질문의 정확한 의미와, 그 질문이 왜 중요하며, 해답을 제시하기 위해 어떤 것을 생각해야 하는지 논의할 것입니다. 즉, 이 절에는 우리의 학습목표가 숨어 있습니다. 첫 번째 숙제는 Sec. 1.6의 내용과 질문을 꼼꼼히 읽고 이해하는 것입니다.
     * 숙제는 9월13일(수)에 퀴즈로 평가합니다.
         * 예시) Macy's omni-channel retailing은 off-line과 on-line 중 하나의 판로를 선택하여 운영 효율을 높이는 것을 목표로 한다. (O/X?)
+
+1. (9/25까지) Ch. 3, CASE STUDY: Seven-Eleven Japan Co. 읽고 이해하기
+    * 숙제는 9월25일(월)에 퀴즈로 평가합니다.
 
 ### 신문기사 발표
 * 일정(tentative)
@@ -69,5 +72,6 @@ concepts and to provide simple techniques that can be used to analyze various as
 * SCM 관련 기사를 읽고 요약(+ 시사점, 의견)
     * 여러 개의 기사를 정리해도 괜찮음
     * 다른 조와 주제가 겹쳐도 되지만 내용이 같으면 안됨
+* 3분 이내(최대 5분)
 * 슬라이드 한 장을 만들어와 발표 보조 도구로 사용
     * 수업 시작 전 미리 띄워놓읍시다.

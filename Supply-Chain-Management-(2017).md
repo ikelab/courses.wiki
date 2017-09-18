@@ -72,6 +72,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 * SCM 관련 기사를 읽고 요약(+ 시사점, 의견)
     * 여러 개의 기사를 정리해도 괜찮음
     * 다른 조와 주제가 겹쳐도 되지만 내용이 같으면 안됨
+    * (관련성이 애매하면 하병현에게 문의 부탁해요.)
 * 3분 이내(최대 5분)
 * 슬라이드 한 장을 만들어와 발표 보조 도구로 사용
     * 수업 시작 전 미리 띄워놓읍시다.

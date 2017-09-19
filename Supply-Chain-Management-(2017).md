@@ -1,6 +1,9 @@
 In this course, it is intended to fill the gap between supply chain practice and academic community by providing state-of-the-art models, concepts, and solution methods that are important for the design, control, operation, and management of supply chain systems. In particular, it will be attempted both to convey the intuition behind many key supply chain
 concepts and to provide simple techniques that can be used to analyze various aspects of the supply chain.
 
+## HW#1 성적을 PLMS에 입력했습니다. [확인](http://plms.pusan.ac.kr/grade/report/user/index.php?id=53014)하고 문제 있으면 알려주세요.
+## 답안지는 연구실에 오면 찾아갈 수 있습니다.
+
 ### Course Objectives
 * Cultivation of understanding and developing novel knowledge by studying the state-of-the-art models of supply chain management and changes in business environment
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.

@@ -1,7 +1,7 @@
 This course introduces the basic mathematical programming models. It includes basic concept of optimizations, feasibility, boundness, convexity and optimality. It covers linear programming models, simplex methods, duality, transportation problem and assignment problem. This course leads students to the understanding of more complex problems and solution methods as well.
 
 ## 9월19일(화) 10:30 10609호 전산실 강의
-## HW#2 (아래 확인요) 9월19일(화) 수업시간에 제출
+## HW#3 (아래 확인요) 9월26일(화) 수업시간 전까지 PLMS로 제출
 
 ### Course Objectives
 * Students should be able to solve the real world problems by linear programming
@@ -37,3 +37,11 @@ This course introduces the basic mathematical programming models. It includes ba
     * 채점 안 함, 보고서 제출 필요 없음, 풀어보고 수업시간에 같이 살펴볼 계획임
 1. (9/19 수업시간까지) Textbook problem 2-17, 2-19.
     * 보고서 제출(워드 프로세싱 안하고 손으로 써서 내는 것이 더 도움이 될 것으로 생각됨)
+1. (9/26 수업시간 전까지) Excel solver와 ampl 연습: Textbook problem 2-19 ([PLMS 제출](http://plms.pusan.ac.kr/mod/assign/view.php?id=135194))
+    * Excel solver
+        * `P2-19.xlsx` 파일 제출
+        * Decision variable은 녹색으로, objective value는 노란색으로 셀 색깔을 칠할 것
+        * "해 찾기"를 실행해서 제대로 푸는 경우 점수를 받을 수 있음
+    * ampl
+        * `P2-19.txt` 파일 제출
+        * 모델을 로드했을 때 해가 제대로 출력되어야 점수를 받을 수 있음

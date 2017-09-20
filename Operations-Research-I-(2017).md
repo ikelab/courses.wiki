@@ -23,6 +23,9 @@ This course introduces the basic mathematical programming models. It includes ba
     * [Appendix C - AMPL Modeling Language](https://media.pearsoncmg.com/intl/ge/2017/cws/ema_ge_taha_orai_10/cw/content/Z04_TAHA5547_10_GE_APPC.pdf) (교재의 표지 안쪽에 있는 패스워드를 사용해서 등록해야 함)
     * [AMPL: A Modeling Language for Mathematical Programming](http://ampl.com/resources/the-ampl-book/)
 1. The Simplex Method and Sensitivity Analysis
+    1. [Transition from graphical to algebraic solution](https://www.dropbox.com/s/oipckqo8666pp0g/ch03_1.ppt?dl=0)
+    1. Simplex method
+    1. Sensitivity analysis
 1. Duality and Post-Optimal Analysis
 1. Transportation Model and Its Variants
 1. Network Models

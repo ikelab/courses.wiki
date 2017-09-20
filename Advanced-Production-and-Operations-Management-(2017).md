@@ -42,7 +42,7 @@ The topics of this course are: i) to analyze business processes with the methods
 
 ### 현장 분석
 * 실제 프로세스를 하나 선택하여 Exhibit 3.1 또는 3.2를 수행
-* 1차 발표(10월25일) 
+* 1차 발표(9월25일) 
     * 10분이내
     * 대상 및 대략적인 분석 계획
 

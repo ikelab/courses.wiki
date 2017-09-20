@@ -23,8 +23,8 @@ concepts and to provide simple techniques that can be used to analyze various as
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/e7ylizfpxdsfatl/c01.ppt?dl=0)
 2. [Supply Chain Performance: Achieving Strategic Fit and Scope](https://www.dropbox.com/s/jon9zlug16maypn/c02.ppt?dl=0)
 3. [Supply Chain Drivers and Metrics](https://www.dropbox.com/s/am7px5s73riant8/c03.ppt?dl=0)
-4. Designing Distribution Networks and Applications to Online Sales
-5. Network Design in the Supply Chain
+4. [Designing Distribution Networks and Applications to Online Sales](https://www.dropbox.com/s/jvjk5eo24fnsjre/c04.ppt?dl=0)
+5. ~~Network Design in the Supply Chain~~
 6. ~~Designing Global Supply Chain Networks~~
 7. ~~Demand Forecasting in a Supply Chain~~
 8. Aggregate Planning in a Supply Chain

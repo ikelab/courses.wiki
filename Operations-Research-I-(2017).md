@@ -27,7 +27,7 @@ This course introduces the basic mathematical programming models. It includes ba
         * Python codes for all enumeration algorithm
             * [_p_-equations approach](../blob/master/or2017/enum1.py)
             * [Linear algebraic approach](../blob/master/or2017/enum2.py)
-    1. Simplex method
+    1. [Simplex method](https://www.dropbox.com/s/jsncss09kvbbxvn/ch03_2.ppt?dl=0)
     1. Sensitivity analysis
 1. Duality and Post-Optimal Analysis
 1. Transportation Model and Its Variants

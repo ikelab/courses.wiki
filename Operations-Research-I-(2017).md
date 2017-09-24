@@ -24,6 +24,9 @@ This course introduces the basic mathematical programming models. It includes ba
     * [AMPL: A Modeling Language for Mathematical Programming](http://ampl.com/resources/the-ampl-book/)
 1. The Simplex Method and Sensitivity Analysis
     1. [Transition from graphical to algebraic solution](https://www.dropbox.com/s/oipckqo8666pp0g/ch03_1.ppt?dl=0)
+        * Python codes for all enumeration algorithm
+            * [_p_-equations approach](../blob/master/or2017/enum1.py)
+            * [Linear algebraic approach](../blob/master/or2017/enum2.py)
     1. Simplex method
     1. Sensitivity analysis
 1. Duality and Post-Optimal Analysis

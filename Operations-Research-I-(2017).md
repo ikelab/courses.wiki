@@ -48,3 +48,4 @@ This course introduces the basic mathematical programming models. It includes ba
     * ampl
         * `P2-19.txt` 파일 제출
         * 모델을 로드했을 때 해가 제대로 출력되어야 점수를 받을 수 있음
+    * 참고: 수업시간에 이야기했듯이 결과가 정수가 아닙니다. 정수 결과를 얻기 위해서는 선형계획(linear programming)이 아니라 정수계획(integer programming)을 사용해야 합니다. 정수해(integer solution)를 얻는 것이 별 것 아닌 것 같이 보이지만, 사실 상당히 어려운 문제입니다. 그 내용은 이번 강의 후반부(교재의 9장)에서 다룰 예정입니다. 어쨌든 이 숙제에 대한 답은 정수가 아닌 것이 맞습니다(선형계획을 작성하는 것이므로).

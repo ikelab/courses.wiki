@@ -23,7 +23,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [The Process View of the Organization](https://www.dropbox.com/s/gf6x3gszij0e940/c02.ppt?dl=0)
 1. [Understanding the Supply Process: Evaluating Process Capacity](https://www.dropbox.com/s/ppg4v94epasfxli/c03.ppt?dl=0)
 1. [Estimating and Reducing Labor Costs](https://www.dropbox.com/s/55ljcrdx3u963n2/c04.ppt?dl=0)
-1. Project Management
+1. ~~Project Management~~
 1. ~~The Link between Operations and Finance~~
 1. Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model
     * C.f. [Weighted average cost of capital](https://www.google.co.kr/search?newwindow=1&espv=2&q=weighted+average+cost+of+capital)
@@ -48,3 +48,4 @@ The topics of this course are: i) to analyze business processes with the methods
 
 ### Assignments
 1. Choose two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.
+1. (10월12일까지) Solve Q4.7.

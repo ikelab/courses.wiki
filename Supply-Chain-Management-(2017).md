@@ -55,7 +55,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 
 | 날짜 | 팀 | 내용 |
 |---|---|:---:|
-| 9월25일 | 최혜리, 김수연, 이동훈, 이재빈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=최혜리,김수연,이동훈,이재빈) | |
+| 9월25일 | 최혜리, 김수연, 이동훈, 이재빈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=최혜리,김수연,이동훈,이재빈) | [삼성전자 스마트 팩토리](https://www.dropbox.com/s/x409zumq71z8e4y/news01.pptx?dl=0) |
 | 9월27일 | 박주성, 김민지, 남수경, 차이창쉬 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박주성,김민지,남수경,차이창쉬) | |
 | 10월11일 | 유재인, 박진주, 박홍식, 김형균 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=유재인,박진주,박홍식,김형균) | |
 | 10월23일 | 김현지, 윤준혁, 이준영, 이준희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김현지,윤준혁,이준영,이준희) | |

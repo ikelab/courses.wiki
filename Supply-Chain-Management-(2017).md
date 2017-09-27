@@ -50,6 +50,7 @@ concepts and to provide simple techniques that can be used to analyze various as
     * 숙제는 9월25일(월)에 퀴즈로 평가합니다.
 
 ### 신문기사 발표
+* 발표한 자료를 보내주세요. 홈페이지에 게시하겠습니다.
 * 일정(tentative)
     * 발표자는 임의로 선정
 

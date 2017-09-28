@@ -52,3 +52,30 @@ This course introduces the basic mathematical programming models. It includes ba
         * `P2-19.txt` 파일 제출
         * 모델을 로드했을 때 해가 제대로 출력되어야 점수를 받을 수 있음
     * 참고: 수업시간에 이야기했듯이 결과가 정수가 아닙니다. 정수 결과를 얻기 위해서는 선형계획(linear programming)이 아니라 정수계획(integer programming)을 사용해야 합니다. 정수해(integer solution)를 얻는 것이 별 것 아닌 것 같이 보이지만, 사실 상당히 어려운 문제입니다. 그 내용은 이번 강의 후반부(교재의 9장)에서 다룰 예정입니다. 어쨌든 이 숙제에 대한 답은 정수가 아닌 것이 맞습니다(선형계획을 작성하는 것이므로).
+1. (10/10 수업시간까지) 아래 LP를 Simplex method로 풀이하시오.
+    * 보고서 제출(워드 프로세싱 안하고 손으로 써서 내도 괜찮습니다.)
+        * 풀이 과정에 필요한 Simplex tableau를 모두 적어주세요.
+    1. 기본
+        ```
+        max. 60 x1 +  30 x2 +  20 x3
+        s.t.  8 x1 +   6 x2 +     x3 <= 48
+              4 x1 +   2 x2 + 1.5 x3 <= 20
+              2 x1 + 1.5 x2 + 0.5 x3 <= 8
+                         x2          <= 5
+                          x1, x2, x3 >= 0
+        ```
+    1. _M_-method 사용
+        ```
+        max.   2 x1 +   3 x2
+        s.t. 1/2 x1 + 1/4 x2 <= 4
+                 x1 +   3 x2 >= 20
+                 x1 +     x2 == 10
+                      x1, x2 >= 0
+        ```
+    1. Two-phase method 사용
+        ```
+        max. 12 x1 + 15 x2
+        s.t.  4 x1 +  3 x2 == 12
+              2 x1 +  5 x2 >= 10
+                    x1, x2 >= 0
+        ```

@@ -19,6 +19,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 * [미국 유통업계 대격돌 | 아마존, 홀푸드마켓 인수해 910조원 식품시장 도전 월마트, 남성의류 쇼핑몰 사들여 온라인 유통 강화](http://v.media.daum.net/v/20170718202612744)
 * [아마존 홀푸드 인수.."이번엔 서민들 일자리 빼앗나" 우려](http://v.media.daum.net/v/20170619143216760)
 * [구글, HTC 스마트폰사업 일부 인수..기술·인력 등 11억달러](http://v.media.daum.net/v/20170921130052836)
+* ['세계 1위' 아마존, '역직구'로 한국에 닻 내리나](http://v.media.daum.net/v/20170929063640871)
 
 ### Schedule (tentative)
 1. [Understanding the Supply Chain](https://www.dropbox.com/s/e7ylizfpxdsfatl/c01.ppt?dl=0)

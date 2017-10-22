@@ -1,9 +1,6 @@
 In this course, it is intended to fill the gap between supply chain practice and academic community by providing state-of-the-art models, concepts, and solution methods that are important for the design, control, operation, and management of supply chain systems. In particular, it will be attempted both to convey the intuition behind many key supply chain
 concepts and to provide simple techniques that can be used to analyze various aspects of the supply chain.
 
-## 중간고사: 10월18일(수) 10:30
-## 6302-1호: 권OO--송OO, 6303호: 안OO--후OO
-
 ### Course Objectives
 * Cultivation of understanding and developing novel knowledge by studying the state-of-the-art models of supply chain management and changes in business environment
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.
@@ -30,9 +27,9 @@ concepts and to provide simple techniques that can be used to analyze various as
 5. ~~Network Design in the Supply Chain~~
 6. ~~Designing Global Supply Chain Networks~~
 7. ~~Demand Forecasting in a Supply Chain~~
-8. Aggregate Planning in a Supply Chain
-9. Sales and Operations Planning: Planning Supply and Demand in a Supply Chain
-10. Coordination in a Supply Chain
+8. ~~Aggregate Planning in a Supply Chain~~
+9. ~~Sales and Operations Planning: Planning Supply and Demand in a Supply Chain~~
+10. [Coordination in a Supply Chain](https://www.dropbox.com/s/82rdzue8hid1pgo/c10.ppt?dl=0)
 11. Managing Economies of Scale in a Supply Chain: Cycle Inventory
 12. Managing Uncertainty in a Supply Chain: Safety Inventory
 13. Determining the Optimal Level of Product Availability
@@ -59,7 +56,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 날짜 | 팀 | 내용 |
 |---|---|:---:|
 | 9월25일 | 최혜리, 김수연, 이동훈, 이재빈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=최혜리,김수연,이동훈,이재빈) | [삼성전자 스마트 팩토리](https://www.dropbox.com/s/x409zumq71z8e4y/news01.pptx?dl=0) |
-| 9월27일 | 박주성, 김민지, 남수경, 차이창쉬 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박주성,김민지,남수경,차이창쉬) | |
+| 9월27일 | 박주성, 김민지, 남수경, 차이창쉬 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박주성,김민지,남수경,차이창쉬) | [자라 vs. H&M,유니클로](https://www.dropbox.com/s/mlx27el4n1s12ns/news02.pptx?dl=0)|
 | 10월11일 | 유재인, 박진주, 박홍식, 김형균 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=유재인,박진주,박홍식,김형균) | |
 | 10월23일 | 김현지, 윤준혁, 이준영, 이준희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김현지,윤준혁,이준영,이준희) | |
 | 10월25일 | 안종주, 김택훈, 이찬서, 김도희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=안종주,김택훈,이찬서,김도희) | |

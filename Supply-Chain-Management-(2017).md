@@ -27,8 +27,8 @@ concepts and to provide simple techniques that can be used to analyze various as
 5. ~~Network Design in the Supply Chain~~
 6. ~~Designing Global Supply Chain Networks~~
 7. ~~Demand Forecasting in a Supply Chain~~
-8. ~~Aggregate Planning in a Supply Chain~~
-9. ~~Sales and Operations Planning: Planning Supply and Demand in a Supply Chain~~
+8. [Aggregate Planning in a Supply Chain](https://www.dropbox.com/s/3l2sktsmh4xkxtb/c08.ppt?dl=0)
+9. [Sales and Operations Planning: Planning Supply and Demand in a Supply Chain](https://www.dropbox.com/s/r6e3hkn5fy1zkh0/c09.ppt?dl=0)
 10. [Coordination in a Supply Chain](https://www.dropbox.com/s/82rdzue8hid1pgo/c10.ppt?dl=0)
 11. Managing Economies of Scale in a Supply Chain: Cycle Inventory
 12. Managing Uncertainty in a Supply Chain: Safety Inventory

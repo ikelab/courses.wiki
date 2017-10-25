@@ -44,9 +44,13 @@ concepts and to provide simple techniques that can be used to analyze various as
     * 이 절은 사례 예시와 관련 질문을 통해 우리가 이 과목에서 배울 내용을 잘 보여주고 있습니다. 공급사슬관리를 공부함으로써 우리는 위에서 제시된 사례의 내용과 그 중요성을 이해할 수 있습니다. 우리는 이 과목을 통해 제시된 질문의 정확한 의미와, 그 질문이 왜 중요하며, 해답을 제시하기 위해 어떤 것을 생각해야 하는지 논의할 것입니다. 즉, 이 절에는 우리의 학습목표가 숨어 있습니다. 첫 번째 숙제는 Sec. 1.6의 내용과 질문을 꼼꼼히 읽고 이해하는 것입니다.
     * 숙제는 9월13일(수)에 퀴즈로 평가합니다.
         * 예시) Macy's omni-channel retailing은 off-line과 on-line 중 하나의 판로를 선택하여 운영 효율을 높이는 것을 목표로 한다. (O/X?)
-
 1. (9/25까지) Ch. 3, CASE STUDY: Seven-Eleven Japan Co. 읽고 이해하기
     * 숙제는 9월25일(월)에 퀴즈로 평가합니다.
+1. (11/1까지) Ch. 9, Exercise 5 (Jumbo & Shrimpy)
+1. (11/1까지) Ch. 9, Exercise 5 (Jumbo & Shrimpy)
+    * 보고서 제출, 손으로 쓰도 좋습니다.
+    * 선형계획(LP) 모형, 수요의 변화 등 풀이과정을 꼼꼼히 적어주세요.
+    * Excel, GAMS 등 solver를 사용해서 LP를 풀어야 합니다.
 
 ### 신문기사 발표
 * 발표한 자료를 보내주세요. 홈페이지에 게시하겠습니다.

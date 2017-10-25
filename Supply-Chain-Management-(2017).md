@@ -46,8 +46,8 @@ concepts and to provide simple techniques that can be used to analyze various as
         * 예시) Macy's omni-channel retailing은 off-line과 on-line 중 하나의 판로를 선택하여 운영 효율을 높이는 것을 목표로 한다. (O/X?)
 1. (9/25까지) Ch. 3, CASE STUDY: Seven-Eleven Japan Co. 읽고 이해하기
     * 숙제는 9월25일(월)에 퀴즈로 평가합니다.
-1. (11/1까지) Ch. 9, Exercise 5 (Jumbo & Shrimpy)
-1. (11/1까지) Ch. 9, Exercise 5 (Jumbo & Shrimpy)
+1. (11/1까지) Ch. 9, Exercise 4 (Jumbo & Shrimpy)
+1. (11/1까지) Ch. 9, Exercise 4 (Jumbo & Shrimpy)
     * 보고서 제출, 손으로 쓰도 좋습니다.
     * 선형계획(LP) 모형, 수요의 변화 등 풀이과정을 꼼꼼히 적어주세요.
     * Excel, GAMS 등 solver를 사용해서 LP를 풀어야 합니다.

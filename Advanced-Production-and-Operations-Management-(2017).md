@@ -28,10 +28,11 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Batching and Other Flow Interruptions: Setup Times and the Economic Order Quantity Model](https://www.dropbox.com/s/z9h9kmqjgcrg9t9/c07.ppt?dl=0)
     * C.f. [Weighted average cost of capital](https://www.google.co.kr/search?newwindow=1&espv=2&q=weighted+average+cost+of+capital)
 1. [Variability and Its Impact on Process Performance: Waiting Time Problems](https://www.dropbox.com/s/wg9plu36bgsdxuu/c08.ppt?dl=0)
-1. The Impact of Variability on Process Performance: Throughput Losses
+1. ~~The Impact of Variability on Process Performance: Throughput Losses~~
 1. ~~Quality Management, Statistical Process Control, and Six-Sigma Capability~~
 1. ~~Lean Operations and the Toyota Production System~~
-1. Betting on Uncertain Demand: the Newsvendor Model
+1. [Betting on Uncertain Demand: the Newsvendor Model](https://www.dropbox.com/s/c7az2b2nngdhg87/c12.ppt?dl=0)
+    * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity
 1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
 1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty

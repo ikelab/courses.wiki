@@ -50,4 +50,4 @@ The topics of this course are: i) to analyze business processes with the methods
 ### Assignments
 1. Choose two companies that are in the same market and contrast them by doing Exhibit 2.1 with their balance sheets.
 1. (10월11일까지) Solve Q4.7 (Atlas Inc.).
-1. (11월1일까지) Solve Q8.2 (My-law.com).
+1. (11월6일까지) Solve Q8.2 (My-law.com).

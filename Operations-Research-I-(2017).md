@@ -80,3 +80,6 @@ This course introduces the basic mathematical programming models. It includes ba
               2 x1 +  5 x2 >= 10
                     x1, x2 >= 0
         ```
+
+1. (11/7 수업시간까지) Textbook problem 3-65, 3-70, 3-79
+    * 보고서 제출(워드 프로세싱 안하고 손으로 써서 내도 괜찮습니다.)

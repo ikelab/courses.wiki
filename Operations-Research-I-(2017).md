@@ -30,6 +30,7 @@ This course introduces the basic mathematical programming models. It includes ba
     1. [Simplex method](https://www.dropbox.com/s/jsncss09kvbbxvn/ch03_2.ppt?dl=0)
     1. [Sensitivity analysis](https://www.dropbox.com/s/ovycd19jmubgdyb/ch03_3.ppt?dl=0)
 1. Duality and Post-Optimal Analysis
+    1. [Definition of dual problem](https://www.dropbox.com/s/w0owbpqhh8j8q3o/ch04_1.ppt?dl=0)
 1. Transportation Model and Its Variants
 1. Network Models
 1. Advanced Linear Programming

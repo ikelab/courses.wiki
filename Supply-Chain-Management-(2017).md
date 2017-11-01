@@ -64,8 +64,8 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 9월27일 | 박주성, 김민지, 남수경, 차이창쉬 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박주성,김민지,남수경,차이창쉬) | [자라 vs. H&M,유니클로](https://www.dropbox.com/s/mlx27el4n1s12ns/news02.pptx?dl=0) |
 | 10월11일 | 유재인, 박진주, 박홍식, 김형균 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=유재인,박진주,박홍식,김형균) | [쌍용자동차 부품 공급사슬 공유](https://www.dropbox.com/s/r4ekn3xm5wf4xto/news03.pptx?dl=0) |
 | 10월23일 | 김현지, 윤준혁, 이준영, 이준희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김현지,윤준혁,이준영,이준희) | |
-| 10월25일 | 안종주, 김택훈, 이찬서, 김도희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=안종주,김택훈,이찬서,김도희) | |
-| 10월30일 | 박지운, 박성현, 손승빈, 김태홍 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박지운,박성현,손승빈,김태홍) | |
+| 10월25일 | 안종주, 김택훈, 이찬서, 김도희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=안종주,김택훈,이찬서,김도희) | [면세점 판매규제 한시 해제](https://www.dropbox.com/s/qvv5na1qzkpt7m4/news05.pptx?dl=0) |
+| 10월30일 | 박지운, 박성현, 손승빈, 김태홍 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박지운,박성현,손승빈,김태홍) | [포스코대우와 CJ대한통운 협력](https://www.dropbox.com/s/h5hrb0vtm17s435/news06.pptx?dl=0) |
 | 11월1일 | 이수형, 남건우, 허우밍, 김범수 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이수형,남건우,허우밍,김범수) | |
 | 11월6일 | 박재흥, 송촹, 이상욱, 장민성 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박재흥,송촹,이상욱,장민성) | |
 | 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | |

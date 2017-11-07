@@ -52,6 +52,8 @@ concepts and to provide simple techniques that can be used to analyze various as
     * 보고서 제출, 손으로 쓰도 좋습니다.
     * 선형계획(LP) 모형, 수요의 변화 등 풀이과정을 꼼꼼히 적어주세요.
     * Excel, GAMS 등 solver를 사용해서 LP를 풀어야 합니다.
+1. (11/15까지) Ch. 11, Exercise 7, 8, 9
+    * 보고서 제출, 손으로 쓰도 좋습니다.
 
 ### 신문기사 발표
 * 발표한 자료를 보내주세요. 홈페이지에 게시하겠습니다.

@@ -34,7 +34,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Betting on Uncertain Demand: the Newsvendor Model](https://www.dropbox.com/s/c7az2b2nngdhg87/c12.ppt?dl=0)
     * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](https://www.dropbox.com/s/x4lbbhqkgo7xtzr/c13.ppt?dl=0)
-1. Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model
+1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/13peckhs10hlrrf/c14.ppt?dl=0)
 1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
 1. Revenue Management with Capacity Controls
 1. Supply Chain Coordination

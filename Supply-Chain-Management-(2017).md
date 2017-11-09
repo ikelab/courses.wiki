@@ -6,6 +6,12 @@ concepts and to provide simple techniques that can be used to analyze various as
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.
 * Ability to design and implement distribution networks, sales and operations planning, cycle & safety inventory, product availability, sourcing decision, and revenue management
 
+***
+## 11월20일: 전문가/졸업생 특강
+### 자동차 산업 제품개발 전략
+### 조대래(현대자동차 책임연구원, 부산대학교 산업공학과 95학번)
+***
+
 ### Grading
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), **신문기사 발표(5%)**, 기타(5%)
 
@@ -56,6 +62,7 @@ concepts and to provide simple techniques that can be used to analyze various as
     * 보고서 제출, 손으로 쓰도 좋습니다.
 
 ### 신문기사 발표
+* **특강으로 인해 11월20일부터 신문기사 발표가 한 차례씩 늦춰집니다. 일정 확인바랍니다.**
 * 발표한 자료를 보내주세요. 홈페이지에 게시하겠습니다.
 * 일정(tentative)
     * 발표자는 임의로 선정
@@ -73,12 +80,12 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | |
 | 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | |
 | 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | |
-| 11월20일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | |
-| 11월22일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | |
-| 11월27일 | 윤동준, 김정욱, 이승석, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | |
-| 11월29일 | 송현호, 후치팡, 사공진, 김아현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=송현호,후치팡,사공진,김아현) | |
-| 12월4일 | 주위광, 정수연, 왕양, 최병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=주위광,정수연,왕양,최병훈) | |
-| 12월6일 | 전상형, 윤명훈, 임주현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=전상형,윤명훈,임주현) | |
+| 11월22일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | |
+| 11월27일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | |
+| 11월29일 | 윤동준, 김정욱, 이승석, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | |
+| 12월4일 | 송현호, 후치팡, 사공진, 김아현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=송현호,후치팡,사공진,김아현) | |
+| 12월6일 | 주위광, 정수연, 왕양, 최병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=주위광,정수연,왕양,최병훈) | |
+| 12월11일 | 전상형, 윤명훈, 임주현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=전상형,윤명훈,임주현) | |
 
 * SCM 관련 기사를 읽고 요약(+ 시사점, 의견)
     * 여러 개의 기사를 정리해도 괜찮음

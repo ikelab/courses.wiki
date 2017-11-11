@@ -19,7 +19,8 @@ concepts and to provide simple techniques that can be used to analyze various as
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
 
 ### 읽을거리
-* [**신발공장'로봇의 역습'.."600명이 하던 일 10여명이.."**](http://v.media.daum.net/v/20171027120055597)
+* [**잡스가 물류 전문가 쿡에게 애플을 물려준 이유**](http://v.media.daum.net/v/20171109193614204)
+* [신발공장'로봇의 역습'.."600명이 하던 일 10여명이.."](http://v.media.daum.net/v/20171027120055597)
 * [74년 전통 꺽은 이케아..'오프라인' 급감에 '온라인' 진출](http://v.media.daum.net/v/20171010165453501)
 * ['세계 1위' 아마존, '역직구'로 한국에 닻 내리나](http://v.media.daum.net/v/20170929063640871)
 * [구글, HTC 스마트폰사업 일부 인수..기술·인력 등 11억달러](http://v.media.daum.net/v/20170921130052836)
@@ -77,7 +78,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 10월30일 | 박지운, 박성현, 손승빈, 김태홍 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박지운,박성현,손승빈,김태홍) | [포스코대우와 CJ대한통운 협력](https://www.dropbox.com/s/h5hrb0vtm17s435/news06.pptx?dl=0) |
 | 11월1일 | 이수형, 남건우, 허우밍, 김범수 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이수형,남건우,허우밍,김범수) | |
 | 11월6일 | 박재흥, 송촹, 이상욱, 장민성 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박재흥,송촹,이상욱,장민성) | [아마존의 배송시장 진출](https://www.dropbox.com/s/n6nmrqoyu71xkws/news08.pptx?dl=0)  |
-| 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | |
+| 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | [블록체인 기반 공급사슬](https://www.dropbox.com/s/8kdzd14don1kdu5/news09.pptx?dl=0) |
 | 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | |
 | 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | |
 | 11월22일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | |

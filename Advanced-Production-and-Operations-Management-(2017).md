@@ -53,3 +53,4 @@ The topics of this course are: i) to analyze business processes with the methods
 1. (11월6일까지) Solve Q8.2 (My-law.com).
 1. (11월13일까지) Solve Q12.8 (Land's End).
 1. (11월15일까지) Solve Q13.6 (Sillings).
+1. (11월22일까지) Solve Q14.6 (Blood Bank).

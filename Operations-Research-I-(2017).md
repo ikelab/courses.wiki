@@ -81,3 +81,9 @@ This course introduces the basic mathematical programming models. It includes ba
 
 1. (11/7 수업시간까지) Textbook problem 3-65, 3-70, 3-79
     * 보고서 제출(워드 프로세싱 안하고 손으로 써서 내도 괜찮습니다.)
+1. **(11/23 수업시간까지) Textbook problem 4-9, 4-10, 4-18, 4-21, 4-24**
+    * 보고서 제출(워드 프로세싱 안하고 손으로 써서 내도 괜찮습니다.)
+1. **(11/28 수업시간까지) Textbook problem 4-29, 4-34, 4-35, 4-36, 4-54**
+    * 보고서 제출(워드 프로세싱 안하고 손으로 써서 내도 괜찮습니다.)
+    * Problem 4-29: Solver (Excel, AMPL 등)를 사용해서 dual price를 구하세요. 참고로, 해답이 교재에 나와 있지만 이 문제를 숙제로 하는 이유는 solver를 사용하여 분석하는 경험을 해보기 위해서입니다.
+    * Problem 4-36: Equality constraint는 두 개의 inequality constraint로 바꾸면 됩니다.

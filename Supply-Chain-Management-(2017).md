@@ -6,12 +6,6 @@ concepts and to provide simple techniques that can be used to analyze various as
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.
 * Ability to design and implement distribution networks, sales and operations planning, cycle & safety inventory, product availability, sourcing decision, and revenue management
 
-***
-## 11월20일: 전문가/졸업생 특강
-### 자동차 산업 제품개발 전략
-### 조대래(현대자동차 책임연구원, 부산대학교 산업공학과 95학번)
-***
-
 ### Grading
 * 출석(5%), 숙제(15%), 중간고사(35%), 기말고사(35%), **신문기사 발표(5%)**, 기타(5%)
 
@@ -39,7 +33,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 9. [Sales and Operations Planning: Planning Supply and Demand in a Supply Chain](https://www.dropbox.com/s/r6e3hkn5fy1zkh0/c09.ppt?dl=0)
 10. [Coordination in a Supply Chain](https://www.dropbox.com/s/82rdzue8hid1pgo/c10.ppt?dl=0)
 11. [Managing Economies of Scale in a Supply Chain: Cycle Inventory](https://www.dropbox.com/s/0qqlm7og78rdnoz/c11.ppt?dl=0)
-12. Managing Uncertainty in a Supply Chain: Safety Inventory
+12. [Managing Uncertainty in a Supply Chain: Safety Inventory](https://www.dropbox.com/s/u6208pc7bxo2ofy/c12.ppt?dl=0)
 13. Determining the Optimal Level of Product Availability
     * 참고: [Newsvendor model structure](../blob/master/newsvendor.pdf)
 14. ~~Transportation in a Supply Chain~~

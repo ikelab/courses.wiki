@@ -35,7 +35,7 @@ The topics of this course are: i) to analyze business processes with the methods
     * [Newsvendor model structure](../blob/master/newsvendor.pdf)
 1. [Assemble-to-Order, Make-to-Order, and Quick Response with Reactive Capacity](https://www.dropbox.com/s/x4lbbhqkgo7xtzr/c13.ppt?dl=0)
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/13peckhs10hlrrf/c14.ppt?dl=0)
-1. Risk-Pooling Strategies to Reduce and Hedge Uncertainty
+1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](https://www.dropbox.com/s/tepee789rtfbu0v/c15.ppt?dl=0)
 1. Revenue Management with Capacity Controls
 1. Supply Chain Coordination
 1. ~~Sustainable Operations~~
@@ -53,4 +53,4 @@ The topics of this course are: i) to analyze business processes with the methods
 1. (11월6일까지) Solve Q8.2 (My-law.com).
 1. (11월13일까지) Solve Q12.8 (Land's End).
 1. (11월15일까지) Solve Q13.6 (Sillings).
-1. (11월22일까지) Solve Q14.6 (Blood Bank).
+1. (11월27일까지) Solve Q14.6 (Blood Bank).

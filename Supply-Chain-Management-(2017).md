@@ -55,7 +55,7 @@ concepts and to provide simple techniques that can be used to analyze various as
     * Excel, GAMS 등 solver를 사용해서 LP를 풀어야 합니다.
 1. (11/15까지) Ch. 11, Exercise 7, 8, 9
     * 보고서 제출, 손으로 쓰도 좋습니다.
-1. (11/29까지) Ch. 11, Exercise 22, 24, 25
+1. **(11/29까지) Ch. 11, Exercise 22, 24, 25**
     * 보고서 제출, 손으로 쓰도 좋습니다.
 
 ### 신문기사 발표

@@ -76,8 +76,8 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 11월6일 | 박재흥, 송촹, 이상욱, 장민성 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박재흥,송촹,이상욱,장민성) | [아마존의 배송시장 진출](https://www.dropbox.com/s/n6nmrqoyu71xkws/news08.pptx?dl=0)  |
 | 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | [블록체인 기반 공급사슬](https://www.dropbox.com/s/8kdzd14don1kdu5/news09.pptx?dl=0) |
 | 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | |
-| 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | |
-| 11월22일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | |
+| 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | [Active International (물물교환)](https://www.dropbox.com/s/vem67yg2u98m6ny/news11.pptx?dl=0) |
+| 11월22일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | [롯데마트 콜드체인](https://www.dropbox.com/s/e8w4zb3buyp5lyb/news12.pptx?dl=0) |
 | 11월27일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | |
 | 11월29일 | 윤동준, 김정욱, 이승석, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | |
 | 12월4일 | 송현호, 후치팡, 사공진, 김아현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=송현호,후치팡,사공진,김아현) | |

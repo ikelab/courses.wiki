@@ -78,7 +78,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | |
 | 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | [Active International (물물교환)](https://www.dropbox.com/s/vem67yg2u98m6ny/news11.pptx?dl=0) |
 | 11월22일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | [롯데마트 콜드체인](https://www.dropbox.com/s/e8w4zb3buyp5lyb/news12.pptx?dl=0) |
-| 11월27일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | |
+| 11월27일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | [한일 밀크런 물류](https://www.dropbox.com/s/bt7buj7ezz9fzj7/news13.pptx?dl=0) |
 | 11월29일 | 윤동준, 김정욱, 이승석, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | |
 | 12월4일 | 송현호, 후치팡, 사공진, 김아현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=송현호,후치팡,사공진,김아현) | |
 | 12월6일 | 주위광, 정수연, 왕양, 최병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=주위광,정수연,왕양,최병훈) | |

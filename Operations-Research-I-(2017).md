@@ -31,6 +31,8 @@ This course introduces the basic mathematical programming models. It includes ba
     1. [Interpretation of duality, addition simplex algorithms, and post-optimal analysis](https://www.dropbox.com/s/9jbsp47p283bg93/ch04_2.ppt?dl=0)
 1. [Transportation Model and Its Variants](https://www.dropbox.com/s/fai2gmnu25fukwy/ch05.ppt?dl=0)
 1. Network Models
+    1. [Minimum spanning tree algorithm and shortest-path algorithm](https://www.dropbox.com/s/231bf7hzyrvbs5w/ch06.ppt?dl=0) (~~Floyd's algorithm~~)
+    1. ~~Maximal flow model and CPM & PERT~~
 1. Advanced Linear Programming
 1. ~~Goal Programming~~
 1. Integer Linear Programming

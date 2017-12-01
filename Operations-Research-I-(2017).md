@@ -34,6 +34,8 @@ This course introduces the basic mathematical programming models. It includes ba
     1. [Minimum spanning tree algorithm and shortest-path algorithm](https://www.dropbox.com/s/231bf7hzyrvbs5w/ch06.ppt?dl=0) (~~Floyd's algorithm~~)
     1. ~~Maximal flow model and CPM & PERT~~
 1. Advanced Linear Programming
+    1. [Revised simplex method and duality](https://www.dropbox.com/s/ya9t0vb3wm7lx3b/ch07.ppt?dl=0)
+    1. ~~Bounded-variable algorithm and Parametric linear programming~~
 1. ~~Goal Programming~~
 1. Integer Linear Programming
 1. What Is Operations Research, Again?

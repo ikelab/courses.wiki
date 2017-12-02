@@ -13,7 +13,8 @@ concepts and to provide simple techniques that can be used to analyze various as
 * Chopra, Meindl, [Supply Chain Management: Strategy, Planning, and Operation](https://www.pearsonhighered.com/program/Chopra-Supply-Chain-Management-Strategy-Planning-and-Operation-6th-Edition/PGM178843.html), 6th Ed., Pearson, 2016
 
 ### 읽을거리
-* [**잡스가 물류 전문가 쿡에게 애플을 물려준 이유**](http://v.media.daum.net/v/20171109193614204)
+* **[아마존의 습격] [공룡 '아마존' 국내 상륙 임박했나](http://v.media.daum.net/v/20171202100128031), ["이제 시작일 뿐"..미국 가게 8000곳 아마존에 밀려 폐업 위기](http://v.media.daum.net/v/20171202100128030)**
+* [잡스가 물류 전문가 쿡에게 애플을 물려준 이유](http://v.media.daum.net/v/20171109193614204)
 * [신발공장'로봇의 역습'.."600명이 하던 일 10여명이.."](http://v.media.daum.net/v/20171027120055597)
 * [74년 전통 꺽은 이케아..'오프라인' 급감에 '온라인' 진출](http://v.media.daum.net/v/20171010165453501)
 * ['세계 1위' 아마존, '역직구'로 한국에 닻 내리나](http://v.media.daum.net/v/20170929063640871)

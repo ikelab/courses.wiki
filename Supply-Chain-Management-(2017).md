@@ -35,8 +35,7 @@ concepts and to provide simple techniques that can be used to analyze various as
 10. [Coordination in a Supply Chain](https://www.dropbox.com/s/82rdzue8hid1pgo/c10.ppt?dl=0)
 11. [Managing Economies of Scale in a Supply Chain: Cycle Inventory](https://www.dropbox.com/s/0qqlm7og78rdnoz/c11.ppt?dl=0)
 12. [Managing Uncertainty in a Supply Chain: Safety Inventory](https://www.dropbox.com/s/u6208pc7bxo2ofy/c12.ppt?dl=0)
-13. Determining the Optimal Level of Product Availability
-    * 참고: [Newsvendor model structure](../blob/master/newsvendor.pdf)
+13. [Determining the Optimal Level of Product Availability](https://www.dropbox.com/s/515fdsgzrdu9nml/c13.ppt?dl=0)
 14. ~~Transportation in a Supply Chain~~
 15. Sourcing Decisions in a Supply Chain
 16. Pricing and Revenue Management in a Supply Chain

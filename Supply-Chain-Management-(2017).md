@@ -72,16 +72,16 @@ concepts and to provide simple techniques that can be used to analyze various as
 | 10월23일 | 김현지, 윤준혁, 이준영, 이준희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김현지,윤준혁,이준영,이준희) | [CJ대한통운 & 소셜홀딩스](https://www.dropbox.com/s/rhchfvapa3zmkua/news04.pptx?dl=0) |
 | 10월25일 | 안종주, 이찬서, 김도희 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=안종주,이찬서,김도희) | [면세점 판매규제 한시 해제](https://www.dropbox.com/s/qvv5na1qzkpt7m4/news05.pptx?dl=0) |
 | 10월30일 | 박지운, 손승빈, 김태홍 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박지운,박성현,손승빈,김태홍) | [포스코대우와 CJ대한통운 협력](https://www.dropbox.com/s/h5hrb0vtm17s435/news06.pptx?dl=0) |
-| 11월1일 | 이수형, 남건우, 허우밍, 김범수 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이수형,남건우,허우밍,김범수) | |
+| 11월1일 | 이수형, 남건우, 허우밍, 김범수 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=이수형,남건우,허우밍,김범수) | [라스트 마일 경쟁](https://www.dropbox.com/s/m6uyun734r88d2z/news07.pptx?dl=0) |
 | 11월6일 | 박재흥, 송촹, 이상욱, 장민성 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=박재흥,송촹,이상욱,장민성) | [아마존의 배송시장 진출](https://www.dropbox.com/s/n6nmrqoyu71xkws/news08.pptx?dl=0)  |
 | 11월8일 | 왕롱, 윤영규, 유세령, 서성현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=왕롱,윤영규,유세령,서성현) | [블록체인 기반 공급사슬](https://www.dropbox.com/s/8kdzd14don1kdu5/news09.pptx?dl=0) |
-| 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | |
+| 11월13일 | 한광욱, 유수찬, 박건태, 이현우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=한광욱,유수찬,박건태,이현우) | [RFID 스캔 드론](https://www.dropbox.com/s/qaowjt73oi4z2sg/news10.pptx?dl=0) |
 | 11월15일 | 김동원, 김종음, 김혜미, 김휘봉 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=김동원,김종음,김혜미,김휘봉) | [Active International (물물교환)](https://www.dropbox.com/s/vem67yg2u98m6ny/news11.pptx?dl=0) |
 | 11월22일 | 샤빙, 박준성, 최민서, 조유나 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=샤빙,박준성,최민서,조유나) | [롯데마트 콜드체인](https://www.dropbox.com/s/e8w4zb3buyp5lyb/news12.pptx?dl=0) |
 | 11월27일 | 권은경, 우창훈, 변무정, 이원규 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=권은경,우창훈,변무정,이원규) | [한일 밀크런 물류](https://www.dropbox.com/s/bt7buj7ezz9fzj7/news13.pptx?dl=0) |
-| 11월29일 | 윤동준, 김정욱, 이승석, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | |
+| 11월29일 | 윤동준, 김정욱, 박건우 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=윤동준,김정욱,이승석,박건우) | [페덱스 고객중심 공급망](https://www.dropbox.com/s/jwu8wssaj3bgysy/news14.pptx?dl=0) |
 | 12월4일 | 송현호, 후치팡, 사공진, 김아현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=송현호,후치팡,사공진,김아현) | |
-| 12월6일 | 주위광, 정수연, 왕양, 최병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=주위광,정수연,왕양,최병훈) | |
+| 12월6일 | 주위광, 정수연, 왕양, 최병훈 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=주위광,정수연,왕양,최병훈) | [삼성전자 재고자산](https://www.dropbox.com/s/pl8jgwj4q9s8vbk/news16.pptx?dl=0) |
 | 12월11일 | 전상형, 윤명훈, 임주현 [(선택)](http://ike.ie.pusan.ac.kr/cgi-bin/sequence_c.py?a=전상형,윤명훈,임주현) | |
 
 * SCM 관련 기사를 읽고 요약(+ 시사점, 의견)

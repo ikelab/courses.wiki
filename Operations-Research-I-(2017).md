@@ -1,5 +1,18 @@
 This course introduces the basic mathematical programming models. It includes basic concept of optimizations, feasibility, boundness, convexity and optimality. It covers linear programming models, simplex methods, duality, transportation problem and assignment problem. This course leads students to the understanding of more complex problems and solution methods as well.
 
+## 중간고사 성적
+* [PLMS에 게시](http://plms.pusan.ac.kr/course/view.php?id=57564)
+    * 100점 만점으로 환산된 점수입니다. 실제 점수는 피드백에 적어두었습니다.
+* 통계
+    * 총점: 235점 -- 평균: 123.1, 중앙값: 131.5, 표준편차: 44.2, 최소: 3, 최대: 199
+    ![](../blob/master/or2017/hist_mid.png?raw=true)
+* 단안지 확인: 하병현 연구실 10622호
+    * 모범 답안을 확인 가능하며 확인 후 답안지는 가져가면 됩니다
+    * 8일(금) 오후 2:30-4:30
+    * 9일(토) 보충 강의 마치고
+    * 11일(월) 오후 4:00-6:00
+    * 그 외 시간이라도 내가 연구실에 있을 때
+
 ### Course Objectives
 * Students should be able to solve the real world problems by linear programming
 * Students should be able to obtain necessary data and use the appropriate tools for the optimization

@@ -37,7 +37,7 @@ The topics of this course are: i) to analyze business processes with the methods
 1. [Service Levels and Lead Times in Supply Chains: The Order-up-to Inventory Model](https://www.dropbox.com/s/13peckhs10hlrrf/c14.ppt?dl=0)
 1. [Risk-Pooling Strategies to Reduce and Hedge Uncertainty](https://www.dropbox.com/s/tepee789rtfbu0v/c15.ppt?dl=0)
 1. [Revenue Management with Capacity Controls](https://www.dropbox.com/s/ddesrqlhhl2q39k/c16.ppt?dl=0)
-1. Supply Chain Coordination
+1. [Supply Chain Coordination](https://www.dropbox.com/s/25xm5jy7dc0tgr6/c17.ppt?dl=0)
 1. ~~Sustainable Operations~~
 1. ~~Business Model Innovation~~
 

@@ -51,6 +51,7 @@ This course introduces the basic mathematical programming models. It includes ba
     1. ~~Bounded-variable algorithm and Parametric linear programming~~
 1. ~~Goal Programming~~
 1. [Integer Linear Programming](https://www.dropbox.com/s/iy4866z6ssgtp9x/ch09.ppt?dl=0)
+    1. ~~Integer programming algorithms~~
 1. What Is Operations Research, Again?
 
 ### Assignments

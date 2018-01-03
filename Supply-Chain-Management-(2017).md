@@ -1,6 +1,14 @@
 In this course, it is intended to fill the gap between supply chain practice and academic community by providing state-of-the-art models, concepts, and solution methods that are important for the design, control, operation, and management of supply chain systems. In particular, it will be attempted both to convey the intuition behind many key supply chain
 concepts and to provide simple techniques that can be used to analyze various aspects of the supply chain.
 
+## 시험 결과
+* 중간고사
+    * 총점: 145점 -- 평균: 79.8, 중앙값: 89, 표준편차: 28.0, 최소: 4, 최대: 118
+    ![](../blob/master/scm2017/hist_mid.png?raw=true)
+* 기말고사
+    * 총점: 119점 -- 평균: 46.8, 중앙값: 49, 표준편차: 27.4, 최소: 0, 최대: 102
+    ![](../blob/master/scm2017/hist_final.png?raw=true)
+
 ### Course Objectives
 * Cultivation of understanding and developing novel knowledge by studying the state-of-the-art models of supply chain management and changes in business environment
 * Representing supply chain management problems mathematically by using formulation, solution technique, programming, etc.

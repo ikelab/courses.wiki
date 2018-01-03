@@ -10,13 +10,6 @@ This course introduces the basic mathematical programming models. It includes ba
     * 총점: 94점 -- 평균: 40.6, 중앙값: 44, 표준편차: 17.4, 최소: 1, 최대: 67
     ![](../blob/master/or2017/hist_final.png?raw=true)
 
-* 단안지 확인: 하병현 연구실 10622호
-    * 모범 답안을 확인 가능하며 확인 후 답안지는 가져가면 됩니다
-    * 8일(금) 오후 2:30-4:30
-    * 9일(토) 보충 강의 마치고
-    * 11일(월) 오후 4:00-6:00
-    * 그 외 시간이라도 내가 연구실에 있을 때
-
 ### Course Objectives
 * Students should be able to solve the real world problems by linear programming
 * Students should be able to obtain necessary data and use the appropriate tools for the optimization
